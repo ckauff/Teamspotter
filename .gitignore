@@ -1,2 +1,4 @@
 .teamspotter
 *.egg-info
+db.sqlite3
+*.pyc
