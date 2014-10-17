@@ -15,6 +15,8 @@ setup(
     packages=[
     ],
     install_requires=[
+        'Django==1.7',
+        'djangorestframework==2.4.3',
     ],
     classifiers=[
         'Programming Language :: Python',
