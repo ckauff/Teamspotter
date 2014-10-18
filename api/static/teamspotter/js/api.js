@@ -19,7 +19,7 @@ var esearch = function(term, callback) {
 	};
 
 	var result = [];
-	var limit = 10000;
+	var limit = 1000;
 
 	var inner_callback = function(data) {
 		result = result.concat(data.esearchresult.idlist);
@@ -36,15 +36,20 @@ var esearch = function(term, callback) {
 
 $(function() {
 	$('#resultDiv').hide();
+	$('#resultSpinner').hide();
+	$('#resultSpinner').spin();
 
 	$('#searchAuthorForm').submit(function(event) {
 		event.preventDefault();
+
+		$('#resultSpinner').slideDown();
 
 		var authorNameInput = $('#authorNameInput');
 
 		esearch(authorNameInput.val(), function(data) {
 			$('#resultPre').text(data);
-			$('#resultDiv').show(500);
+			$('#resultSpinner').slideUp();
+			$('#resultDiv').slideDown();
 		});
 	});
 });

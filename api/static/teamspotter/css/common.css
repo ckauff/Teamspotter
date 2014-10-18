@@ -1,0 +1,10 @@
+header .jumbotron img {
+	width: auto;
+	height: 140px;
+	margin-right: 2em;
+}
+
+#resultSpinner {
+	position: relative;
+	height: 100px;
+}

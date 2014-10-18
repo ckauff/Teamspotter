@@ -6,14 +6,17 @@
 <script src="{% static 'teamspotter/js/api.js' %}"></script>
 {% endblock %}
 
+{% block stylesheets %}
+<link href="{% static 'teamspotter/css/common.css' %}" rel="stylesheet">
+{% endblock %}
+
 {% block body %}
 <header>
 	<div class="jumbotron">
 		<div class="container">
-			<div class="row">
-				<h1>TeamSpotter</h1>
-				<p>Some catchy sentence</p>
-			</div>
+			<img class="img-responsive img-circle pull-left" src="{% static 'teamspotter/img/medical.jpg' %}" alt="logo" />
+			<h1>TeamSpotter</h1>
+			<p>Some catchy sentence</p>
 		</div>
 	</div>
 </header>
@@ -32,6 +35,8 @@
 			<button type="submit" class="btn btn-default">Search</button>
 		</form>
 
+		<div id="resultSpinner"></div>
+
 		<div id="resultDiv">
 			<h2>Result</h2>
 			<pre id="resultPre"></pre>
@@ -43,7 +48,7 @@
 	<div class="container">
 		<hr>
 
-		<div class="row">
+		<div class="row text-muted">
 			<span class="col-md-6">&copy; Claude Kauffmann &ndash; 2014</span>
 			<span class="col-md-6 text-right">All rights reserved</span>
 		</div>
