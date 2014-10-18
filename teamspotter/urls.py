@@ -1,6 +1,4 @@
-"""
-Urls for the teamspotter project.
-"""
+"""Urls for the teamspotter project."""
 
 from django.conf.urls import patterns, include, url
 from django.contrib import admin
@@ -8,5 +6,6 @@ from django.contrib import admin
 urlpatterns = patterns(
     '',
     url(r'^admin/', include(admin.site.urls)),
-    url(r'^api-auth/', include('rest_framework.urls', namespace='rest_framework'))
+    url(r'^api-auth/', include('rest_framework.urls', namespace='rest_framework')),
+    url(r'^$', include('api.urls')),
 )
