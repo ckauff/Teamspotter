@@ -10,7 +10,7 @@ var esearch = function(term, callback) {
 		var params = $.param({
 			'db': 'pubmed',
 			'retmode': 'json',
-			'term': term,
+			'term': term + "[author]",
 			'retmax': limit,
 			'retstart': offset
 		});
@@ -34,22 +34,64 @@ var esearch = function(term, callback) {
 	esearch_paged(limit, result.length, inner_callback);
 };
 
+var efetch = function(uid_list, callback) {
+	var efetch_paged = function(limit, offset, callback) {
+		var urlBase = 'http://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?'
+		var params = $.param({
+			'db': 'pubmed',
+			'retmode': 'text',
+			'report': 'medline',
+			'id': uid_list.join(),
+			'retmax': limit,
+			'retstart': offset
+		});
+
+		$.get(urlBase + params, callback);
+	};
+
+	var result = "";
+	var count = 0;
+	var limit = 500;
+
+	var inner_callback = function(data) {
+		count += limit;
+		result = result.concat(data);
+
+		if (count < uid_list.length) {
+			efetch_paged(limit, count, inner_callback);
+		} else {
+			callback(result);
+		}
+	};
+
+	efetch_paged(limit, count, inner_callback);
+};
+
 $(function() {
 	$('#resultDiv').hide();
+	$('#noResults').hide();
 	$('#resultSpinner').hide();
 	$('#resultSpinner').spin();
 
 	$('#searchAuthorForm').submit(function(event) {
 		event.preventDefault();
+		$('#noResults').hide();
 
 		$('#resultSpinner').slideDown();
 
 		var authorNameInput = $('#authorNameInput');
 
 		esearch(authorNameInput.val(), function(data) {
-			$('#resultPre').text(data);
-			$('#resultSpinner').slideUp();
-			$('#resultDiv').slideDown();
+			if (data.length !== 0) {
+				efetch(data, function(records) {
+					$('#resultPre').text(records);
+					$('#resultSpinner').slideUp();
+					$('#resultDiv').slideDown();
+				})
+			} else {
+				$('#noResults').show();
+				$('#resultSpinner').slideUp();
+			}       
 		});
 	});
 });
