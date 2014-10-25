@@ -3,6 +3,8 @@
 {% load staticfiles %}
 
 {% block scripts %}
+<script src="{% static 'third-party/js/d3.v3.js' %}"></script>
+<script src="{% static 'teamspotter/js/starGraphTemplate.js' %}"></script>
 <script src="{% static 'teamspotter/js/api.js' %}"></script>
 {% endblock %}
 
@@ -14,7 +16,7 @@
 <header>
 	<div class="jumbotron">
 		<div class="container">
-			<img class="img-responsive img-circle pull-left" src="{% static 'teamspotter/img/medical.jpg' %}" alt="logo" />
+			<img class="img-responsive img-circle pull-left" src="{% static 'teamspotter/img/spider.jpg' %}" alt="logo" />
 			<h1>TeamSpotter</h1>
 			<p>Some catchy sentence</p>
 		</div>
@@ -27,22 +29,25 @@
 			<h1>Author search</h1>
 		</div>
 
-		<form role="form" id="searchAuthorForm">
-			<div class="form-group">
-				<label for="authorNameInput">Author name</label>
-				<input type="text" class="form-control" id="authorNameInput" placeholder="Enter author name" required="">
-			</div>
-			<button type="submit" class="btn btn-default">Search</button>
-			<div class="alert alert-warning" role="alert" id="noResults">
-			<strong>Warning!</strong> No reference found for this author name! 
-			</div>
-		</form>
+		<div class="row">
+			<form role="form" id="searchAuthorForm" class="col-md-3 well">
+				<div class="form-group">
+					<label for="authorNameInput">Author name</label>
+					<input type="text" class="form-control" id="authorNameInput" placeholder="Enter author name" required="">
+				</div>
+				<button type="submit" class="btn btn-default">Search</button>
+				<div id="resultSpinner"></div>
+				<div class="alert alert-warning" role="alert" id="noResults">
+				<strong>Warning!</strong> No reference found for this author name! 
+				</div>
+			</form>
 
-		<div id="resultSpinner"></div>
+			<div id="starGraphDiv" class="col-md-9"></div>
+		</div>
 
-		<div id="resultDiv">
-			<h2>Result</h2>
-			<pre id="resultPre"></pre>
+		<div id="listPubDiv">
+			<h2 id="pubTitle">Publication List</h2>
+			<ul></ul>
 		</div>
 	</div>
 </article>

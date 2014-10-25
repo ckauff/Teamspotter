@@ -1,3 +1,16 @@
+var csrfSafeMethod = function(method) {
+    // these HTTP methods do not require CSRF protection
+    return (/^(GET|HEAD|OPTIONS|TRACE)$/.test(method));
+}
+
+$.ajaxSetup({
+    beforeSend: function(xhr, settings) {
+        if (!csrfSafeMethod(settings.type) && !this.crossDomain) {
+            xhr.setRequestHeader("X-CSRFToken", $.cookie('csrftoken'));
+        }
+    }
+});
+
 /**
  * \brief Perform a term-search.
  * \param term The term to search for.
@@ -67,12 +80,24 @@ var efetch = function(uid_list, callback) {
 	efetch_paged(limit, count, inner_callback);
 };
 
+var getAuthorData = function(medlineText, callback) {
+	$.ajax({
+		url: '/get_visualization_data/',
+		type: 'POST',
+		data: medlineText,
+		contentType: 'application/pubmed',
+		dataType: 'json',
+		success: function (records) {
+			callback(records);
+		}
+	});
+};
+
 $(function() {
-	$('#resultDiv').hide();
+	var starGraph = $('#starGraphDiv').starGraph();
 	$('#noResults').hide();
 	$('#resultSpinner').hide();
-	$('#resultSpinner').spin();
-
+	$('#resultSpinner').spin();	
 	$('#searchAuthorForm').submit(function(event) {
 		event.preventDefault();
 		$('#noResults').hide();
@@ -84,9 +109,14 @@ $(function() {
 		esearch(authorNameInput.val(), function(data) {
 			if (data.length !== 0) {
 				efetch(data, function(records) {
-					$('#resultPre').text(records);
-					$('#resultSpinner').slideUp();
-					$('#resultDiv').slideDown();
+					getAuthorData(records, function(graphData) {
+						$('#resultSpinner').slideUp();
+
+						starGraph.setGraphData(graphData, function (userName) {
+							authorNameInput.val(userName);
+							// pubTitle.val("Publications with " + userName);
+						});
+					});
 				})
 			} else {
 				$('#noResults').show();

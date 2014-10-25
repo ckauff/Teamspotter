@@ -8,3 +8,21 @@ header .jumbotron img {
 	position: relative;
 	height: 100px;
 }
+
+.star-graph {
+	text-align: center;
+	padding: 8px;
+}
+
+marker#arrow {
+	stroke-width: 1.3px;
+	/*     		fill: red; */
+}
+marker#arrow2 {
+	stroke-width: 1.3px;
+	/*     		fill: orange; */
+}
+marker#arrow3 {
+	stroke-width: 1.3px;
+	/*     		fill: #67BCDB; */
+}
