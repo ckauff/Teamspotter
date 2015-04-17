@@ -12,7 +12,8 @@ var starGraph = function(userOptions) {
 	var middleHeight = graph.height / 2;
 
 	graph.rOrbit = 50;
-	graph.rSatellit = 10;
+	graph.rSatellit = 15;
+	graph.rLabel = 10;
 	graph.offset = graph.rSatellit + 5;
 	graph.loopSteps = 0;
 	graph.previousIdx = 0;
@@ -211,7 +212,7 @@ var displayStarGraph = function(graph, jsonData, userClickCallback) {
 			"hsl(" + graph.hueColl + ", 50%, 50%) "
 				})
 		.attr("fill-opacity", function(d,i) { return graph.opacityValue[graph.circleOpacity[d[3]]] })
-		.on("mouseover", function(d) { d3.select(this).attr("fill", "cyan")
+		.on("mouseover", function(d) { d3.select(this).attr("fill", "magenta")
 		.attr("fill-opacity", 1.0) ; })
 // 		.attr("r", 15); })
 		.on("mouseout", function(d) { d3.select(this).attr("fill",function(d) {
@@ -219,7 +220,7 @@ var displayStarGraph = function(graph, jsonData, userClickCallback) {
 				"hsl(" + graph.hueColl + ", 50%, " + graph.saturationValueColl(d[7]+d[6]) + "%)"
 			})
 		.attr("fill-opacity", function(d,i) { return graph.opacityValue[graph.circleOpacity[d[3]]] })
-		.attr("r", 10); })
+		.attr("r", graph.rSatellit); })
 		.on("click", function(d) { 
 			userClickCallback(graph.nameAU[d[3]]);
 			// var ele = document.getElementById("pubTitle");
@@ -285,14 +286,14 @@ var displayStarGraph = function(graph, jsonData, userClickCallback) {
 			d3.select(this)
 			.attr("cx", middleShortLineB )
 			.attr("cy", 0 )
-			.attr("r", graph.rSatellit)
+			.attr("r", graph.rLabel)
 			.attr("fill", "white" )
 			.attr("fill-opacity", 1)
     	} else {
 			d3.select(this)
 			.attr("cx", middleShortLineA )
 			.attr("cy", 0 )
-			.attr("r", graph.rSatellit)
+			.attr("r", graph.rLabel)
 			.attr("fill", "white" )
 			.attr("fill-opacity", 1)						
 		}
@@ -305,7 +306,7 @@ var displayStarGraph = function(graph, jsonData, userClickCallback) {
 			d3.select(this)
 			.attr("cx", middleShortLineB )
 			.attr("cy", 0 )
-			.attr("r", graph.rSatellit)
+			.attr("r", graph.rLabel)
 			.attr("fill", "white" )
 			.attr("fill-opacity", 1)
 		}

@@ -8,22 +8,28 @@ import networkx as nx
 import numpy as np
 import xfrange as xfrange
 import math
+import re
 
 
 def myPubMedQuery(authorName):
     Entrez.email = "claude.kauffmann@gmail.com"
     handle = Entrez.esearch(db="pubmed", term=authorName, retmax=99999999)
     record = Entrez.read(handle)
+    print record
+    print "=============="
     idlist = record["IdList"]
     print idlist
     print len(idlist)
+    exp = re.compile('^([^[]*[^ ]+)[ ]*\[.*')
+    teamLeader = exp.match(record["QueryTranslation"]).groups()[0]
+    print "Team Leader: " + teamLeader
 
     handle = Entrez.efetch(
         db="pubmed", id=idlist, rettype="medline", retmode="text")
     print handle
     records = Medline.parse(handle)
     records = list(records)
-    print records[0]
+    # print records[0]
     print "++++++++++++++++++++++++++++++++++++"
     print "len Records: ", len(records)
     print "++++++++++++++++++++++++++++++++++++"
@@ -126,7 +132,8 @@ def computeTeamLeaderGraph(records):
         #print (record.get("AD", "?")[-1]).title()
         AUinRecords[rIter] = record.get("AU", "?")
         PMID = record.get("PMID", "?")
-        titleList[rIter] = record.get("TI", "?")
+        datePub = record.get("DA", "?")[:4]
+        titleList[rIter] = datePub + " : " + record.get("TI", "?")
         FAU = record.get("FAU", "?")
         FAU = [k.title().translate(None, ",") for k in FAU]
         fooLast[(FAU[-1])] = fooLast.get((FAU[-1]), 0) + 1

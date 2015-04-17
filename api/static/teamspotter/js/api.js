@@ -23,7 +23,7 @@ var esearch = function(term, callback) {
 		var params = $.param({
 			'db': 'pubmed',
 			'retmode': 'json',
-			'term': term + "[author]",
+			'term': term + "[Full Author Name]",
 			'retmax': limit,
 			'retstart': offset
 		});
@@ -109,6 +109,7 @@ $(function() {
 		esearch(authorNameInput.val(), function(data) {
 			if (data.length !== 0) {
 				efetch(data, function(records) {
+					console.log(records);
 					getAuthorData(records, function(graphData) {
 						$('#resultSpinner').slideUp();
 
