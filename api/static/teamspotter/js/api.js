@@ -19,7 +19,7 @@ $.ajaxSetup({
  */
 var esearch = function(term, callback) {
 	var esearch_paged = function(limit, offset, callback) {
-		var urlBase = 'http://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?'
+		var urlBase = 'https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?'
 		var params = $.param({
 			'db': 'pubmed',
 			'retmode': 'json',
@@ -49,7 +49,7 @@ var esearch = function(term, callback) {
 
 var efetch = function(uid_list, callback) {
 	var efetch_paged = function(limit, offset, callback) {
-		var urlBase = 'http://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?'
+		var urlBase = 'https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?'
 		var params = $.param({
 			'db': 'pubmed',
 			'retmode': 'text',
