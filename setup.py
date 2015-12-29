@@ -17,6 +17,9 @@ setup(
     install_requires=[
         'Django==1.7',
         'djangorestframework==2.4.3',
+        'biopython==1.66',
+        'networkx==1.10',
+        'numpy==1.10.2',
     ],
     classifiers=[
         'Programming Language :: Python',
