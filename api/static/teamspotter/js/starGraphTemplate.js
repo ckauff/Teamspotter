@@ -86,10 +86,11 @@ var displayStarGraph = function(graph, jsonData, userClickCallback) {
 				graph.circleOpacity = d3.range(graph.dataset.length).map(function() {return 1.0})
 				resetOpacity(graph)
 				if (graph.listPubPerAU != '') {
-					printPubList(d3.range(graph.titleList.length).map(function(i) {return i}))
+					printPubList(graph, d3.range(graph.titleList.length))
+                   // printPubList(d3.range(graph.titleList.length).map(function(i) {return i}))
 				}
-			var ele = document.getElementById("pubTitle");
-      		ele.innerHTML = "All Publications of " + graph.globalInfo.rootName;
+			var ele = document.getElementById("pub_list_title");
+      		ele.innerHTML = "All Publications of  <b>"+ graph.globalInfo.rootName+"</b>";
 		});
 //		.attr("stroke-width", 3)
 
@@ -236,6 +237,10 @@ var displayStarGraph = function(graph, jsonData, userClickCallback) {
 // 			graph.opacityCopy = graph.circleOpacity.slice(0, graph.circleOpacity.length)
 			rotateTheWheel(graph, graph.loopSteps, middleShortLineA, middleShortLineB)
 			changeOpacity(graph)
+            var ele = document.getElementById("pub_list_title");
+            var number = graph.listPubPerAU[d[3]].length.toString()
+            //number.toString()
+            ele.innerHTML = "All "+number+" Publications of  <b>"+ graph.globalInfo.rootName+"</b> with <font color='Brown'>"+graph.nameAU[d[3]]+"</font>";
 		});
 
 					
@@ -559,6 +564,13 @@ var displayStarGraph = function(graph, jsonData, userClickCallback) {
 		graph.saturationValueMentor = d3.scale.linear()
 							.domain([1,graph.globalInfo.maxMentorStrength])
 							.rangeRound([90,50])
+        all_pub = d3.range(graph.titleList.length)
+        graph.number_pub = graph.titleList.length.toString()
+        //all_pub.shift()
+        printPubList(graph, all_pub)
+        var ele = document.getElementById("pub_list_title");
+            ele.innerHTML = "All "+graph.number_pub+" Publications of  <b>"+ graph.globalInfo.rootName+"</b>";
+
 //		displayStarGraph()
 	}
 

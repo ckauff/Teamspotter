@@ -14,11 +14,35 @@
 
 {% block body %}
 <header>
+	<nav class="navbar navbar-inverse navbar-fixed-top">
+      <div class="container">
+        <div class="navbar-header">
+          <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar" aria-expanded="false" aria-controls="navbar">
+            <span class="sr-only">Toggle navigation</span>
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+          </button>
+          <a class="navbar-brand" href="#">TeamSpotter</a>
+        </div>
+        <div id="navbar" class="navbar-collapse collapse">
+          <form class="navbar-form navbar-right">
+            <div class="form-group">
+              <input type="text" placeholder="Email" class="form-control">
+            </div>
+            <div class="form-group">
+              <input type="password" placeholder="Password" class="form-control">
+            </div>
+            <button type="submit" class="btn btn-success">Sign in</button>
+          </form>
+        </div><!--/.navbar-collapse -->
+      </div>
+    </nav>
 	<div class="jumbotron">
 		<div class="container">
 			<img class="img-responsive img-circle pull-left" src="{% static 'teamspotter/img/spider.jpg' %}" alt="logo" />
 			<h1>TeamSpotter</h1>
-			<p>Some catchy sentence</p>
+			<p>Find out collaborations between Researchers</p>
 		</div>
 	</div>
 </header>
@@ -31,9 +55,10 @@
 		</div>
 
 		<div class="row">
-			<form role="form" id="searchAuthorForm" class="col-md-3 well">
+<!-- 			<form role="form" id="searchAuthorForm" class="col-md-3 well">
+ -->		<form role="form" id="searchAuthorForm" class="navbar-form navbar-left">
 				<div class="form-group">
-					<label for="authorNameInput">Author name</label>
+					<label for="authorNameInput">Full Author Name</label>
 					<input type="text" class="form-control" id="authorNameInput" placeholder="Enter author name" required="">
 				</div>
 				<button type="submit" class="btn btn-default">Search</button>
@@ -45,11 +70,18 @@
 
 			<div id="starGraphDiv" class="col-md-9"></div>
 		</div>
-
-		<div id="listPubDiv">
+		<div class="panel panel-info">
+  			<div class="panel-heading">
+   				 <h3 id="pub_list_title" class="panel-title">Publication List</h3>
+  			</div>
+  			<div id="listPubDiv" class="panel-body">
+    			<ul></ul>
+  			</div>
+		</div>
+<!-- 		<div id="listPubDiv">
 			<h2 id="pubTitle">Publication List</h2>
 			<ul></ul>
-		</div>
+		</div> -->
 	</div>
 </article>
 

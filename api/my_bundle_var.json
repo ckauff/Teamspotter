@@ -1,0 +1,4171 @@
+[
+    {
+        "imports": [
+            "CRCHUM.INSU.Levesque_Renee"
+        ], 
+        "name": "CRCHUM.INSU.Lemieux_Claude", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Beaudry_Francis", 
+            "CRCHUM.INSU.Pelletier_Jean_Pierre", 
+            "CRCHUM.INSU.Fahmi_Hassan", 
+            "CRCHUM.CARDIO.Beaudoin_Gilles", 
+            "CRCHUM.CARDIO.Kauffmann_Claude", 
+            "CRCHUM.IMA.Lussier_Bertrand", 
+            "CRCHUM.INSU.Qi_Shijie", 
+            "CRCHUM.INSU.Wu_Jiangping", 
+            "CRCHUM.INSU.Luo_Hongyu", 
+            "CRCHUM.INSU.Troncy_Eric", 
+            "CRCHUM.INSU.Lajeunesse_Daniel", 
+            "CRCHUM.IMA.Moser_Thomas"
+        ], 
+        "name": "CRCHUM.INSU.Martel_Pelletier_Johanne", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.McCormack_Michael", 
+            "CRCHUM.CANCER.Latour_Mathieu", 
+            "CRCHUM.SOINS.Karakiewicz_Pierre_I", 
+            "CRCHUM.CANCER.Valiquette_Luc", 
+            "CRCHUM.CANCER.Saad_Fred"
+        ], 
+        "name": "CRCHUM.INSU.Benard_Francois", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.IMA.Lussier_Bertrand", 
+            "CRCHUM.INSU.Wu_Jiangping", 
+            "CRCHUM.INSU.Lajeunesse_Daniel", 
+            "CRCHUM.INSU.Luo_Hongyu"
+        ], 
+        "name": "CRCHUM.INSU.Fahmi_Hassan", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Ethier_Jean"
+        ], 
+        "name": "CRCHUM.INSU.Pepin_Marie_Noelle", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Bouin_Mickael", 
+            "CRCHUM.SOINS.Potter_Brian_J", 
+            "CRCHUM.CARDIO.Mansour_Samer", 
+            "CRCHUM.INSU.Lahaie_Raymond"
+        ], 
+        "name": "CRCHUM.INSU.Orlicka_Katarzyna", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Begin_Philippe", 
+            "CRCHUM.INSU.Sarfati_Marika", 
+            "CRCHUM.CANCER.Richard_Carole", 
+            "CRCHUM.CANCER.Soucy_Genevieve", 
+            "CRCHUM.CARDIO.Ferraro_Pasquale", 
+            "CRCHUM.INSU.Lahaie_Raymond"
+        ], 
+        "name": "CRCHUM.INSU.Delespesse_Guy", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Chen_Huifang", 
+            "CRCHUM.NEURO.Hazell_Alan_S"
+        ], 
+        "name": "CRCHUM.INSU.Bemeur_Chantal", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Grandvaux_Nathalie", 
+            "CRCHUM.CANCER.Bertrand_Richard", 
+            "CRCHUM.CARDIO.Berthiaume_Yves", 
+            "CRCHUM.CARDIO.Ferraro_Pasquale", 
+            "CRCHUM.INSU.Grygorczyk_Ryszard"
+        ], 
+        "name": "CRCHUM.INSU.Brochiero_Emmanuelle", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Roger_Michel", 
+            "CRCHUM.INSU.Chen_Huifang", 
+            "CRCHUM.INSU.Cardinal_Heloise", 
+            "CRCHUM.INSU.Daloze_Pierre", 
+            "CRCHUM.INSU.Poirier_Charles"
+        ], 
+        "name": "CRCHUM.INSU.Barama_Azemi", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Savard_Patrice"
+        ], 
+        "name": "CRCHUM.INSU.Luong_Me_Linh", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.IMA.Koenig_Martial", 
+            "CRCHUM.INSU.Dieude_Melanie", 
+            "CRCHUM.IMA.Rich_Eric", 
+            "CRCHUM.IMA.Grodzicky_Tamara"
+        ], 
+        "name": "CRCHUM.INSU.Senecal_Jean_Luc", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.NEURO.Prat_Alexandre", 
+            "CRCHUM.NEURO.Duquette_Pierre"
+        ], 
+        "name": "CRCHUM.INSU.Biernacki_Katarzyna", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CARDIO.Lavoie_Julie_L", 
+            "CRCHUM.CARDIO.Gutkowska_Jolanta", 
+            "CRCHUM.CARDIO.Tremblay_Johanne", 
+            "CRCHUM.CARDIO.Berthiaume_Yves", 
+            "CRCHUM.INSU.Brochiero_Emmanuelle", 
+            "CRCHUM.CARDIO.Hamet_Pavel"
+        ], 
+        "name": "CRCHUM.INSU.Grygorczyk_Ryszard", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Bilodeau_Marc", 
+            "CRCHUM.INSU.Shoukry_Naglaa", 
+            "CRCHUM.RISQUE.Bruneau_Julie", 
+            "CRCHUM.INSU.Rouleau_Danielle", 
+            "CRCHUM.CANCER.Letourneau_Richard", 
+            "CRCHUM.INSU.Lamarre_Daniel", 
+            "CRCHUM.CANCER.Lapointe_Rejean", 
+            "CRCHUM.INSU.Tremblay_Cecile"
+        ], 
+        "name": "CRCHUM.INSU.Willems_Bernard", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Ancuta_Petronela", 
+            "CRCHUM.INSU.Tremblay_Cecile"
+        ], 
+        "name": "CRCHUM.INSU.Chomont_Nicolas", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.SOINS.Karakiewicz_Pierre_I", 
+            "CRCHUM.INSU.Paquet_Michel_R", 
+            "CRCHUM.INSU.Dieude_Melanie", 
+            "CRCHUM.INSU.Levesque_Renee", 
+            "CRCHUM.INSU.Roger_Michel", 
+            "CRCHUM.SOINS.Lelorier_Jacques", 
+            "CRCHUM.INSU.Qi_Shijie", 
+            "CRCHUM.CARDIO.Roy_Louise", 
+            "CRCHUM.INSU.Barama_Azemi", 
+            "CRCHUM.INSU.Fortin_Claude", 
+            "CRCHUM.RISQUE.Le_Lorier_Jacques", 
+            "CRCHUM.INSU.Girardin_Catherine", 
+            "CRCHUM.INSU.Renoult_Edith"
+        ], 
+        "name": "CRCHUM.INSU.Cardinal_Heloise", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CARDIO.Berthiaume_Yves", 
+            "CRCHUM.INSU.Levesque_Renee"
+        ], 
+        "name": "CRCHUM.INSU.Lavoie_Annick", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Chomont_Nicolas", 
+            "CRCHUM.CANCER.Lapointe_Rejean", 
+            "CRCHUM.INSU.Tremblay_Cecile", 
+            "CRCHUM.INSU.Grandvaux_Nathalie", 
+            "CRCHUM.RISQUE.Bruneau_Julie"
+        ], 
+        "name": "CRCHUM.INSU.Ancuta_Petronela", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Gauthier_Philippe", 
+            "CRCHUM.INSU.Rouleau_Danielle", 
+            "CRCHUM.INSU.Roger_Michel", 
+            "CRCHUM.RISQUE.Koushik_Anita", 
+            "CRCHUM.CANCER.Provencher_Diane", 
+            "CRCHUM.CANCER.Sauthier_Philippe", 
+            "CRCHUM.INSU.Fortin_Claude", 
+            "CRCHUM.INSU.Tremblay_Cecile"
+        ], 
+        "name": "CRCHUM.INSU.Coutlee_Francois", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.RISQUE.Bruneau_Julie", 
+            "CRCHUM.INSU.Coutlee_Francois", 
+            "CRCHUM.INSU.Toma_Emil", 
+            "CRCHUM.CANCER.Lemieux_Bernard", 
+            "CRCHUM.INSU.Roger_Michel", 
+            "CRCHUM.INSU.Willems_Bernard", 
+            "CRCHUM.INSU.Fortin_Claude", 
+            "CRCHUM.INSU.Tremblay_Cecile"
+        ], 
+        "name": "CRCHUM.INSU.Rouleau_Danielle", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CARDIO.Chan_John_S_D", 
+            "CRCHUM.CARDIO.Poirier_Claude"
+        ], 
+        "name": "CRCHUM.INSU.Ethier_Jean", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Olivie_Damien", 
+            "CRCHUM.IMA.Tang_An", 
+            "CRCHUM.IMA.Soulez_Gilles"
+        ], 
+        "name": "CRCHUM.INSU.Castel_Helene", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Chen_Huifang", 
+            "CRCHUM.CARDIO.Zafarullah_Muhammad", 
+            "CRCHUM.INSU.Qi_Shijie", 
+            "CRCHUM.INSU.Barama_Azemi"
+        ], 
+        "name": "CRCHUM.INSU.Daloze_Pierre", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Lapointe_Real", 
+            "CRCHUM.INSU.Bilodeau_Marc", 
+            "CRCHUM.INSU.Roy_Andre", 
+            "CRCHUM.CANCER.Dagenais_Michel"
+        ], 
+        "name": "CRCHUM.INSU.Marleau_Denis", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Roger_Michel", 
+            "CRCHUM.INSU.Finzi_Andres", 
+            "CRCHUM.INSU.Tremblay_Cecile"
+        ], 
+        "name": "CRCHUM.INSU.Kaufmann_Daniel", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Chomont_Nicolas", 
+            "CRCHUM.INSU.Ancuta_Petronela", 
+            "CRCHUM.SOINS.Lelorier_Jacques", 
+            "CRCHUM.INSU.Rouleau_Danielle", 
+            "CRCHUM.INSU.Finzi_Andres", 
+            "CRCHUM.INSU.Coutlee_Francois", 
+            "CRCHUM.INSU.Roger_Michel", 
+            "CRCHUM.SOINS.Durand_Madeleine", 
+            "CRCHUM.INSU.De_Pokomandy_Alexandra", 
+            "CRCHUM.SOINS.Cote_Jose", 
+            "CRCHUM.INSU.Willems_Bernard", 
+            "CRCHUM.INSU.Fortin_Claude", 
+            "CRCHUM.CANCER.Lapointe_Rejean", 
+            "CRCHUM.INSU.Toma_Emil", 
+            "CRCHUM.RISQUE.Bruneau_Julie"
+        ], 
+        "name": "CRCHUM.INSU.Tremblay_Cecile", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Fahmi_Hassan", 
+            "CRCHUM.IMA.Lussier_Bertrand", 
+            "CRCHUM.INSU.Troncy_Eric", 
+            "CRCHUM.INSU.Pelletier_Jean_Pierre"
+        ], 
+        "name": "CRCHUM.INSU.Lajeunesse_Daniel", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Bilodeau_Marc", 
+            "CRCHUM.RISQUE.Bruneau_Julie", 
+            "CRCHUM.NEURO.Vande_Velde_Christine", 
+            "CRCHUM.INSU.Willems_Bernard", 
+            "CRCHUM.SOINS.Beaulieu_Pierre", 
+            "CRCHUM.INSU.Grandvaux_Nathalie"
+        ], 
+        "name": "CRCHUM.INSU.Lamarre_Daniel", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Chen_Huifang", 
+            "CRCHUM.CARDIO.Lavoie_Julie_L", 
+            "CRCHUM.CARDIO.Tremblay_Johanne", 
+            "CRCHUM.INSU.Luo_Hongyu", 
+            "CRCHUM.INSU.Fahmi_Hassan", 
+            "CRCHUM.INSU.Qi_Shijie", 
+            "CRCHUM.CANCER.Bertrand_Richard", 
+            "CRCHUM.IMA.Cloutier_Guy"
+        ], 
+        "name": "CRCHUM.INSU.Wu_Jiangping", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Soulieres_Denis", 
+            "CRCHUM.INSU.Cardinal_Heloise", 
+            "CRCHUM.INSU.Coutlee_Francois", 
+            "CRCHUM.INSU.Rouleau_Danielle", 
+            "CRCHUM.INSU.Toma_Emil", 
+            "CRCHUM.INSU.Levesque_Renee", 
+            "CRCHUM.INSU.Roger_Michel", 
+            "CRCHUM.CANCER.Cormier_Beatrice", 
+            "CRCHUM.INSU.Tremblay_Cecile", 
+            "CRCHUM.INSU.Girardin_Catherine", 
+            "CRCHUM.INSU.Renoult_Edith"
+        ], 
+        "name": "CRCHUM.INSU.Fortin_Claude", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Liberman_Moishe", 
+            "CRCHUM.CARDIO.Guertin_Louis", 
+            "CRCHUM.CARDIO.Ferraro_Pasquale"
+        ], 
+        "name": "CRCHUM.INSU.Danino_Michel_Alain", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Brochiero_Emmanuelle", 
+            "CRCHUM.CARDIO.Ferraro_Pasquale"
+        ], 
+        "name": "CRCHUM.INSU.Desrosiers_Martin_Yvon", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Cardinal_Heloise", 
+            "CRCHUM.INSU.Fortin_Claude", 
+            "CRCHUM.INSU.Levesque_Renee", 
+            "CRCHUM.INSU.Renoult_Edith"
+        ], 
+        "name": "CRCHUM.INSU.Girardin_Catherine", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CARDIO.Roy_Louise", 
+            "CRCHUM.INSU.Bollee_Guillaume"
+        ], 
+        "name": "CRCHUM.INSU.Brachemi_Soumeya", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Troncy_Eric", 
+            "CRCHUM.IMA.Lussier_Bertrand", 
+            "CRCHUM.CARDIO.Girard_Dominique", 
+            "CRCHUM.IMA.Chorfi_Younes"
+        ], 
+        "name": "CRCHUM.INSU.Beaudry_Francis", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.IMA.Soulez_Gilles", 
+            "CRCHUM.CANCER.Wong_Philip", 
+            "CRCHUM.RISQUE.Bruneau_Julie", 
+            "CRCHUM.CARDIO.Kauffmann_Claude", 
+            "CRCHUM.SOINS.Brissette_Suzanne", 
+            "CRCHUM.INSU.Marleau_Denis", 
+            "CRCHUM.INSU.Roy_Andre", 
+            "CRCHUM.INSU.Lamarre_Daniel", 
+            "CRCHUM.INSU.Willems_Bernard", 
+            "CRCHUM.INSU.Grandvaux_Nathalie", 
+            "CRCHUM.CANCER.Bertrand_Richard", 
+            "CRCHUM.IMA.Tang_An"
+        ], 
+        "name": "CRCHUM.INSU.Bilodeau_Marc", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Bouin_Mickael", 
+            "CRCHUM.INSU.Orlicka_Katarzyna", 
+            "CRCHUM.INSU.Begin_Philippe", 
+            "CRCHUM.INSU.Sarfati_Marika", 
+            "CRCHUM.INSU.Delespesse_Guy", 
+            "CRCHUM.CARDIO.Ferraro_Pasquale", 
+            "CRCHUM.CANCER.Soucy_Genevieve", 
+            "CRCHUM.CANCER.Richard_Carole"
+        ], 
+        "name": "CRCHUM.INSU.Lahaie_Raymond", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CARDIO.Noiseux_Nicolas", 
+            "CRCHUM.INSU.Cardinal_Heloise", 
+            "CRCHUM.SOINS.Karakiewicz_Pierre_I", 
+            "CRCHUM.INSU.Bouin_Mickael", 
+            "CRCHUM.IMA.Soulez_Gilles", 
+            "CRCHUM.INSU.Dieude_Melanie", 
+            "CRCHUM.INSU.Qi_Shijie", 
+            "CRCHUM.INSU.Levesque_Renee", 
+            "CRCHUM.INSU.Roger_Michel", 
+            "CRCHUM.IMA.Lerouge_Sophie", 
+            "CRCHUM.INSU.Wu_Jiangping", 
+            "CRCHUM.INSU.Doucet_Hubert", 
+            "CRCHUM.INSU.Barama_Azemi", 
+            "CRCHUM.NEURO.Prat_Alexandre", 
+            "CRCHUM.INSU.Fortin_Claude", 
+            "CRCHUM.RISQUE.Le_Lorier_Jacques", 
+            "CRCHUM.CARDIO.Chan_John_S_D", 
+            "CRCHUM.INSU.Girardin_Catherine", 
+            "CRCHUM.INSU.Renoult_Edith"
+        ], 
+        "name": "CRCHUM.INSU.Hebert_Marie_Josee", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Begin_Philippe", 
+            "CRCHUM.NEURO.Rouleau_Isabelle"
+        ], 
+        "name": "CRCHUM.INSU.Paradis_Louis", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Roger_Michel"
+        ], 
+        "name": "CRCHUM.INSU.Olivier_Martin", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Biron_Guy", 
+            "CRCHUM.INSU.Begin_Philippe", 
+            "CRCHUM.INSU.Delespesse_Guy", 
+            "CRCHUM.CANCER.Richard_Carole", 
+            "CRCHUM.CANCER.Soucy_Genevieve", 
+            "CRCHUM.CARDIO.Ferraro_Pasquale", 
+            "CRCHUM.INSU.Lahaie_Raymond"
+        ], 
+        "name": "CRCHUM.INSU.Sarfati_Marika", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Ancuta_Petronela", 
+            "CRCHUM.SOINS.Lelorier_Jacques", 
+            "CRCHUM.INSU.Rouleau_Danielle", 
+            "CRCHUM.INSU.Roger_Michel", 
+            "CRCHUM.SOINS.Durand_Madeleine", 
+            "CRCHUM.INSU.Willems_Bernard", 
+            "CRCHUM.INSU.Fortin_Claude", 
+            "CRCHUM.INSU.Tremblay_Cecile", 
+            "CRCHUM.RISQUE.Bruneau_Julie"
+        ], 
+        "name": "CRCHUM.INSU.Baril_Jean_Guy", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Beaudry_Francis", 
+            "CRCHUM.INSU.Fahmi_Hassan", 
+            "CRCHUM.CARDIO.Kauffmann_Claude", 
+            "CRCHUM.IMA.Lussier_Bertrand", 
+            "CRCHUM.INSU.Lajeunesse_Daniel", 
+            "CRCHUM.CARDIO.Beaudoin_Gilles", 
+            "CRCHUM.INSU.Troncy_Eric", 
+            "CRCHUM.IMA.Moser_Thomas"
+        ], 
+        "name": "CRCHUM.INSU.Pelletier_Jean_Pierre", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Rouleau_Danielle", 
+            "CRCHUM.INSU.Fortin_Claude", 
+            "CRCHUM.INSU.Tremblay_Cecile"
+        ], 
+        "name": "CRCHUM.INSU.Toma_Emil", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.SOINS.Choiniere_Manon"
+        ], 
+        "name": "CRCHUM.INSU.Nedelec_Bernadette", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Lapointe_Real", 
+            "CRCHUM.CANCER.Letourneau_Richard", 
+            "CRCHUM.INSU.Bouin_Mickael", 
+            "CRCHUM.INSU.Roy_Andre", 
+            "CRCHUM.CANCER.Dagenais_Michel", 
+            "CRCHUM.CANCER.Soucy_Genevieve", 
+            "CRCHUM.INSU.Rakel_Agnes"
+        ], 
+        "name": "CRCHUM.INSU.Vincent_Catherine", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Cardinal_Heloise", 
+            "CRCHUM.INSU.Lavoie_Annick", 
+            "CRCHUM.CARDIO.Berthiaume_Yves", 
+            "CRCHUM.INSU.Lemieux_Claude", 
+            "CRCHUM.CARDIO.Roy_Louise", 
+            "CRCHUM.INSU.Fortin_Claude", 
+            "CRCHUM.INSU.Girardin_Catherine", 
+            "CRCHUM.INSU.Renoult_Edith"
+        ], 
+        "name": "CRCHUM.INSU.Levesque_Renee", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Sauthier_Philippe"
+        ], 
+        "name": "CRCHUM.INSU.Funaro_Deana", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Cardinal_Heloise"
+        ], 
+        "name": "CRCHUM.INSU.Paquet_Michel_R", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Willems_Bernard", 
+            "CRCHUM.CANCER.Lapointe_Rejean", 
+            "CRCHUM.RISQUE.Bruneau_Julie", 
+            "CRCHUM.INSU.Ancuta_Petronela"
+        ], 
+        "name": "CRCHUM.INSU.Shoukry_Naglaa", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Chen_Huifang", 
+            "CRCHUM.IMA.Soulez_Gilles", 
+            "CRCHUM.CARDIO.Lavoie_Julie_L", 
+            "CRCHUM.CARDIO.Tremblay_Johanne", 
+            "CRCHUM.INSU.Daloze_Pierre", 
+            "CRCHUM.INSU.Luo_Hongyu", 
+            "CRCHUM.INSU.Dieude_Melanie", 
+            "CRCHUM.INSU.Cardinal_Heloise", 
+            "CRCHUM.IMA.Lerouge_Sophie", 
+            "CRCHUM.INSU.Wu_Jiangping", 
+            "CRCHUM.IMA.Heon_Helene", 
+            "CRCHUM.IMA.Cloutier_Guy"
+        ], 
+        "name": "CRCHUM.INSU.Qi_Shijie", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Delespesse_Guy"
+        ], 
+        "name": "CRCHUM.INSU.Renzi_Paolo", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Stagg_John", 
+            "CRCHUM.CANCER.Lapointe_Rejean"
+        ], 
+        "name": "CRCHUM.INSU.Mourad_Walid", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Roger_Michel", 
+            "CRCHUM.INSU.Tremblay_Cecile"
+        ], 
+        "name": "CRCHUM.INSU.Finzi_Andres", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CARDIO.Zafarullah_Muhammad", 
+            "CRCHUM.CARDIO.Tremblay_Johanne", 
+            "CRCHUM.INSU.Daloze_Pierre", 
+            "CRCHUM.INSU.Bemeur_Chantal", 
+            "CRCHUM.CARDIO.Hamet_Pavel", 
+            "CRCHUM.INSU.Qi_Shijie", 
+            "CRCHUM.INSU.Wu_Jiangping", 
+            "CRCHUM.INSU.Barama_Azemi"
+        ], 
+        "name": "CRCHUM.INSU.Chen_Huifang", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.NEURO.Bouthillier_Alain", 
+            "CRCHUM.NEURO.Hazell_Alan_S"
+        ], 
+        "name": "CRCHUM.INSU.Rose_Christopher", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Vincent_Catherine", 
+            "CRCHUM.CANCER.Soucy_Genevieve", 
+            "CRCHUM.INSU.Orlicka_Katarzyna", 
+            "CRCHUM.INSU.Lahaie_Raymond"
+        ], 
+        "name": "CRCHUM.INSU.Bouin_Mickael", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Soucy_Genevieve", 
+            "CRCHUM.INSU.Sarfati_Marika", 
+            "CRCHUM.CANCER.Richard_Carole", 
+            "CRCHUM.INSU.Lahaie_Raymond"
+        ], 
+        "name": "CRCHUM.INSU.Bernard_Edmond_Jean", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.IMA.Koenig_Martial", 
+            "CRCHUM.INSU.Cardinal_Heloise", 
+            "CRCHUM.INSU.Qi_Shijie"
+        ], 
+        "name": "CRCHUM.INSU.Dieude_Melanie", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Paradis_Louis", 
+            "CRCHUM.INSU.Delespesse_Guy", 
+            "CRCHUM.INSU.Sarfati_Marika", 
+            "CRCHUM.CARDIO.Ferraro_Pasquale", 
+            "CRCHUM.CANCER.Soucy_Genevieve", 
+            "CRCHUM.CANCER.Richard_Carole", 
+            "CRCHUM.INSU.Lahaie_Raymond"
+        ], 
+        "name": "CRCHUM.INSU.Begin_Philippe", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Vincent_Catherine", 
+            "CRCHUM.CANCER.Boucher_Andree", 
+            "CRCHUM.CARDIO.Roy_Louise", 
+            "CRCHUM.CARDIO.D'Amour_Pierre", 
+            "CRCHUM.SOINS.Lelorier_Jacques"
+        ], 
+        "name": "CRCHUM.INSU.Rakel_Agnes", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Cardinal_Heloise", 
+            "CRCHUM.RISQUE.Bruneau_Julie", 
+            "CRCHUM.INSU.Coutlee_Francois", 
+            "CRCHUM.INSU.Rouleau_Danielle", 
+            "CRCHUM.INSU.Finzi_Andres", 
+            "CRCHUM.INSU.Olivier_Martin", 
+            "CRCHUM.NEURO.Rouleau_Isabelle", 
+            "CRCHUM.INSU.Baril_Jean_Guy", 
+            "CRCHUM.RISQUE.Koushik_Anita", 
+            "CRCHUM.CANCER.Provencher_Diane", 
+            "CRCHUM.INSU.Barama_Azemi", 
+            "CRCHUM.INSU.Fortin_Claude", 
+            "CRCHUM.INSU.Tremblay_Cecile", 
+            "CRCHUM.INSU.Poirier_Charles"
+        ], 
+        "name": "CRCHUM.INSU.Roger_Michel", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Lapointe_Real", 
+            "CRCHUM.RISQUE.Bruneau_Julie", 
+            "CRCHUM.IMA.Villeneuve_Edith", 
+            "CRCHUM.CARDIO.Roy_Louise", 
+            "CRCHUM.INSU.Willems_Bernard", 
+            "CRCHUM.INSU.Fortin_Claude", 
+            "CRCHUM.INSU.Tremblay_Cecile"
+        ], 
+        "name": "CRCHUM.INSU.Villeneuve_Jean_Pierre", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Rouleau_Danielle", 
+            "CRCHUM.SOINS.Cote_Jose", 
+            "CRCHUM.INSU.Tremblay_Cecile", 
+            "CRCHUM.INSU.Coutlee_Francois"
+        ], 
+        "name": "CRCHUM.INSU.De_Pokomandy_Alexandra", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Lapointe_Real", 
+            "CRCHUM.INSU.Bilodeau_Marc", 
+            "CRCHUM.SOINS.Karakiewicz_Pierre_I", 
+            "CRCHUM.CANCER.Letourneau_Richard", 
+            "CRCHUM.CANCER.McCormack_Michael", 
+            "CRCHUM.IMA.Aissaoui_Rachid", 
+            "CRCHUM.IMA.Tetreault_Patrice", 
+            "CRCHUM.INSU.Marleau_Denis", 
+            "CRCHUM.IMA.Hagemeister_Nicola", 
+            "CRCHUM.INSU.Vincent_Catherine", 
+            "CRCHUM.CANCER.Turcotte_Simon", 
+            "CRCHUM.CANCER.Dagenais_Michel", 
+            "CRCHUM.SOINS.Lepanto_Luigi"
+        ], 
+        "name": "CRCHUM.INSU.Roy_Andre", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Cardinal_Heloise", 
+            "CRCHUM.INSU.Paquet_Michel_R", 
+            "CRCHUM.INSU.Doucet_Hubert", 
+            "CRCHUM.INSU.Levesque_Renee", 
+            "CRCHUM.INSU.Fortin_Claude", 
+            "CRCHUM.INSU.Girardin_Catherine", 
+            "CRCHUM.INSU.Renoult_Edith"
+        ], 
+        "name": "CRCHUM.INSU.Fortin_Marie_Chantal", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CARDIO.Lavoie_Julie_L", 
+            "CRCHUM.CARDIO.Tremblay_Johanne", 
+            "CRCHUM.INSU.Fahmi_Hassan", 
+            "CRCHUM.INSU.Qi_Shijie", 
+            "CRCHUM.INSU.Wu_Jiangping", 
+            "CRCHUM.IMA.Cloutier_Guy", 
+            "CRCHUM.CANCER.Bertrand_Richard"
+        ], 
+        "name": "CRCHUM.INSU.Luo_Hongyu", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Beaudry_Francis", 
+            "CRCHUM.IMA.Chorfi_Younes", 
+            "CRCHUM.NEURO.Blaise_Gilbert", 
+            "CRCHUM.CARDIO.Gutkowska_Jolanta", 
+            "CRCHUM.INSU.Lajeunesse_Daniel", 
+            "CRCHUM.IMA.Lussier_Bertrand"
+        ], 
+        "name": "CRCHUM.INSU.Troncy_Eric", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Bilodeau_Marc", 
+            "CRCHUM.INSU.Ancuta_Petronela", 
+            "CRCHUM.CARDIO.Berthiaume_Yves", 
+            "CRCHUM.INSU.Brochiero_Emmanuelle", 
+            "CRCHUM.INSU.Lamarre_Daniel", 
+            "CRCHUM.NEURO.Vande_Velde_Christine", 
+            "CRCHUM.CANCER.Lapointe_Rejean"
+        ], 
+        "name": "CRCHUM.INSU.Grandvaux_Nathalie", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Brachemi_Soumeya"
+        ], 
+        "name": "CRCHUM.INSU.Bollee_Guillaume", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Roger_Michel", 
+            "CRCHUM.IMA.Soulez_Gilles", 
+            "CRCHUM.CARDIO.Ruel_Monique", 
+            "CRCHUM.CARDIO.Berthiaume_Yves", 
+            "CRCHUM.NEURO.Girard_Francois", 
+            "CRCHUM.SOINS.Choiniere_Manon", 
+            "CRCHUM.CARDIO.Noiseux_Nicolas", 
+            "CRCHUM.NEURO.Denault_Andre", 
+            "CRCHUM.INSU.Barama_Azemi", 
+            "CRCHUM.CARDIO.Boudreault_Daniel", 
+            "CRCHUM.CANCER.Martin_Jocelyne", 
+            "CRCHUM.CARDIO.Therasse_Eric", 
+            "CRCHUM.CARDIO.Ferraro_Pasquale"
+        ], 
+        "name": "CRCHUM.INSU.Poirier_Charles", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Fortin_Claude", 
+            "CRCHUM.INSU.Levesque_Renee", 
+            "CRCHUM.INSU.Cardinal_Heloise", 
+            "CRCHUM.INSU.Girardin_Catherine"
+        ], 
+        "name": "CRCHUM.INSU.Renoult_Edith", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Letourneau_Richard", 
+            "CRCHUM.CARDIO.D'Amour_Pierre", 
+            "CRCHUM.INSU.Marleau_Denis", 
+            "CRCHUM.INSU.Roy_Andre", 
+            "CRCHUM.CANCER.Turcotte_Simon", 
+            "CRCHUM.CANCER.Dagenais_Michel", 
+            "CRCHUM.INSU.Vincent_Catherine", 
+            "CRCHUM.SOINS.Lepanto_Luigi"
+        ], 
+        "name": "CRCHUM.CANCER.Lapointe_Real", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Soulieres_Denis", 
+            "CRCHUM.CANCER.Charpentier_Danielle", 
+            "CRCHUM.IMA.Soulez_Gilles", 
+            "CRCHUM.CANCER.Barkati_Maroie", 
+            "CRCHUM.CANCER.Gauthier_Philippe", 
+            "CRCHUM.CARDIO.Therasse_Eric", 
+            "CRCHUM.CANCER.Roberge_David", 
+            "CRCHUM.CANCER.Taussky_Daniel", 
+            "CRCHUM.CANCER.Christopoulos_Apostolos", 
+            "CRCHUM.CANCER.Masucci_Giuseppina_Laura", 
+            "CRCHUM.CANCER.Lambert_Carole", 
+            "CRCHUM.CANCER.Saad_Fred", 
+            "CRCHUM.CANCER.Coulombe_Genevieve", 
+            "CRCHUM.CANCER.Provencher_Diane", 
+            "CRCHUM.CANCER.Lavertu_Sophie", 
+            "CRCHUM.CARDIO.Guertin_Louis", 
+            "CRCHUM.CANCER.Delouya_Guila", 
+            "CRCHUM.CANCER.Filion_Edith"
+        ], 
+        "name": "CRCHUM.CANCER.Donath_David", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Gauthier_Philippe", 
+            "CRCHUM.CANCER.Soulieres_Denis", 
+            "CRCHUM.CANCER.Donath_David", 
+            "CRCHUM.CANCER.Taussky_Daniel", 
+            "CRCHUM.CANCER.Charpentier_Danielle", 
+            "CRCHUM.CANCER.Provencher_Diane", 
+            "CRCHUM.CANCER.Coulombe_Genevieve", 
+            "CRCHUM.CANCER.Sauthier_Philippe", 
+            "CRCHUM.CARDIO.Guertin_Louis", 
+            "CRCHUM.CANCER.Delouya_Guila"
+        ], 
+        "name": "CRCHUM.CANCER.Barkati_Maroie", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Ghosn_Pierre", 
+            "CRCHUM.SOINS.Shedid_Daniel", 
+            "CRCHUM.CANCER.Lapointe_Rejean", 
+            "CRCHUM.CANCER.Turcotte_Simon", 
+            "CRCHUM.CANCER.Moumdjian_Robert"
+        ], 
+        "name": "CRCHUM.CANCER.Nassif_Edgar", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Bilodeau_Marc", 
+            "CRCHUM.CANCER.Lapointe_Rejean", 
+            "CRCHUM.CANCER.Bertrand_Richard"
+        ], 
+        "name": "CRCHUM.CANCER.Santos_Manuela", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CARDIO.Poirier_Claude", 
+            "CRCHUM.NEURO.Arbour_Nathalie", 
+            "CRCHUM.INSU.Danino_Michel_Alain", 
+            "CRCHUM.CANCER.Latour_Mathieu", 
+            "CRCHUM.CARDIO.Noiseux_Nicolas", 
+            "CRCHUM.CANCER.Martin_Jocelyne", 
+            "CRCHUM.CANCER.Lapointe_Rejean", 
+            "CRCHUM.IMA.Harris_Patrick", 
+            "CRCHUM.CARDIO.Ferraro_Pasquale"
+        ], 
+        "name": "CRCHUM.CANCER.Liberman_Moishe", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Zorn_Kevin", 
+            "CRCHUM.SOINS.Karakiewicz_Pierre_I", 
+            "CRCHUM.INSU.Benard_Francois", 
+            "CRCHUM.CANCER.McCormack_Michael", 
+            "CRCHUM.CANCER.Latour_Mathieu", 
+            "CRCHUM.CANCER.Saad_Fred", 
+            "CRCHUM.CANCER.Richard_Carole"
+        ], 
+        "name": "CRCHUM.CANCER.Valiquette_Luc", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Gauthier_Philippe", 
+            "CRCHUM.CANCER.Barkati_Maroie", 
+            "CRCHUM.INSU.Coutlee_Francois", 
+            "CRCHUM.CANCER.Provencher_Diane", 
+            "CRCHUM.CANCER.Cormier_Beatrice", 
+            "CRCHUM.INSU.Funaro_Deana", 
+            "CRCHUM.CANCER.Samouelian_Vanessa"
+        ], 
+        "name": "CRCHUM.CANCER.Sauthier_Philippe", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Robidoux_Andre", 
+            "CRCHUM.SOINS.Karakiewicz_Pierre_I", 
+            "CRCHUM.NEURO.Arbour_Nathalie", 
+            "CRCHUM.CANCER.Liberman_Moishe", 
+            "CRCHUM.CANCER.Latour_Mathieu", 
+            "CRCHUM.CANCER.Stagg_John", 
+            "CRCHUM.CANCER.Provencher_Diane", 
+            "CRCHUM.CANCER.Saad_Fred", 
+            "CRCHUM.CANCER.Martin_Jocelyne", 
+            "CRCHUM.CANCER.Lapointe_Rejean", 
+            "CRCHUM.CANCER.Rodier_Francis"
+        ], 
+        "name": "CRCHUM.CANCER.Mes_Masson_Anne_Marie", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Soulieres_Denis", 
+            "CRCHUM.CANCER.Donath_David", 
+            "CRCHUM.NEURO.Saliba_Issam", 
+            "CRCHUM.CANCER.Charpentier_Danielle", 
+            "CRCHUM.CANCER.Lambert_Louise", 
+            "CRCHUM.CANCER.Ayad_Tareck", 
+            "CRCHUM.CARDIO.Guertin_Louis", 
+            "CRCHUM.CANCER.Filion_Edith"
+        ], 
+        "name": "CRCHUM.CANCER.Christopoulos_Apostolos", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Richard_Carole"
+        ], 
+        "name": "CRCHUM.CANCER.Loungnarath_Rasmy", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Soulieres_Denis", 
+            "CRCHUM.CANCER.Del_Vecchio_Pierre", 
+            "CRCHUM.CANCER.Charpentier_Danielle"
+        ], 
+        "name": "CRCHUM.CANCER.Ayoub_Jean_Pierre", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Robidoux_Andre"
+        ], 
+        "name": "CRCHUM.CANCER.Martin_Ginette", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Fortin_Claude", 
+            "CRCHUM.CANCER.Sauthier_Philippe"
+        ], 
+        "name": "CRCHUM.CANCER.Cormier_Beatrice", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Roberge_David", 
+            "CRCHUM.CANCER.Lambert_Louise", 
+            "CRCHUM.CANCER.Filion_Edith"
+        ], 
+        "name": "CRCHUM.CANCER.Campeau_Marie_Pierre", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Soulieres_Denis", 
+            "CRCHUM.CANCER.Charpentier_Danielle", 
+            "CRCHUM.SOINS.Shedid_Daniel", 
+            "CRCHUM.NEURO.Saliba_Issam", 
+            "CRCHUM.CANCER.Del_Vecchio_Pierre", 
+            "CRCHUM.CANCER.Christopoulos_Apostolos", 
+            "CRCHUM.CANCER.Lambert_Louise", 
+            "CRCHUM.CARDIO.Guertin_Louis", 
+            "CRCHUM.CANCER.Moumdjian_Robert", 
+            "CRCHUM.CANCER.Filion_Edith"
+        ], 
+        "name": "CRCHUM.CANCER.Ayad_Tareck", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Rakel_Agnes"
+        ], 
+        "name": "CRCHUM.CANCER.Boucher_Andree", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.IMA.Soulez_Gilles", 
+            "CRCHUM.INSU.Castel_Helene", 
+            "CRCHUM.CARDIO.Kauffmann_Claude", 
+            "CRCHUM.CANCER.Turcotte_Simon", 
+            "CRCHUM.SOINS.Lepanto_Luigi", 
+            "CRCHUM.IMA.Tang_An"
+        ], 
+        "name": "CRCHUM.CANCER.Olivie_Damien", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Bouin_Mickael", 
+            "CRCHUM.INSU.Begin_Philippe", 
+            "CRCHUM.INSU.Sarfati_Marika", 
+            "CRCHUM.INSU.Delespesse_Guy", 
+            "CRCHUM.INSU.Vincent_Catherine", 
+            "CRCHUM.CARDIO.Ferraro_Pasquale", 
+            "CRCHUM.CANCER.Dagenais_Michel", 
+            "CRCHUM.CANCER.Richard_Carole", 
+            "CRCHUM.INSU.Lahaie_Raymond"
+        ], 
+        "name": "CRCHUM.CANCER.Soucy_Genevieve", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Sauthier_Philippe"
+        ], 
+        "name": "CRCHUM.CANCER.Samouelian_Vanessa", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.SOINS.Daneault_Serge", 
+            "CRCHUM.CANCER.Saad_Fred"
+        ], 
+        "name": "CRCHUM.CANCER.Yelle_Louise", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Royal_Isabelle"
+        ], 
+        "name": "CRCHUM.CANCER.Labrecque_Lyne", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Charpentier_Danielle", 
+            "CRCHUM.CANCER.Belanger_Karl", 
+            "CRCHUM.CANCER.Donath_David", 
+            "CRCHUM.CANCER.Barkati_Maroie", 
+            "CRCHUM.CANCER.Olney_Harold_J", 
+            "CRCHUM.CANCER.Florescu_Marie", 
+            "CRCHUM.INSU.Fortin_Claude", 
+            "CRCHUM.CANCER.Del_Vecchio_Pierre", 
+            "CRCHUM.CANCER.Taussky_Daniel", 
+            "CRCHUM.CANCER.Coulombe_Genevieve", 
+            "CRCHUM.CANCER.Christopoulos_Apostolos", 
+            "CRCHUM.CANCER.Tehfe_Mustapha", 
+            "CRCHUM.CANCER.Saad_Fred", 
+            "CRCHUM.CANCER.Ayad_Tareck", 
+            "CRCHUM.CANCER.Lambert_Louise", 
+            "CRCHUM.CANCER.Blais_Normand", 
+            "CRCHUM.CARDIO.Guertin_Louis", 
+            "CRCHUM.CANCER.Delouya_Guila", 
+            "CRCHUM.CANCER.Filion_Edith"
+        ], 
+        "name": "CRCHUM.CANCER.Soulieres_Denis", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Bilodeau_Marc", 
+            "CRCHUM.SOINS.Karakiewicz_Pierre_I", 
+            "CRCHUM.CANCER.Saad_Fred", 
+            "CRCHUM.NEURO.Vande_Velde_Christine"
+        ], 
+        "name": "CRCHUM.CANCER.Wong_Philip", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Stagg_John", 
+            "CRCHUM.CANCER.Labrecque_Lyne"
+        ], 
+        "name": "CRCHUM.CANCER.Royal_Isabelle", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Lapointe_Real", 
+            "CRCHUM.INSU.Vincent_Catherine", 
+            "CRCHUM.CANCER.Turcotte_Simon", 
+            "CRCHUM.CANCER.Dagenais_Michel", 
+            "CRCHUM.INSU.Roy_Andre", 
+            "CRCHUM.SOINS.Lepanto_Luigi", 
+            "CRCHUM.CANCER.Richard_Carole"
+        ], 
+        "name": "CRCHUM.CANCER.Letourneau_Richard", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Donath_David", 
+            "CRCHUM.CANCER.Taussky_Daniel", 
+            "CRCHUM.NEURO.Weill_Alain", 
+            "CRCHUM.CANCER.Lambert_Louise", 
+            "CRCHUM.CARDIO.Raymond_Jean", 
+            "CRCHUM.IMA.Menard_Cynthia", 
+            "CRCHUM.CARDIO.Roy_Daniel", 
+            "CRCHUM.CANCER.Filion_Edith"
+        ], 
+        "name": "CRCHUM.CANCER.Roberge_David", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Donath_David", 
+            "CRCHUM.SOINS.Karakiewicz_Pierre_I", 
+            "CRCHUM.CANCER.McCormack_Michael", 
+            "CRCHUM.CANCER.Taussky_Daniel", 
+            "CRCHUM.CANCER.Latour_Mathieu", 
+            "CRCHUM.CANCER.Lambert_Carole", 
+            "CRCHUM.CANCER.Valiquette_Luc", 
+            "CRCHUM.CANCER.Saad_Fred", 
+            "CRCHUM.CANCER.Delouya_Guila"
+        ], 
+        "name": "CRCHUM.CANCER.Zorn_Kevin", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Lapointe_Real", 
+            "CRCHUM.CANCER.Letourneau_Richard", 
+            "CRCHUM.INSU.Roy_Andre", 
+            "CRCHUM.CANCER.Turcotte_Simon", 
+            "CRCHUM.CANCER.Dagenais_Michel", 
+            "CRCHUM.SOINS.Lepanto_Luigi", 
+            "CRCHUM.IMA.Tang_An"
+        ], 
+        "name": "CRCHUM.CANCER.Vandenbroucke_Menu_Franck", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Rouleau_Danielle", 
+            "CRCHUM.CANCER.Olney_Harold_J"
+        ], 
+        "name": "CRCHUM.CANCER.Lemieux_Bernard", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Soulieres_Denis", 
+            "CRCHUM.CANCER.Belanger_Karl", 
+            "CRCHUM.CANCER.Donath_David", 
+            "CRCHUM.CANCER.Barkati_Maroie", 
+            "CRCHUM.CANCER.Del_Vecchio_Pierre", 
+            "CRCHUM.CANCER.Christopoulos_Apostolos", 
+            "CRCHUM.CANCER.Ayad_Tareck", 
+            "CRCHUM.CANCER.Coulombe_Genevieve", 
+            "CRCHUM.CANCER.Lambert_Louise", 
+            "CRCHUM.CARDIO.Guertin_Louis"
+        ], 
+        "name": "CRCHUM.CANCER.Charpentier_Danielle", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Taussky_Daniel", 
+            "CRCHUM.CANCER.Donath_David"
+        ], 
+        "name": "CRCHUM.CANCER.Masucci_Giuseppina_Laura", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Gauthier_Philippe", 
+            "CRCHUM.INSU.Roger_Michel", 
+            "CRCHUM.CANCER.Donath_David", 
+            "CRCHUM.CANCER.Barkati_Maroie", 
+            "CRCHUM.INSU.Coutlee_Francois", 
+            "CRCHUM.CARDIO.Ruel_Monique", 
+            "CRCHUM.CANCER.Mes_Masson_Anne_Marie", 
+            "CRCHUM.CANCER.Stagg_John", 
+            "CRCHUM.NEURO.Girard_Francois", 
+            "CRCHUM.RISQUE.Koushik_Anita", 
+            "CRCHUM.CANCER.Sauthier_Philippe", 
+            "CRCHUM.CANCER.Robidoux_Andre", 
+            "CRCHUM.CANCER.Saad_Fred", 
+            "CRCHUM.CARDIO.Boudreault_Daniel"
+        ], 
+        "name": "CRCHUM.CANCER.Provencher_Diane", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Letourneau_Richard", 
+            "CRCHUM.INSU.Begin_Philippe", 
+            "CRCHUM.INSU.Sarfati_Marika", 
+            "CRCHUM.INSU.Delespesse_Guy", 
+            "CRCHUM.CANCER.Valiquette_Luc", 
+            "CRCHUM.CANCER.Soucy_Genevieve", 
+            "CRCHUM.CANCER.Loungnarath_Rasmy", 
+            "CRCHUM.CARDIO.Ferraro_Pasquale", 
+            "CRCHUM.INSU.Lahaie_Raymond"
+        ], 
+        "name": "CRCHUM.CANCER.Richard_Carole", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Soulieres_Denis", 
+            "CRCHUM.CARDIO.Ruel_Monique", 
+            "CRCHUM.SOINS.Karakiewicz_Pierre_I", 
+            "CRCHUM.CANCER.Florescu_Marie", 
+            "CRCHUM.CANCER.Taussky_Daniel", 
+            "CRCHUM.CANCER.Latour_Mathieu", 
+            "CRCHUM.NEURO.Girard_Francois", 
+            "CRCHUM.CANCER.Tehfe_Mustapha", 
+            "CRCHUM.SOINS.Lalonde_Lyne", 
+            "CRCHUM.CARDIO.Boudreault_Daniel", 
+            "CRCHUM.NEURO.Lanthier_Sylvain"
+        ], 
+        "name": "CRCHUM.CANCER.Blais_Normand", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CARDIO.Berthiaume_Yves", 
+            "CRCHUM.CARDIO.Poitout_Vincent"
+        ], 
+        "name": "CRCHUM.CANCER.Trudel_Dominique", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Lapointe_Real", 
+            "CRCHUM.CANCER.Lapointe_Rejean", 
+            "CRCHUM.CANCER.Nassif_Edgar", 
+            "CRCHUM.CANCER.Saad_Fred", 
+            "CRCHUM.CANCER.Letourneau_Richard", 
+            "CRCHUM.CANCER.Martin_Jocelyne", 
+            "CRCHUM.INSU.Roy_Andre", 
+            "CRCHUM.CANCER.Dagenais_Michel", 
+            "CRCHUM.CANCER.Olivie_Damien", 
+            "CRCHUM.SOINS.Lepanto_Luigi", 
+            "CRCHUM.IMA.Tang_An", 
+            "CRCHUM.CARDIO.Ferraro_Pasquale"
+        ], 
+        "name": "CRCHUM.CANCER.Turcotte_Simon", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Donath_David", 
+            "CRCHUM.CANCER.Barkati_Maroie", 
+            "CRCHUM.INSU.Coutlee_Francois", 
+            "CRCHUM.SOINS.Lehoux_Pascale", 
+            "CRCHUM.RISQUE.Koushik_Anita", 
+            "CRCHUM.CANCER.Sauthier_Philippe", 
+            "CRCHUM.CANCER.Provencher_Diane"
+        ], 
+        "name": "CRCHUM.CANCER.Gauthier_Philippe", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Provencher_Diane", 
+            "CRCHUM.SOINS.Masse_Benoit", 
+            "CRCHUM.IMA.Trop_Isabelle", 
+            "CRCHUM.CANCER.Martin_Ginette", 
+            "CRCHUM.IMA.Cloutier_Guy"
+        ], 
+        "name": "CRCHUM.CANCER.Robidoux_Andre", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.SOINS.Karakiewicz_Pierre_I", 
+            "CRCHUM.INSU.Benard_Francois", 
+            "CRCHUM.CANCER.McCormack_Michael", 
+            "CRCHUM.CANCER.Taussky_Daniel", 
+            "CRCHUM.CANCER.Zorn_Kevin", 
+            "CRCHUM.IMA.Trop_Isabelle", 
+            "CRCHUM.NEURO.Prat_Alexandre", 
+            "CRCHUM.CANCER.Valiquette_Luc", 
+            "CRCHUM.CANCER.Saad_Fred", 
+            "CRCHUM.CANCER.Liberman_Moishe", 
+            "CRCHUM.CANCER.Blais_Normand", 
+            "CRCHUM.CANCER.Lapointe_Rejean", 
+            "CRCHUM.CANCER.Martin_Jocelyne"
+        ], 
+        "name": "CRCHUM.CANCER.Latour_Mathieu", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.SOINS.Lepanto_Luigi"
+        ], 
+        "name": "CRCHUM.CANCER.Sahai_Anand", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Charpentier_Danielle", 
+            "CRCHUM.CANCER.Soulieres_Denis", 
+            "CRCHUM.CARDIO.Guertin_Louis", 
+            "CRCHUM.SOINS.Masse_Benoit", 
+            "CRCHUM.CANCER.Ayad_Tareck"
+        ], 
+        "name": "CRCHUM.CANCER.Del_Vecchio_Pierre", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Latour_Mathieu", 
+            "CRCHUM.SOINS.Karakiewicz_Pierre_I", 
+            "CRCHUM.INSU.Benard_Francois", 
+            "CRCHUM.CANCER.Zorn_Kevin", 
+            "CRCHUM.NEURO.Girard_Francois", 
+            "CRCHUM.INSU.Roy_Andre", 
+            "CRCHUM.CANCER.Valiquette_Luc", 
+            "CRCHUM.CANCER.Saad_Fred", 
+            "CRCHUM.CARDIO.Boudreault_Daniel"
+        ], 
+        "name": "CRCHUM.CANCER.McCormack_Michael", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Gauthier_Philippe", 
+            "CRCHUM.CANCER.Donath_David", 
+            "CRCHUM.CANCER.Barkati_Maroie", 
+            "CRCHUM.CANCER.Taussky_Daniel", 
+            "CRCHUM.CANCER.Sauthier_Philippe", 
+            "CRCHUM.CANCER.Saad_Fred", 
+            "CRCHUM.CANCER.Lambert_Carole"
+        ], 
+        "name": "CRCHUM.CANCER.Beauchemin_Marie_Claude", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Soulieres_Denis", 
+            "CRCHUM.CANCER.McCormack_Michael", 
+            "CRCHUM.CARDIO.Chan_John_S_D", 
+            "CRCHUM.SOINS.Karakiewicz_Pierre_I", 
+            "CRCHUM.INSU.Benard_Francois", 
+            "CRCHUM.NEURO.Arbour_Nathalie", 
+            "CRCHUM.INSU.Ethier_Jean", 
+            "CRCHUM.CANCER.Latour_Mathieu", 
+            "CRCHUM.CANCER.Martin_Jocelyne", 
+            "CRCHUM.CANCER.Valiquette_Luc", 
+            "CRCHUM.CANCER.Saad_Fred", 
+            "CRCHUM.CANCER.Liberman_Moishe", 
+            "CRCHUM.CANCER.Blais_Normand", 
+            "CRCHUM.CANCER.Lapointe_Rejean", 
+            "CRCHUM.IMA.Menard_Cynthia", 
+            "CRCHUM.CANCER.Yelle_Louise"
+        ], 
+        "name": "CRCHUM.CANCER.Lattouf_Jean_Baptiste", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Provencher_Diane", 
+            "CRCHUM.INSU.Mourad_Walid", 
+            "CRCHUM.CANCER.Rodier_Francis", 
+            "CRCHUM.CANCER.Saad_Fred", 
+            "CRCHUM.CANCER.Royal_Isabelle"
+        ], 
+        "name": "CRCHUM.CANCER.Stagg_John", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Soulieres_Denis", 
+            "CRCHUM.CANCER.Blais_Normand", 
+            "CRCHUM.CANCER.Florescu_Marie"
+        ], 
+        "name": "CRCHUM.CANCER.Tehfe_Mustapha", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Brochiero_Emmanuelle", 
+            "CRCHUM.INSU.Bilodeau_Marc", 
+            "CRCHUM.INSU.Wu_Jiangping", 
+            "CRCHUM.CARDIO.Ferraro_Pasquale", 
+            "CRCHUM.INSU.Luo_Hongyu"
+        ], 
+        "name": "CRCHUM.CANCER.Bertrand_Richard", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Lapointe_Real", 
+            "CRCHUM.SOINS.Lepanto_Luigi", 
+            "CRCHUM.CANCER.Letourneau_Richard", 
+            "CRCHUM.SOINS.Durand_Madeleine", 
+            "CRCHUM.INSU.Marleau_Denis", 
+            "CRCHUM.INSU.Vincent_Catherine", 
+            "CRCHUM.CANCER.Turcotte_Simon", 
+            "CRCHUM.INSU.Roy_Andre", 
+            "CRCHUM.CANCER.Soucy_Genevieve"
+        ], 
+        "name": "CRCHUM.CANCER.Dagenais_Michel", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Soulieres_Denis", 
+            "CRCHUM.CANCER.Charpentier_Danielle", 
+            "CRCHUM.CANCER.Roberge_David", 
+            "CRCHUM.CANCER.Christopoulos_Apostolos", 
+            "CRCHUM.CANCER.Coulombe_Genevieve", 
+            "CRCHUM.CANCER.Ayad_Tareck", 
+            "CRCHUM.CARDIO.Guertin_Louis", 
+            "CRCHUM.CANCER.Filion_Edith"
+        ], 
+        "name": "CRCHUM.CANCER.Lambert_Louise", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Soulieres_Denis", 
+            "CRCHUM.CANCER.Charpentier_Danielle", 
+            "CRCHUM.CANCER.Donath_David", 
+            "CRCHUM.CANCER.Barkati_Maroie", 
+            "CRCHUM.CANCER.Del_Vecchio_Pierre", 
+            "CRCHUM.CANCER.Coulombe_Genevieve", 
+            "CRCHUM.CANCER.Christopoulos_Apostolos", 
+            "CRCHUM.CANCER.Ayad_Tareck", 
+            "CRCHUM.CANCER.Lambert_Louise", 
+            "CRCHUM.CARDIO.Guertin_Louis", 
+            "CRCHUM.CANCER.Delouya_Guila", 
+            "CRCHUM.CANCER.Filion_Edith"
+        ], 
+        "name": "CRCHUM.CANCER.Nguyen_Tan_Phuc_Felix", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Donath_David"
+        ], 
+        "name": "CRCHUM.CANCER.Lavertu_Sophie", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.SOINS.Karakiewicz_Pierre_I", 
+            "CRCHUM.INSU.Benard_Francois", 
+            "CRCHUM.CANCER.McCormack_Michael", 
+            "CRCHUM.CANCER.Taussky_Daniel", 
+            "CRCHUM.CANCER.Valiquette_Luc", 
+            "CRCHUM.CANCER.Saad_Fred"
+        ], 
+        "name": "CRCHUM.CANCER.Guay_Jean_Pierre", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CARDIO.Kauffmann_Claude", 
+            "CRCHUM.CANCER.Olivie_Damien", 
+            "CRCHUM.SOINS.Lepanto_Luigi", 
+            "CRCHUM.IMA.Tang_An"
+        ], 
+        "name": "CRCHUM.CANCER.Murphy_Lavallee_Jessica", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Soulieres_Denis", 
+            "CRCHUM.CANCER.Charpentier_Danielle", 
+            "CRCHUM.CANCER.Donath_David", 
+            "CRCHUM.CANCER.Barkati_Maroie", 
+            "CRCHUM.CANCER.Del_Vecchio_Pierre", 
+            "CRCHUM.CANCER.Lambert_Louise", 
+            "CRCHUM.CANCER.Christopoulos_Apostolos", 
+            "CRCHUM.CANCER.Coulombe_Genevieve", 
+            "CRCHUM.CANCER.Ayad_Tareck", 
+            "CRCHUM.CARDIO.Guertin_Louis"
+        ], 
+        "name": "CRCHUM.CANCER.Tabet_Jean_Claude", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Soulieres_Denis", 
+            "CRCHUM.CANCER.Charpentier_Danielle"
+        ], 
+        "name": "CRCHUM.CANCER.Belanger_Karl", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Soulieres_Denis", 
+            "CRCHUM.CANCER.Lemieux_Bernard"
+        ], 
+        "name": "CRCHUM.CANCER.Olney_Harold_J", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Soulieres_Denis", 
+            "CRCHUM.CANCER.Tehfe_Mustapha", 
+            "CRCHUM.CANCER.Blais_Normand"
+        ], 
+        "name": "CRCHUM.CANCER.Florescu_Marie", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Sarfati_Marika"
+        ], 
+        "name": "CRCHUM.CANCER.Biron_Guy", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Soulieres_Denis", 
+            "CRCHUM.CANCER.Wong_Philip", 
+            "CRCHUM.SOINS.Karakiewicz_Pierre_I", 
+            "CRCHUM.INSU.Benard_Francois", 
+            "CRCHUM.CANCER.McCormack_Michael", 
+            "CRCHUM.CANCER.Taussky_Daniel", 
+            "CRCHUM.CANCER.Latour_Mathieu", 
+            "CRCHUM.CANCER.Stagg_John", 
+            "CRCHUM.CANCER.Donath_David", 
+            "CRCHUM.CANCER.Provencher_Diane", 
+            "CRCHUM.CANCER.Turcotte_Simon", 
+            "CRCHUM.SOINS.Masse_Benoit", 
+            "CRCHUM.CANCER.Lapointe_Rejean", 
+            "CRCHUM.CANCER.Delouya_Guila", 
+            "CRCHUM.CANCER.Yelle_Louise", 
+            "CRCHUM.CANCER.Valiquette_Luc"
+        ], 
+        "name": "CRCHUM.CANCER.Saad_Fred", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Roberge_David", 
+            "CRCHUM.IMA.Menard_Cynthia", 
+            "CRCHUM.CANCER.Lambert_Carole"
+        ], 
+        "name": "CRCHUM.CANCER.Fortin_Marie_Andree", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.SOINS.Shedid_Daniel", 
+            "CRCHUM.NEURO.Bojanowski_Michel", 
+            "CRCHUM.CANCER.Nassif_Edgar", 
+            "CRCHUM.NEURO.Saliba_Issam", 
+            "CRCHUM.NEURO.Arbour_Nathalie", 
+            "CRCHUM.CARDIO.Roy_Daniel", 
+            "CRCHUM.CARDIO.Ruel_Monique", 
+            "CRCHUM.NEURO.Girard_Francois", 
+            "CRCHUM.CANCER.Ghosn_Pierre", 
+            "CRCHUM.CANCER.Lambert_Carole", 
+            "CRCHUM.NEURO.Duquette_Pierre", 
+            "CRCHUM.CANCER.Ayad_Tareck", 
+            "CRCHUM.CARDIO.Boudreault_Daniel", 
+            "CRCHUM.NEURO.Prat_Alexandre", 
+            "CRCHUM.NEURO.Bouthillier_Alain"
+        ], 
+        "name": "CRCHUM.CANCER.Moumdjian_Robert", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.SOINS.Shedid_Daniel", 
+            "CRCHUM.SOINS.Karakiewicz_Pierre_I", 
+            "CRCHUM.CANCER.Moumdjian_Robert", 
+            "CRCHUM.CANCER.Nassif_Edgar"
+        ], 
+        "name": "CRCHUM.CANCER.Ghosn_Pierre", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Donath_David", 
+            "CRCHUM.CANCER.Masucci_Giuseppina_Laura", 
+            "CRCHUM.NEURO.Bouthillier_Alain", 
+            "CRCHUM.CANCER.Taussky_Daniel", 
+            "CRCHUM.CARDIO.Guilbert_Francois", 
+            "CRCHUM.CANCER.Moumdjian_Robert", 
+            "CRCHUM.NEURO.Weill_Alain", 
+            "CRCHUM.CANCER.Lambert_Carole", 
+            "CRCHUM.CANCER.Saad_Fred", 
+            "CRCHUM.CARDIO.Raymond_Jean", 
+            "CRCHUM.CARDIO.Roy_Daniel", 
+            "CRCHUM.CANCER.Delouya_Guila", 
+            "CRCHUM.CANCER.Filion_Edith"
+        ], 
+        "name": "CRCHUM.CANCER.Bahary_Jean_Paul", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Soulieres_Denis", 
+            "CRCHUM.CANCER.Donath_David", 
+            "CRCHUM.CANCER.Barkati_Maroie", 
+            "CRCHUM.CANCER.Roberge_David", 
+            "CRCHUM.CANCER.Latour_Mathieu", 
+            "CRCHUM.CANCER.Masucci_Giuseppina_Laura", 
+            "CRCHUM.CANCER.Lambert_Carole", 
+            "CRCHUM.CANCER.Saad_Fred", 
+            "CRCHUM.SOINS.Karakiewicz_Pierre_I", 
+            "CRCHUM.CANCER.Blais_Normand", 
+            "CRCHUM.CANCER.Delouya_Guila", 
+            "CRCHUM.CANCER.Filion_Edith"
+        ], 
+        "name": "CRCHUM.CANCER.Taussky_Daniel", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.IMA.Menard_Cynthia"
+        ], 
+        "name": "CRCHUM.CANCER.Charpentier_Anne_Marie", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Soulieres_Denis", 
+            "CRCHUM.CANCER.Donath_David", 
+            "CRCHUM.CANCER.Barkati_Maroie", 
+            "CRCHUM.CANCER.Charpentier_Danielle", 
+            "CRCHUM.CANCER.Lambert_Carole", 
+            "CRCHUM.CANCER.Lambert_Louise", 
+            "CRCHUM.CARDIO.Guertin_Louis", 
+            "CRCHUM.CANCER.Delouya_Guila"
+        ], 
+        "name": "CRCHUM.CANCER.Coulombe_Genevieve", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Lambert_Carole", 
+            "CRCHUM.CARDIO.Beaudoin_Gilles"
+        ], 
+        "name": "CRCHUM.CANCER.Lacroix_Frederic", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Donath_David", 
+            "CRCHUM.CARDIO.Guertin_Louis", 
+            "CRCHUM.CANCER.Taussky_Daniel", 
+            "CRCHUM.CANCER.Moumdjian_Robert", 
+            "CRCHUM.CANCER.Coulombe_Genevieve", 
+            "CRCHUM.CANCER.Lacroix_Frederic", 
+            "CRCHUM.CARDIO.Roy_Daniel", 
+            "CRCHUM.CANCER.Delouya_Guila"
+        ], 
+        "name": "CRCHUM.CANCER.Lambert_Carole", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.NEURO.Arbour_Nathalie", 
+            "CRCHUM.CANCER.Liberman_Moishe", 
+            "CRCHUM.IMA.Harris_Patrick", 
+            "CRCHUM.CANCER.Latour_Mathieu", 
+            "CRCHUM.CARDIO.Berthiaume_Yves", 
+            "CRCHUM.CARDIO.Noiseux_Nicolas", 
+            "CRCHUM.CANCER.Turcotte_Simon", 
+            "CRCHUM.INSU.Poirier_Charles", 
+            "CRCHUM.CANCER.Lapointe_Rejean", 
+            "CRCHUM.CARDIO.Ferraro_Pasquale"
+        ], 
+        "name": "CRCHUM.CANCER.Martin_Jocelyne", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Nassif_Edgar", 
+            "CRCHUM.INSU.Ancuta_Petronela", 
+            "CRCHUM.NEURO.Arbour_Nathalie", 
+            "CRCHUM.CANCER.Liberman_Moishe", 
+            "CRCHUM.CANCER.Latour_Mathieu", 
+            "CRCHUM.IMA.Lerouge_Sophie", 
+            "CRCHUM.INSU.Shoukry_Naglaa", 
+            "CRCHUM.CANCER.Turcotte_Simon", 
+            "CRCHUM.CANCER.Saad_Fred", 
+            "CRCHUM.INSU.Willems_Bernard", 
+            "CRCHUM.CANCER.Martin_Jocelyne", 
+            "CRCHUM.INSU.Grandvaux_Nathalie", 
+            "CRCHUM.INSU.Mourad_Walid", 
+            "CRCHUM.INSU.Tremblay_Cecile"
+        ], 
+        "name": "CRCHUM.CANCER.Lapointe_Rejean", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Stagg_John"
+        ], 
+        "name": "CRCHUM.CANCER.Rodier_Francis", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Soulieres_Denis", 
+            "CRCHUM.CANCER.Donath_David", 
+            "CRCHUM.CANCER.Barkati_Maroie", 
+            "CRCHUM.CANCER.Taussky_Daniel", 
+            "CRCHUM.CANCER.Lambert_Carole", 
+            "CRCHUM.CANCER.Saad_Fred", 
+            "CRCHUM.CANCER.Coulombe_Genevieve", 
+            "CRCHUM.CARDIO.Guertin_Louis", 
+            "CRCHUM.CANCER.Filion_Edith"
+        ], 
+        "name": "CRCHUM.CANCER.Delouya_Guila", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Soulieres_Denis", 
+            "CRCHUM.CANCER.Donath_David", 
+            "CRCHUM.CANCER.Roberge_David", 
+            "CRCHUM.CANCER.Taussky_Daniel", 
+            "CRCHUM.CANCER.Coulombe_Genevieve", 
+            "CRCHUM.CANCER.Christopoulos_Apostolos", 
+            "CRCHUM.CANCER.Ayad_Tareck", 
+            "CRCHUM.CANCER.Lambert_Louise", 
+            "CRCHUM.CARDIO.Guertin_Louis", 
+            "CRCHUM.CANCER.Delouya_Guila"
+        ], 
+        "name": "CRCHUM.CANCER.Filion_Edith", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Liberman_Moishe", 
+            "CRCHUM.CANCER.Latour_Mathieu", 
+            "CRCHUM.NEURO.Prat_Alexandre", 
+            "CRCHUM.CARDIO.Roy_Louise", 
+            "CRCHUM.CANCER.Martin_Jocelyne", 
+            "CRCHUM.CANCER.Lapointe_Rejean"
+        ], 
+        "name": "CRCHUM.CANCER.Cailhier_Jean_Francois", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CARDIO.Bergeron_Raynald"
+        ], 
+        "name": "CRCHUM.NEURO.Fernandes_Karl", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.NEURO.Stip_Emmanuel", 
+            "CRCHUM.NEURO.Soland_Valerie", 
+            "CRCHUM.NEURO.Potvin_Stephane", 
+            "CRCHUM.NEURO.Chouinard_Sylvain"
+        ], 
+        "name": "CRCHUM.NEURO.Blanchet_Pierre", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CARDIO.Rouleau_Jacinthe", 
+            "CRCHUM.NEURO.Lahoud_Salim"
+        ], 
+        "name": "CRCHUM.NEURO.Luneau_Katie", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.NEURO.Stip_Emmanuel", 
+            "CRCHUM.NEURO.Blanchet_Pierre", 
+            "CRCHUM.NEURO.Lanthier_Sylvain"
+        ], 
+        "name": "CRCHUM.NEURO.Potvin_Stephane", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Troncy_Eric", 
+            "CRCHUM.CARDIO.Gutkowska_Jolanta", 
+            "CRCHUM.IMA.Cloutier_Guy"
+        ], 
+        "name": "CRCHUM.NEURO.Blaise_Gilbert", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.NEURO.Panisset_Michel", 
+            "CRCHUM.NEURO.Chouinard_Sylvain", 
+            "CRCHUM.NEURO.Blanchet_Pierre", 
+            "CRCHUM.NEURO.Monchi_Oury"
+        ], 
+        "name": "CRCHUM.NEURO.Soland_Valerie", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.NEURO.Arbour_Nathalie", 
+            "CRCHUM.INSU.Biernacki_Katarzyna", 
+            "CRCHUM.NEURO.Rouleau_Isabelle", 
+            "CRCHUM.RISQUE.Karp_Igor", 
+            "CRCHUM.NEURO.Prat_Alexandre", 
+            "CRCHUM.NEURO.Bouthillier_Alain", 
+            "CRCHUM.CANCER.Moumdjian_Robert"
+        ], 
+        "name": "CRCHUM.NEURO.Duquette_Pierre", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.SOINS.Lelorier_Jacques", 
+            "CRCHUM.RISQUE.Bruneau_Julie"
+        ], 
+        "name": "CRCHUM.NEURO.Lesperance_Francois", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.NEURO.Deschaintre_Yan", 
+            "CRCHUM.CARDIO.Roy_Daniel", 
+            "CRCHUM.CARDIO.Guilbert_Francois", 
+            "CRCHUM.INSU.Paradis_Louis", 
+            "CRCHUM.NEURO.Nguyen_Dang_Khoa", 
+            "CRCHUM.INSU.Roger_Michel", 
+            "CRCHUM.NEURO.Weill_Alain", 
+            "CRCHUM.NEURO.Duquette_Pierre", 
+            "CRCHUM.CARDIO.Raymond_Jean", 
+            "CRCHUM.SOINS.Mina_Diana", 
+            "CRCHUM.NEURO.Bouthillier_Alain", 
+            "CRCHUM.NEURO.Cossette_Patrick", 
+            "CRCHUM.NEURO.Lanthier_Sylvain"
+        ], 
+        "name": "CRCHUM.NEURO.Rouleau_Isabelle", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.NEURO.Cossette_Patrick", 
+            "CRCHUM.NEURO.Vande_Velde_Christine"
+        ], 
+        "name": "CRCHUM.NEURO.Drapeau_Pierre", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.NEURO.Leclerc_Nicole", 
+            "CRCHUM.NEURO.Drapeau_Pierre", 
+            "CRCHUM.NEURO.Vande_Velde_Christine"
+        ], 
+        "name": "CRCHUM.NEURO.Parker_Alex", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.NEURO.Rouleau_Isabelle", 
+            "CRCHUM.NEURO.Odier_Celine", 
+            "CRCHUM.NEURO.Poppe_Alexandre_Y", 
+            "CRCHUM.SOINS.Mina_Diana", 
+            "CRCHUM.NEURO.Lanthier_Sylvain", 
+            "CRCHUM.SOINS.Hebert_Lucie"
+        ], 
+        "name": "CRCHUM.NEURO.Deschaintre_Yan", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Liberman_Moishe", 
+            "CRCHUM.NEURO.Prat_Alexandre", 
+            "CRCHUM.NEURO.Duquette_Pierre", 
+            "CRCHUM.NEURO.Vande_Velde_Christine", 
+            "CRCHUM.CANCER.Martin_Jocelyne", 
+            "CRCHUM.CANCER.Lapointe_Rejean", 
+            "CRCHUM.NEURO.Bouthillier_Alain", 
+            "CRCHUM.CANCER.Moumdjian_Robert"
+        ], 
+        "name": "CRCHUM.NEURO.Arbour_Nathalie", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.NEURO.Deschaintre_Yan", 
+            "CRCHUM.CARDIO.Guilbert_Francois", 
+            "CRCHUM.NEURO.Odier_Celine", 
+            "CRCHUM.NEURO.Weill_Alain", 
+            "CRCHUM.CARDIO.Raymond_Jean", 
+            "CRCHUM.CARDIO.Roy_Daniel", 
+            "CRCHUM.NEURO.Lanthier_Sylvain"
+        ], 
+        "name": "CRCHUM.NEURO.Poppe_Alexandre_Y", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.NEURO.Beaudet_Line", 
+            "CRCHUM.NEURO.Nguyen_Dang_Khoa", 
+            "CRCHUM.NEURO.Odier_Celine", 
+            "CRCHUM.NEURO.Soland_Valerie", 
+            "CRCHUM.NEURO.Chouinard_Sylvain", 
+            "CRCHUM.NEURO.Cossette_Patrick"
+        ], 
+        "name": "CRCHUM.NEURO.Panisset_Michel", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.NEURO.Stip_Emmanuel", 
+            "CRCHUM.SOINS.Lal_Shalini", 
+            "CRCHUM.CARDIO.Letendre_Elaine"
+        ], 
+        "name": "CRCHUM.NEURO.Abdel_Baki_Amal", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.NEURO.Vande_Velde_Christine"
+        ], 
+        "name": "CRCHUM.NEURO.Leclerc_Nicole", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Lapointe_Real", 
+            "CRCHUM.CARDIO.Garneau_Sebastien", 
+            "CRCHUM.CARDIO.Aslanian_Pierre", 
+            "CRCHUM.CANCER.McCormack_Michael", 
+            "CRCHUM.NEURO.Girard_Francois", 
+            "CRCHUM.SOINS.Choiniere_Manon", 
+            "CRCHUM.SOINS.Durand_Madeleine", 
+            "CRCHUM.CARDIO.Girard_Martin", 
+            "CRCHUM.INSU.Roy_Andre", 
+            "CRCHUM.INSU.Poirier_Charles", 
+            "CRCHUM.IMA.Cloutier_Guy", 
+            "CRCHUM.CARDIO.Boudreault_Daniel", 
+            "CRCHUM.SOINS.Cote_Jose", 
+            "CRCHUM.CANCER.Blais_Normand", 
+            "CRCHUM.CARDIO.Ferraro_Pasquale"
+        ], 
+        "name": "CRCHUM.NEURO.Denault_Andre", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.NEURO.Blanchet_Pierre", 
+            "CRCHUM.NEURO.Beaudet_Line", 
+            "CRCHUM.NEURO.Monchi_Oury", 
+            "CRCHUM.NEURO.Soland_Valerie", 
+            "CRCHUM.NEURO.Panisset_Michel", 
+            "CRCHUM.NEURO.Cossette_Patrick"
+        ], 
+        "name": "CRCHUM.NEURO.Chouinard_Sylvain", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.NEURO.Gauthier_Danny"
+        ], 
+        "name": "CRCHUM.NEURO.Arbour_Jean_Daniel", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.NEURO.Potvin_Stephane", 
+            "CRCHUM.SOINS.Lal_Shalini", 
+            "CRCHUM.NEURO.Blanchet_Pierre", 
+            "CRCHUM.CARDIO.Beaudoin_Gilles"
+        ], 
+        "name": "CRCHUM.NEURO.Stip_Emmanuel", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Bemeur_Chantal", 
+            "CRCHUM.NEURO.Bouthillier_Alain", 
+            "CRCHUM.INSU.Rose_Christopher"
+        ], 
+        "name": "CRCHUM.NEURO.Hazell_Alan_S", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Rose_Christopher", 
+            "CRCHUM.NEURO.Arbour_Nathalie", 
+            "CRCHUM.NEURO.Nguyen_Dang_Khoa", 
+            "CRCHUM.CANCER.Moumdjian_Robert", 
+            "CRCHUM.NEURO.Odier_Celine", 
+            "CRCHUM.NEURO.Prat_Alexandre", 
+            "CRCHUM.NEURO.Hazell_Alan_S", 
+            "CRCHUM.NEURO.Duquette_Pierre", 
+            "CRCHUM.CARDIO.Beaudoin_Gilles", 
+            "CRCHUM.NEURO.Rouleau_Isabelle", 
+            "CRCHUM.NEURO.Cossette_Patrick"
+        ], 
+        "name": "CRCHUM.NEURO.Bouthillier_Alain", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.NEURO.Arbour_Jean_Daniel"
+        ], 
+        "name": "CRCHUM.NEURO.Gauthier_Danny", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.NEURO.Arbour_Nathalie", 
+            "CRCHUM.NEURO.Leclerc_Nicole", 
+            "CRCHUM.NEURO.Prat_Alexandre", 
+            "CRCHUM.INSU.Lamarre_Daniel", 
+            "CRCHUM.INSU.Grandvaux_Nathalie", 
+            "CRCHUM.NEURO.Drapeau_Pierre", 
+            "CRCHUM.NEURO.Cossette_Patrick"
+        ], 
+        "name": "CRCHUM.NEURO.Vande_Velde_Christine", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CARDIO.Guilbert_Francois", 
+            "CRCHUM.NEURO.Rouleau_Isabelle", 
+            "CRCHUM.NEURO.Odier_Celine", 
+            "CRCHUM.NEURO.Panisset_Michel", 
+            "CRCHUM.CARDIO.Beaudoin_Gilles", 
+            "CRCHUM.NEURO.Bouthillier_Alain", 
+            "CRCHUM.NEURO.Cossette_Patrick"
+        ], 
+        "name": "CRCHUM.NEURO.Nguyen_Dang_Khoa", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.NEURO.Panisset_Michel", 
+            "CRCHUM.NEURO.Chouinard_Sylvain"
+        ], 
+        "name": "CRCHUM.NEURO.Beaudet_Line", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.NEURO.Deschaintre_Yan", 
+            "CRCHUM.NEURO.Poppe_Alexandre_Y", 
+            "CRCHUM.NEURO.Nguyen_Dang_Khoa", 
+            "CRCHUM.NEURO.Panisset_Michel", 
+            "CRCHUM.NEURO.Bouthillier_Alain", 
+            "CRCHUM.NEURO.Cossette_Patrick", 
+            "CRCHUM.NEURO.Lanthier_Sylvain"
+        ], 
+        "name": "CRCHUM.NEURO.Odier_Celine", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.NEURO.Cossette_Patrick"
+        ], 
+        "name": "CRCHUM.NEURO.Duquette_Antoine", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Charpentier_Danielle"
+        ], 
+        "name": "CRCHUM.NEURO.Botez_Stephan", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.SOINS.Shedid_Daniel", 
+            "CRCHUM.NEURO.Deschaintre_Yan", 
+            "CRCHUM.CARDIO.Guilbert_Francois", 
+            "CRCHUM.NEURO.Potvin_Stephane", 
+            "CRCHUM.IMA.Soulez_Gilles", 
+            "CRCHUM.NEURO.Rouleau_Isabelle", 
+            "CRCHUM.NEURO.Odier_Celine", 
+            "CRCHUM.NEURO.Poppe_Alexandre_Y", 
+            "CRCHUM.CARDIO.Raymond_Jean", 
+            "CRCHUM.SOINS.Mina_Diana", 
+            "CRCHUM.CANCER.Blais_Normand", 
+            "CRCHUM.IMA.Cloutier_Guy"
+        ], 
+        "name": "CRCHUM.NEURO.Lanthier_Sylvain", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.SOINS.Shedid_Daniel", 
+            "CRCHUM.CARDIO.Ruel_Monique", 
+            "CRCHUM.CANCER.Labrecque_Lyne", 
+            "CRCHUM.NEURO.Saliba_Issam", 
+            "CRCHUM.CANCER.Roberge_David", 
+            "CRCHUM.NEURO.Bouthillier_Alain", 
+            "CRCHUM.CARDIO.Guilbert_Francois", 
+            "CRCHUM.NEURO.Girard_Francois", 
+            "CRCHUM.CARDIO.Kauffmann_Claude", 
+            "CRCHUM.CANCER.Ghosn_Pierre", 
+            "CRCHUM.NEURO.Weill_Alain", 
+            "CRCHUM.NEURO.Denault_Andre", 
+            "CRCHUM.CANCER.Nassif_Edgar", 
+            "CRCHUM.CARDIO.Beaudoin_Gilles", 
+            "CRCHUM.CARDIO.Raymond_Jean", 
+            "CRCHUM.CARDIO.Roy_Daniel", 
+            "CRCHUM.CANCER.Moumdjian_Robert"
+        ], 
+        "name": "CRCHUM.NEURO.Bojanowski_Michel", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CARDIO.Rouleau_Jacinthe", 
+            "CRCHUM.NEURO.Luneau_Katie"
+        ], 
+        "name": "CRCHUM.NEURO.Lahoud_Salim", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Christopoulos_Apostolos", 
+            "CRCHUM.CANCER.Ayad_Tareck", 
+            "CRCHUM.CANCER.Moumdjian_Robert"
+        ], 
+        "name": "CRCHUM.NEURO.Saliba_Issam", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.NEURO.Gauthier_Danny", 
+            "CRCHUM.NEURO.Agoumi_Younes", 
+            "CRCHUM.INSU.Biernacki_Katarzyna", 
+            "CRCHUM.NEURO.Duperre_Jean", 
+            "CRCHUM.NEURO.Arbour_Jean_Daniel", 
+            "CRCHUM.CANCER.Moumdjian_Robert"
+        ], 
+        "name": "CRCHUM.NEURO.Harissi_Dagher_Mona", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.NEURO.Duperre_Jean", 
+            "CRCHUM.NEURO.Lahoud_Salim"
+        ], 
+        "name": "CRCHUM.NEURO.Rheaume_Marc_Andre", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.RISQUE.Bruneau_Julie", 
+            "CRCHUM.NEURO.Potvin_Stephane", 
+            "CRCHUM.SOINS.Brissette_Suzanne", 
+            "CRCHUM.RISQUE.Karp_Igor", 
+            "CRCHUM.RISQUE.O'Loughlin_Jennifer", 
+            "CRCHUM.NEURO.Lesperance_Francois"
+        ], 
+        "name": "CRCHUM.NEURO.Jutras_Aswad_Didier", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.NEURO.Lesperance_Francois"
+        ], 
+        "name": "CRCHUM.NEURO.Frasure_Smith_Nancy", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.NEURO.Bojanowski_Michel", 
+            "CRCHUM.CARDIO.Massicotte_Nathalie", 
+            "CRCHUM.CANCER.McCormack_Michael", 
+            "CRCHUM.IMA.Harris_Patrick", 
+            "CRCHUM.CARDIO.Ruel_Monique", 
+            "CRCHUM.SOINS.Choiniere_Manon", 
+            "CRCHUM.CARDIO.Noiseux_Nicolas", 
+            "CRCHUM.NEURO.Denault_Andre", 
+            "CRCHUM.CANCER.Provencher_Diane", 
+            "CRCHUM.INSU.Poirier_Charles", 
+            "CRCHUM.CARDIO.Boudreault_Daniel", 
+            "CRCHUM.CANCER.Blais_Normand", 
+            "CRCHUM.CANCER.Moumdjian_Robert", 
+            "CRCHUM.CARDIO.Ferraro_Pasquale"
+        ], 
+        "name": "CRCHUM.NEURO.Girard_Francois", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.NEURO.Soland_Valerie", 
+            "CRCHUM.NEURO.Chouinard_Sylvain"
+        ], 
+        "name": "CRCHUM.NEURO.Monchi_Oury", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.SOINS.Shedid_Daniel", 
+            "CRCHUM.CANCER.Roberge_David", 
+            "CRCHUM.CARDIO.Guilbert_Francois", 
+            "CRCHUM.NEURO.Rouleau_Isabelle", 
+            "CRCHUM.NEURO.Poppe_Alexandre_Y", 
+            "CRCHUM.CARDIO.Raymond_Jean", 
+            "CRCHUM.RISQUE.Moride_Yola", 
+            "CRCHUM.CARDIO.Roy_Daniel"
+        ], 
+        "name": "CRCHUM.NEURO.Weill_Alain", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.NEURO.Arbour_Nathalie", 
+            "CRCHUM.INSU.Biernacki_Katarzyna", 
+            "CRCHUM.CANCER.Latour_Mathieu", 
+            "CRCHUM.CANCER.Moumdjian_Robert", 
+            "CRCHUM.NEURO.Duquette_Pierre", 
+            "CRCHUM.NEURO.Vande_Velde_Christine", 
+            "CRCHUM.NEURO.Bouthillier_Alain", 
+            "CRCHUM.NEURO.Cossette_Patrick"
+        ], 
+        "name": "CRCHUM.NEURO.Prat_Alexandre", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.NEURO.Blaise_Gilbert"
+        ], 
+        "name": "CRCHUM.NEURO.Hetu_Pierre_Olivier", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CARDIO.Guilbert_Francois", 
+            "CRCHUM.RISQUE.Fortier_Isabel", 
+            "CRCHUM.NEURO.Drapeau_Pierre", 
+            "CRCHUM.CARDIO.Beaudoin_Gilles", 
+            "CRCHUM.NEURO.Nguyen_Dang_Khoa", 
+            "CRCHUM.NEURO.Rouleau_Isabelle", 
+            "CRCHUM.NEURO.Odier_Celine", 
+            "CRCHUM.NEURO.Duquette_Antoine", 
+            "CRCHUM.NEURO.Panisset_Michel", 
+            "CRCHUM.NEURO.Prat_Alexandre", 
+            "CRCHUM.NEURO.Chouinard_Sylvain", 
+            "CRCHUM.NEURO.Vande_Velde_Christine", 
+            "CRCHUM.NEURO.Bouthillier_Alain"
+        ], 
+        "name": "CRCHUM.NEURO.Cossette_Patrick", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Dieude_Melanie", 
+            "CRCHUM.IMA.Rich_Eric", 
+            "CRCHUM.IMA.Grodzicky_Tamara"
+        ], 
+        "name": "CRCHUM.IMA.Koenig_Martial", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Donath_David", 
+            "CRCHUM.CARDIO.Poitout_Vincent", 
+            "CRCHUM.CARDIO.Lacroix_Andre", 
+            "CRCHUM.CARDIO.Beaudoin_Gilles", 
+            "CRCHUM.CARDIO.Raymond_Jean", 
+            "CRCHUM.CANCER.Olivie_Damien", 
+            "CRCHUM.CARDIO.Kauffmann_Claude", 
+            "CRCHUM.INSU.Castel_Helene", 
+            "CRCHUM.INSU.Qi_Shijie", 
+            "CRCHUM.CARDIO.Mansour_Samer", 
+            "CRCHUM.CARDIO.Bourdeau_Isabelle", 
+            "CRCHUM.IMA.Heon_Helene", 
+            "CRCHUM.CARDIO.Berthiaume_Yves", 
+            "CRCHUM.CARDIO.Therasse_Eric", 
+            "CRCHUM.CARDIO.Ferraro_Pasquale", 
+            "CRCHUM.INSU.Bilodeau_Marc", 
+            "CRCHUM.IMA.Leblond_Frederic", 
+            "CRCHUM.SOINS.Choiniere_Manon", 
+            "CRCHUM.CARDIO.Noiseux_Nicolas", 
+            "CRCHUM.CARDIO.Rivard_Alain", 
+            "CRCHUM.CARDIO.Leveille_Michel", 
+            "CRCHUM.CARDIO.Oliva_Vincent", 
+            "CRCHUM.IMA.Tang_An", 
+            "CRCHUM.NEURO.Lanthier_Sylvain", 
+            "CRCHUM.CARDIO.Elkouri_Stephane", 
+            "CRCHUM.IMA.Garcia_Damien", 
+            "CRCHUM.IMA.Yahia_L'Hocine", 
+            "CRCHUM.IMA.Lerouge_Sophie", 
+            "CRCHUM.SOINS.Lelorier_Jacques", 
+            "CRCHUM.IMA.De_Guise_Jacques_A", 
+            "CRCHUM.IMA.Cloutier_Guy", 
+            "CRCHUM.SOINS.Lepanto_Luigi", 
+            "CRCHUM.CARDIO.Roy_Daniel", 
+            "CRCHUM.CARDIO.Maurice_Roch_Listz", 
+            "CRCHUM.INSU.Poirier_Charles"
+        ], 
+        "name": "CRCHUM.IMA.Soulez_Gilles", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.IMA.Moser_Thomas"
+        ], 
+        "name": "CRCHUM.IMA.Freire_Veronique", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Donath_David", 
+            "CRCHUM.CANCER.Barkati_Maroie", 
+            "CRCHUM.CANCER.Roberge_David", 
+            "CRCHUM.CANCER.Taussky_Daniel", 
+            "CRCHUM.CARDIO.Beaudoin_Gilles", 
+            "CRCHUM.CANCER.Masucci_Giuseppina_Laura", 
+            "CRCHUM.CANCER.Lacroix_Frederic", 
+            "CRCHUM.CANCER.Lambert_Louise", 
+            "CRCHUM.CANCER.Delouya_Guila", 
+            "CRCHUM.CANCER.Filion_Edith"
+        ], 
+        "name": "CRCHUM.IMA.Carrier_Jean_Francois", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.IMA.Koenig_Martial", 
+            "CRCHUM.IMA.Rich_Eric", 
+            "CRCHUM.IMA.Grodzicky_Tamara"
+        ], 
+        "name": "CRCHUM.IMA.Goulet_Jean_Richard", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.IMA.Freire_Veronique"
+        ], 
+        "name": "CRCHUM.IMA.Moser_Thomas", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.IMA.Gaudreault_Nathaly", 
+            "CRCHUM.IMA.Harris_Patrick", 
+            "CRCHUM.SOINS.Lalonde_Lyne", 
+            "CRCHUM.SOINS.Choiniere_Manon"
+        ], 
+        "name": "CRCHUM.IMA.Hamasaki_Tokiko", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CARDIO.Elkouri_Stephane", 
+            "CRCHUM.IMA.Soulez_Gilles", 
+            "CRCHUM.CARDIO.Beaudoin_Gilles", 
+            "CRCHUM.CARDIO.Oliva_Vincent", 
+            "CRCHUM.INSU.Castel_Helene", 
+            "CRCHUM.CARDIO.Poitout_Vincent", 
+            "CRCHUM.CARDIO.Kauffmann_Claude", 
+            "CRCHUM.CANCER.Turcotte_Simon", 
+            "CRCHUM.IMA.Cloutier_Guy", 
+            "CRCHUM.IMA.Kadoury_Samuel", 
+            "CRCHUM.CANCER.Olivie_Damien", 
+            "CRCHUM.SOINS.Lepanto_Luigi", 
+            "CRCHUM.INSU.Bilodeau_Marc", 
+            "CRCHUM.CARDIO.Therasse_Eric"
+        ], 
+        "name": "CRCHUM.IMA.Tang_An", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.RISQUE.Moride_Yola"
+        ], 
+        "name": "CRCHUM.IMA.Lavoie_Frederic", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.IMA.Gaudreault_Nathaly", 
+            "CRCHUM.IMA.Hagemeister_Nicola", 
+            "CRCHUM.IMA.Aissaoui_Rachid"
+        ], 
+        "name": "CRCHUM.IMA.Mezghani_Neila", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.IMA.Gaudreault_Nathaly", 
+            "CRCHUM.IMA.Yahia_L'Hocine", 
+            "CRCHUM.IMA.Aissaoui_Rachid", 
+            "CRCHUM.IMA.Tetreault_Patrice", 
+            "CRCHUM.IMA.Mezghani_Neila", 
+            "CRCHUM.INSU.Roy_Andre", 
+            "CRCHUM.IMA.Lussier_Bertrand"
+        ], 
+        "name": "CRCHUM.IMA.Hagemeister_Nicola", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.IMA.Soulez_Gilles", 
+            "CRCHUM.INSU.Qi_Shijie", 
+            "CRCHUM.SOINS.Choiniere_Manon", 
+            "CRCHUM.IMA.Lerouge_Sophie", 
+            "CRCHUM.IMA.Cloutier_Guy", 
+            "CRCHUM.CARDIO.Therasse_Eric"
+        ], 
+        "name": "CRCHUM.IMA.Heon_Helene", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.IMA.Koenig_Martial", 
+            "CRCHUM.IMA.Grodzicky_Tamara"
+        ], 
+        "name": "CRCHUM.IMA.Rich_Eric", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.IMA.Hamasaki_Tokiko", 
+            "CRCHUM.SOINS.Choiniere_Manon", 
+            "CRCHUM.IMA.Mezghani_Neila", 
+            "CRCHUM.IMA.Hagemeister_Nicola", 
+            "CRCHUM.SOINS.Lalonde_Lyne", 
+            "CRCHUM.IMA.Harris_Patrick"
+        ], 
+        "name": "CRCHUM.IMA.Gaudreault_Nathaly", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.IMA.Soulez_Gilles"
+        ], 
+        "name": "CRCHUM.IMA.Leblond_Frederic", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Troncy_Eric", 
+            "CRCHUM.INSU.Beaudry_Francis"
+        ], 
+        "name": "CRCHUM.IMA.Chorfi_Younes", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Robidoux_Andre", 
+            "CRCHUM.CANCER.Latour_Mathieu", 
+            "CRCHUM.CARDIO.Beaudoin_Gilles", 
+            "CRCHUM.CARDIO.Raymond_Jean", 
+            "CRCHUM.CARDIO.Therasse_Eric", 
+            "CRCHUM.IMA.Cloutier_Guy"
+        ], 
+        "name": "CRCHUM.IMA.Trop_Isabelle", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.IMA.Mezghani_Neila", 
+            "CRCHUM.IMA.Hagemeister_Nicola", 
+            "CRCHUM.INSU.Roy_Andre"
+        ], 
+        "name": "CRCHUM.IMA.Aissaoui_Rachid", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.IMA.Hagemeister_Nicola", 
+            "CRCHUM.INSU.Roy_Andre"
+        ], 
+        "name": "CRCHUM.IMA.Tetreault_Patrice", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.IMA.Soulez_Gilles", 
+            "CRCHUM.IMA.Garcia_Damien", 
+            "CRCHUM.CARDIO.Rivard_Alain", 
+            "CRCHUM.CARDIO.Kauffmann_Claude", 
+            "CRCHUM.INSU.Qi_Shijie", 
+            "CRCHUM.IMA.Heon_Helene", 
+            "CRCHUM.IMA.Cloutier_Guy", 
+            "CRCHUM.CARDIO.Raymond_Jean", 
+            "CRCHUM.CARDIO.Therasse_Eric", 
+            "CRCHUM.CANCER.Lapointe_Rejean", 
+            "CRCHUM.CARDIO.Maurice_Roch_Listz"
+        ], 
+        "name": "CRCHUM.IMA.Lerouge_Sophie", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Fahmi_Hassan", 
+            "CRCHUM.INSU.Troncy_Eric", 
+            "CRCHUM.IMA.Hagemeister_Nicola", 
+            "CRCHUM.INSU.Lajeunesse_Daniel", 
+            "CRCHUM.INSU.Beaudry_Francis"
+        ], 
+        "name": "CRCHUM.IMA.Lussier_Bertrand", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.IMA.Tang_An"
+        ], 
+        "name": "CRCHUM.IMA.Kadoury_Samuel", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.IMA.Koenig_Martial", 
+            "CRCHUM.IMA.Rich_Eric"
+        ], 
+        "name": "CRCHUM.IMA.Grodzicky_Tamara", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.IMA.Gaudreault_Nathaly", 
+            "CRCHUM.IMA.Hamasaki_Tokiko", 
+            "CRCHUM.IMA.Tetreault_Patrice", 
+            "CRCHUM.SOINS.Choiniere_Manon", 
+            "CRCHUM.IMA.Hagemeister_Nicola", 
+            "CRCHUM.INSU.Roy_Andre", 
+            "CRCHUM.SOINS.Lalonde_Lyne", 
+            "CRCHUM.IMA.Moser_Thomas", 
+            "CRCHUM.IMA.Harris_Patrick", 
+            "CRCHUM.IMA.Freire_Veronique"
+        ], 
+        "name": "CRCHUM.IMA.Bureau_Nathalie", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CARDIO.Tournoux_Francois", 
+            "CRCHUM.IMA.Lerouge_Sophie", 
+            "CRCHUM.IMA.Soulez_Gilles", 
+            "CRCHUM.IMA.Cloutier_Guy"
+        ], 
+        "name": "CRCHUM.IMA.Garcia_Damien", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.IMA.Mezghani_Neila", 
+            "CRCHUM.CANCER.Trudel_Dominique", 
+            "CRCHUM.IMA.Hagemeister_Nicola", 
+            "CRCHUM.CANCER.Saad_Fred"
+        ], 
+        "name": "CRCHUM.IMA.Labbe_David", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CARDIO.Raymond_Jean", 
+            "CRCHUM.IMA.Soulez_Gilles", 
+            "CRCHUM.IMA.Hagemeister_Nicola", 
+            "CRCHUM.CARDIO.Beaudoin_Gilles"
+        ], 
+        "name": "CRCHUM.IMA.Yahia_L'Hocine", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.IMA.Gaudreault_Nathaly", 
+            "CRCHUM.CARDIO.Noiseux_Nicolas", 
+            "CRCHUM.CANCER.Liberman_Moishe", 
+            "CRCHUM.IMA.Hamasaki_Tokiko", 
+            "CRCHUM.CARDIO.Ruel_Monique", 
+            "CRCHUM.NEURO.Girard_Francois", 
+            "CRCHUM.SOINS.Choiniere_Manon", 
+            "CRCHUM.CANCER.Christopoulos_Apostolos", 
+            "CRCHUM.CANCER.Moumdjian_Robert", 
+            "CRCHUM.SOINS.Lalonde_Lyne", 
+            "CRCHUM.CARDIO.Boudreault_Daniel", 
+            "CRCHUM.CANCER.Martin_Jocelyne", 
+            "CRCHUM.IMA.Moser_Thomas", 
+            "CRCHUM.CARDIO.Guertin_Louis", 
+            "CRCHUM.INSU.Danino_Michel_Alain", 
+            "CRCHUM.CARDIO.Ferraro_Pasquale"
+        ], 
+        "name": "CRCHUM.IMA.Harris_Patrick", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.IMA.Gaudreault_Nathaly", 
+            "CRCHUM.IMA.Lavoie_Frederic", 
+            "CRCHUM.IMA.Soulez_Gilles", 
+            "CRCHUM.CARDIO.Beaudoin_Gilles", 
+            "CRCHUM.IMA.Yahia_L'Hocine", 
+            "CRCHUM.IMA.Aissaoui_Rachid", 
+            "CRCHUM.IMA.Tetreault_Patrice", 
+            "CRCHUM.CARDIO.Kauffmann_Claude", 
+            "CRCHUM.IMA.Mezghani_Neila", 
+            "CRCHUM.IMA.Hagemeister_Nicola", 
+            "CRCHUM.INSU.Roy_Andre", 
+            "CRCHUM.IMA.Cloutier_Guy", 
+            "CRCHUM.INSU.Troncy_Eric", 
+            "CRCHUM.CARDIO.Therasse_Eric", 
+            "CRCHUM.CARDIO.Roy_Daniel", 
+            "CRCHUM.IMA.Tang_An"
+        ], 
+        "name": "CRCHUM.IMA.De_Guise_Jacques_A", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.IMA.Soulez_Gilles", 
+            "CRCHUM.CARDIO.Lavoie_Julie_L", 
+            "CRCHUM.NEURO.Blaise_Gilbert", 
+            "CRCHUM.CARDIO.Beaudoin_Gilles", 
+            "CRCHUM.CARDIO.Raymond_Jean", 
+            "CRCHUM.CARDIO.Tremblay_Johanne", 
+            "CRCHUM.INSU.Qi_Shijie", 
+            "CRCHUM.INSU.Wu_Jiangping", 
+            "CRCHUM.IMA.Heon_Helene", 
+            "CRCHUM.CARDIO.Therasse_Eric", 
+            "CRCHUM.CANCER.Robidoux_Andre", 
+            "CRCHUM.IMA.Trop_Isabelle", 
+            "CRCHUM.CARDIO.Kauffmann_Claude", 
+            "CRCHUM.CARDIO.Gutkowska_Jolanta", 
+            "CRCHUM.IMA.Lerouge_Sophie", 
+            "CRCHUM.IMA.Tang_An", 
+            "CRCHUM.NEURO.Lanthier_Sylvain", 
+            "CRCHUM.CARDIO.Tournoux_Francois", 
+            "CRCHUM.IMA.Garcia_Damien", 
+            "CRCHUM.IMA.De_Guise_Jacques_A", 
+            "CRCHUM.INSU.Luo_Hongyu", 
+            "CRCHUM.SOINS.Lepanto_Luigi", 
+            "CRCHUM.CARDIO.Maurice_Roch_Listz"
+        ], 
+        "name": "CRCHUM.IMA.Cloutier_Guy", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.IMA.Soulez_Gilles", 
+            "CRCHUM.CARDIO.Beaudoin_Gilles", 
+            "CRCHUM.CARDIO.Guilbert_Francois", 
+            "CRCHUM.IMA.Cloutier_Guy", 
+            "CRCHUM.NEURO.Poppe_Alexandre_Y", 
+            "CRCHUM.CANCER.Ayad_Tareck", 
+            "CRCHUM.CARDIO.Raymond_Jean", 
+            "CRCHUM.CARDIO.Therasse_Eric", 
+            "CRCHUM.SOINS.Lepanto_Luigi", 
+            "CRCHUM.NEURO.Lanthier_Sylvain"
+        ], 
+        "name": "CRCHUM.IMA.Letourneau_Guillon_Laurent", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Roberge_David"
+        ], 
+        "name": "CRCHUM.IMA.Menard_Cynthia", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Benard_Francois"
+        ], 
+        "name": "CRCHUM.IMA.Dasilva_Jean", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Bilodeau_Marc", 
+            "CRCHUM.INSU.Shoukry_Naglaa", 
+            "CRCHUM.INSU.Ancuta_Petronela", 
+            "CRCHUM.SOINS.Brissette_Suzanne", 
+            "CRCHUM.INSU.Rouleau_Danielle", 
+            "CRCHUM.INSU.Roger_Michel", 
+            "CRCHUM.RISQUE.Kestens_Yan", 
+            "CRCHUM.INSU.Lamarre_Daniel", 
+            "CRCHUM.INSU.Willems_Bernard", 
+            "CRCHUM.NEURO.Lesperance_Francois", 
+            "CRCHUM.INSU.Tremblay_Cecile"
+        ], 
+        "name": "CRCHUM.RISQUE.Bruneau_Julie", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CARDIO.Gaudreau_Pierrette", 
+            "CRCHUM.SOINS.Fournier_Pierre", 
+            "CRCHUM.RISQUE.O'Loughlin_Jennifer", 
+            "CRCHUM.RISQUE.Johri_Mira", 
+            "CRCHUM.SOINS.Potvin_Louise", 
+            "CRCHUM.RISQUE.Kestens_Yan", 
+            "CRCHUM.SOINS.Fournier_Louise"
+        ], 
+        "name": "CRCHUM.RISQUE.Gauvin_Lise", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.RISQUE.Lavoue_Jerome", 
+            "CRCHUM.RISQUE.Karp_Igor", 
+            "CRCHUM.RISQUE.Koushik_Anita"
+        ], 
+        "name": "CRCHUM.RISQUE.Siemiatycki_Jack", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.SOINS.Fournier_Pierre"
+        ], 
+        "name": "CRCHUM.RISQUE.Alam_Nazmul", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.IMA.Lavoie_Frederic", 
+            "CRCHUM.SOINS.Lelorier_Jacques", 
+            "CRCHUM.NEURO.Weill_Alain"
+        ], 
+        "name": "CRCHUM.RISQUE.Moride_Yola", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.SOINS.Potvin_Louise", 
+            "CRCHUM.RISQUE.Kestens_Yan", 
+            "CRCHUM.RISQUE.Datta_Geetanjali", 
+            "CRCHUM.RISQUE.O'Loughlin_Jennifer"
+        ], 
+        "name": "CRCHUM.RISQUE.Vallee_Julie", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.SOINS.Karakiewicz_Pierre_I", 
+            "CRCHUM.INSU.Coutlee_Francois", 
+            "CRCHUM.RISQUE.Lavoue_Jerome", 
+            "CRCHUM.RISQUE.Koushik_Anita", 
+            "CRCHUM.RISQUE.O'Loughlin_Jennifer", 
+            "CRCHUM.RISQUE.Siemiatycki_Jack"
+        ], 
+        "name": "CRCHUM.RISQUE.Rousseau_Marie_Claude", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.RISQUE.Koushik_Anita", 
+            "CRCHUM.RISQUE.Siemiatycki_Jack"
+        ], 
+        "name": "CRCHUM.RISQUE.Lavoue_Jerome", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.RISQUE.Bruneau_Julie", 
+            "CRCHUM.RISQUE.Datta_Geetanjali", 
+            "CRCHUM.SOINS.Potvin_Louise", 
+            "CRCHUM.RISQUE.Gauvin_Lise", 
+            "CRCHUM.RISQUE.O'Loughlin_Jennifer", 
+            "CRCHUM.RISQUE.Auger_Nathalie", 
+            "CRCHUM.RISQUE.Vallee_Julie"
+        ], 
+        "name": "CRCHUM.RISQUE.Kestens_Yan", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Gauthier_Philippe", 
+            "CRCHUM.INSU.Coutlee_Francois", 
+            "CRCHUM.IMA.Trop_Isabelle", 
+            "CRCHUM.INSU.Roger_Michel", 
+            "CRCHUM.RISQUE.Koushik_Anita", 
+            "CRCHUM.CANCER.Provencher_Diane", 
+            "CRCHUM.CANCER.Cormier_Beatrice", 
+            "CRCHUM.CANCER.Sauthier_Philippe"
+        ], 
+        "name": "CRCHUM.RISQUE.Mayrand_Marie_Helene", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CARDIO.Hamet_Pavel", 
+            "CRCHUM.CARDIO.Tremblay_Johanne", 
+            "CRCHUM.RISQUE.Datta_Geetanjali", 
+            "CRCHUM.SOINS.Potvin_Louise", 
+            "CRCHUM.RISQUE.Kestens_Yan", 
+            "CRCHUM.RISQUE.Karp_Igor", 
+            "CRCHUM.RISQUE.Gauvin_Lise", 
+            "CRCHUM.RISQUE.Auger_Nathalie", 
+            "CRCHUM.CARDIO.Mansour_Samer", 
+            "CRCHUM.RISQUE.Vallee_Julie", 
+            "CRCHUM.RISQUE.Burrows_Stephanie"
+        ], 
+        "name": "CRCHUM.RISQUE.O'Loughlin_Jennifer", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Cardinal_Heloise", 
+            "CRCHUM.CARDIO.Roy_Louise", 
+            "CRCHUM.SOINS.Potter_Brian_J"
+        ], 
+        "name": "CRCHUM.RISQUE.Le_Lorier_Jacques", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.IMA.Soulez_Gilles", 
+            "CRCHUM.NEURO.Bojanowski_Michel", 
+            "CRCHUM.RISQUE.Siemiatycki_Jack", 
+            "CRCHUM.CANCER.Olivie_Damien", 
+            "CRCHUM.CANCER.Taussky_Daniel", 
+            "CRCHUM.CARDIO.Ruel_Monique", 
+            "CRCHUM.CANCER.Moumdjian_Robert", 
+            "CRCHUM.RISQUE.Johri_Mira", 
+            "CRCHUM.IMA.Tang_An", 
+            "CRCHUM.CARDIO.Noiseux_Nicolas", 
+            "CRCHUM.RISQUE.Karp_Igor", 
+            "CRCHUM.CANCER.Donath_David", 
+            "CRCHUM.NEURO.Girard_Francois", 
+            "CRCHUM.NEURO.Duquette_Pierre", 
+            "CRCHUM.RISQUE.O'Loughlin_Jennifer", 
+            "CRCHUM.RISQUE.Auger_Nathalie", 
+            "CRCHUM.CARDIO.Curnier_Daniel", 
+            "CRCHUM.SOINS.Lepanto_Luigi", 
+            "CRCHUM.CANCER.Delouya_Guila"
+        ], 
+        "name": "CRCHUM.RISQUE.Sylvestre_Marie_Pierre", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.NEURO.Cossette_Patrick"
+        ], 
+        "name": "CRCHUM.RISQUE.Fortier_Isabel", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.SOINS.Lehoux_Pascale", 
+            "CRCHUM.RISQUE.Gauvin_Lise"
+        ], 
+        "name": "CRCHUM.RISQUE.Johri_Mira", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Wong_Philip", 
+            "CRCHUM.RISQUE.Siemiatycki_Jack", 
+            "CRCHUM.RISQUE.Lavoue_Jerome", 
+            "CRCHUM.RISQUE.Koushik_Anita", 
+            "CRCHUM.CANCER.Saad_Fred", 
+            "CRCHUM.SOINS.Karakiewicz_Pierre_I"
+        ], 
+        "name": "CRCHUM.RISQUE.Parent_Marie_Elise", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Gauthier_Philippe", 
+            "CRCHUM.INSU.Roger_Michel", 
+            "CRCHUM.RISQUE.Siemiatycki_Jack", 
+            "CRCHUM.INSU.Coutlee_Francois", 
+            "CRCHUM.RISQUE.Lavoue_Jerome", 
+            "CRCHUM.CANCER.Provencher_Diane"
+        ], 
+        "name": "CRCHUM.RISQUE.Koushik_Anita", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.RISQUE.Auger_Nathalie", 
+            "CRCHUM.RISQUE.O'Loughlin_Jennifer"
+        ], 
+        "name": "CRCHUM.RISQUE.Burrows_Stephanie", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.RISQUE.Kestens_Yan", 
+            "CRCHUM.SOINS.Potvin_Louise", 
+            "CRCHUM.RISQUE.Vallee_Julie", 
+            "CRCHUM.RISQUE.O'Loughlin_Jennifer"
+        ], 
+        "name": "CRCHUM.RISQUE.Datta_Geetanjali", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.RISQUE.Siemiatycki_Jack", 
+            "CRCHUM.CARDIO.Hamet_Pavel", 
+            "CRCHUM.CARDIO.Tremblay_Johanne", 
+            "CRCHUM.SOINS.Lelorier_Jacques", 
+            "CRCHUM.NEURO.Duquette_Pierre", 
+            "CRCHUM.RISQUE.O'Loughlin_Jennifer", 
+            "CRCHUM.RISQUE.Auger_Nathalie"
+        ], 
+        "name": "CRCHUM.RISQUE.Karp_Igor", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.RISQUE.Kestens_Yan", 
+            "CRCHUM.RISQUE.O'Loughlin_Jennifer", 
+            "CRCHUM.RISQUE.Karp_Igor", 
+            "CRCHUM.RISQUE.Burrows_Stephanie"
+        ], 
+        "name": "CRCHUM.RISQUE.Auger_Nathalie", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.SOINS.Lehoux_Pascale", 
+            "CRCHUM.SOINS.Pineault_Raynald", 
+            "CRCHUM.SOINS.Provost_Sylvie"
+        ], 
+        "name": "CRCHUM.SOINS.Boivin_Antoine", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Ghosn_Pierre", 
+            "CRCHUM.NEURO.Weill_Alain", 
+            "CRCHUM.CANCER.Nassif_Edgar", 
+            "CRCHUM.CANCER.Ayad_Tareck", 
+            "CRCHUM.CANCER.Moumdjian_Robert", 
+            "CRCHUM.NEURO.Lanthier_Sylvain"
+        ], 
+        "name": "CRCHUM.SOINS.Shedid_Daniel", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Yelle_Louise"
+        ], 
+        "name": "CRCHUM.SOINS.Daneault_Serge", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Robidoux_Andre", 
+            "CRCHUM.CANCER.Saad_Fred"
+        ], 
+        "name": "CRCHUM.SOINS.Masse_Benoit", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.SOINS.Fournier_Pierre", 
+            "CRCHUM.SOINS.Lehoux_Pascale", 
+            "CRCHUM.RISQUE.Datta_Geetanjali", 
+            "CRCHUM.RISQUE.Kestens_Yan", 
+            "CRCHUM.RISQUE.Gauvin_Lise", 
+            "CRCHUM.RISQUE.O'Loughlin_Jennifer", 
+            "CRCHUM.RISQUE.Vallee_Julie"
+        ], 
+        "name": "CRCHUM.SOINS.Potvin_Louise", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.SOINS.Boivin_Antoine", 
+            "CRCHUM.SOINS.Lehoux_Pascale", 
+            "CRCHUM.SOINS.Provost_Sylvie", 
+            "CRCHUM.SOINS.Tousignant_Pierre"
+        ], 
+        "name": "CRCHUM.SOINS.Pineault_Raynald", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.IMA.Gaudreault_Nathaly", 
+            "CRCHUM.IMA.Harris_Patrick", 
+            "CRCHUM.SOINS.Choiniere_Manon", 
+            "CRCHUM.CARDIO.Hamet_Pavel", 
+            "CRCHUM.SOINS.Provost_Sylvie", 
+            "CRCHUM.CARDIO.Roy_Louise", 
+            "CRCHUM.CANCER.Blais_Normand", 
+            "CRCHUM.SOINS.Tousignant_Pierre", 
+            "CRCHUM.IMA.Hamasaki_Tokiko", 
+            "CRCHUM.CARDIO.Turgeon_Jacques"
+        ], 
+        "name": "CRCHUM.SOINS.Lalonde_Lyne", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.IMA.Lavoie_Frederic", 
+            "CRCHUM.SOINS.Lelorier_Jacques", 
+            "CRCHUM.NEURO.Weill_Alain"
+        ], 
+        "name": "CRCHUM.RISQUE.Moride_Yola", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.NEURO.Stip_Emmanuel"
+        ], 
+        "name": "CRCHUM.SOINS.Lal_Shalini", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CARDIO.Hamet_Pavel", 
+            "CRCHUM.IMA.Lavoie_Frederic", 
+            "CRCHUM.IMA.Soulez_Gilles", 
+            "CRCHUM.NEURO.Lesperance_Francois", 
+            "CRCHUM.SOINS.Lalonde_Lyne", 
+            "CRCHUM.SOINS.Choiniere_Manon", 
+            "CRCHUM.SOINS.Potter_Brian_J", 
+            "CRCHUM.INSU.Cardinal_Heloise", 
+            "CRCHUM.CARDIO.Massoud_Fadi", 
+            "CRCHUM.CARDIO.Mansour_Samer", 
+            "CRCHUM.CARDIO.Elkouri_Stephane", 
+            "CRCHUM.SOINS.Durand_Madeleine", 
+            "CRCHUM.RISQUE.Karp_Igor", 
+            "CRCHUM.SOINS.Matteau_Alexis", 
+            "CRCHUM.CARDIO.Reeves_Francois", 
+            "CRCHUM.CARDIO.Therasse_Eric", 
+            "CRCHUM.RISQUE.Moride_Yola", 
+            "CRCHUM.INSU.Rakel_Agnes", 
+            "CRCHUM.CARDIO.Turgeon_Jacques"
+        ], 
+        "name": "CRCHUM.SOINS.Lelorier_Jacques", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.SOINS.Choiniere_Manon"
+        ], 
+        "name": "CRCHUM.SOINS.Boulanger_Aline", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.SOINS.Provost_Sylvie"
+        ], 
+        "name": "CRCHUM.SOINS.Soto_Julio", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.SOINS.Durand_Madeleine"
+        ], 
+        "name": "CRCHUM.SOINS.Laskine_Mikhael", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CARDIO.Elkouri_Stephane", 
+            "CRCHUM.CARDIO.Therasse_Eric", 
+            "CRCHUM.INSU.Lamarre_Daniel"
+        ], 
+        "name": "CRCHUM.SOINS.Beaulieu_Pierre", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.SOINS.Dubois_Sylvie"
+        ], 
+        "name": "CRCHUM.SOINS.Lafreniere_Sylvie", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.IMA.Soulez_Gilles", 
+            "CRCHUM.CARDIO.Gutkowska_Jolanta", 
+            "CRCHUM.CARDIO.Mansour_Samer", 
+            "CRCHUM.CARDIO.Noiseux_Nicolas", 
+            "CRCHUM.CARDIO.Reeves_Francois", 
+            "CRCHUM.CARDIO.Rivard_Alain", 
+            "CRCHUM.CANCER.Saad_Fred"
+        ], 
+        "name": "CRCHUM.SOINS.Stevens_Louis_Mathieu", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.SOINS.Lelorier_Jacques", 
+            "CRCHUM.CARDIO.Mansour_Samer", 
+            "CRCHUM.CARDIO.Reeves_Francois", 
+            "CRCHUM.SOINS.Potter_Brian_J"
+        ], 
+        "name": "CRCHUM.SOINS.Matteau_Alexis", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Labrecque_Lyne"
+        ], 
+        "name": "CRCHUM.SOINS.Bedard_Marie_Josee", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CARDIO.Hamet_Pavel"
+        ], 
+        "name": "CRCHUM.SOINS.Kaczorowski_Janusz", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.SOINS.Lafreniere_Sylvie"
+        ], 
+        "name": "CRCHUM.SOINS.Dubois_Sylvie", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.IMA.Gaudreault_Nathaly", 
+            "CRCHUM.IMA.Soulez_Gilles", 
+            "CRCHUM.SOINS.Lelorier_Jacques", 
+            "CRCHUM.IMA.Hamasaki_Tokiko", 
+            "CRCHUM.CARDIO.Ruel_Monique", 
+            "CRCHUM.NEURO.Girard_Francois", 
+            "CRCHUM.CARDIO.Elkouri_Stephane", 
+            "CRCHUM.IMA.Harris_Patrick", 
+            "CRCHUM.NEURO.Denault_Andre", 
+            "CRCHUM.SOINS.Cote_Jose", 
+            "CRCHUM.IMA.Heon_Helene", 
+            "CRCHUM.SOINS.Lalonde_Lyne", 
+            "CRCHUM.INSU.Nedelec_Bernadette", 
+            "CRCHUM.CARDIO.Boudreault_Daniel", 
+            "CRCHUM.INSU.Poirier_Charles", 
+            "CRCHUM.CARDIO.Therasse_Eric", 
+            "CRCHUM.SOINS.Boulanger_Aline", 
+            "CRCHUM.CARDIO.Ferraro_Pasquale"
+        ], 
+        "name": "CRCHUM.SOINS.Choiniere_Manon", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.SOINS.Boivin_Antoine", 
+            "CRCHUM.NEURO.Lesperance_Francois", 
+            "CRCHUM.SOINS.Provost_Sylvie", 
+            "CRCHUM.SOINS.Pineault_Raynald", 
+            "CRCHUM.CANCER.Provencher_Diane", 
+            "CRCHUM.SOINS.Tousignant_Pierre"
+        ], 
+        "name": "CRCHUM.SOINS.Beaulieu_Marie_Dominique", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.SOINS.Lelorier_Jacques", 
+            "CRCHUM.NEURO.Denault_Andre", 
+            "CRCHUM.CANCER.Dagenais_Michel", 
+            "CRCHUM.INSU.Tremblay_Cecile", 
+            "CRCHUM.SOINS.Laskine_Mikhael"
+        ], 
+        "name": "CRCHUM.SOINS.Durand_Madeleine", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.SOINS.Boivin_Antoine", 
+            "CRCHUM.SOINS.Pineault_Raynald", 
+            "CRCHUM.SOINS.Tousignant_Pierre", 
+            "CRCHUM.CARDIO.Turgeon_Jacques", 
+            "CRCHUM.SOINS.Lalonde_Lyne"
+        ], 
+        "name": "CRCHUM.SOINS.Provost_Sylvie", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.De_Pokomandy_Alexandra", 
+            "CRCHUM.NEURO.Denault_Andre", 
+            "CRCHUM.INSU.Tremblay_Cecile", 
+            "CRCHUM.SOINS.Choiniere_Manon"
+        ], 
+        "name": "CRCHUM.SOINS.Cote_Jose", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.NEURO.Deschaintre_Yan"
+        ], 
+        "name": "CRCHUM.SOINS.Hebert_Lucie", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.SOINS.Provost_Sylvie", 
+            "CRCHUM.SOINS.Pineault_Raynald", 
+            "CRCHUM.SOINS.Lalonde_Lyne"
+        ], 
+        "name": "CRCHUM.SOINS.Tousignant_Pierre", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Cardinal_Heloise", 
+            "CRCHUM.CANCER.Latour_Mathieu", 
+            "CRCHUM.INSU.Benard_Francois", 
+            "CRCHUM.CANCER.McCormack_Michael", 
+            "CRCHUM.CANCER.Taussky_Daniel", 
+            "CRCHUM.CANCER.Zorn_Kevin", 
+            "CRCHUM.CANCER.Ghosn_Pierre", 
+            "CRCHUM.CANCER.Wong_Philip", 
+            "CRCHUM.INSU.Roy_Andre", 
+            "CRCHUM.CANCER.Valiquette_Luc", 
+            "CRCHUM.CANCER.Saad_Fred", 
+            "CRCHUM.CANCER.Blais_Normand"
+        ], 
+        "name": "CRCHUM.SOINS.Karakiewicz_Pierre_I", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.SOINS.Hebert_Paul"
+        ], 
+        "name": "CRCHUM.SOINS.Lacroix_Jacques", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.RISQUE.Alam_Nazmul", 
+            "CRCHUM.RISQUE.Gauvin_Lise", 
+            "CRCHUM.SOINS.Potvin_Louise"
+        ], 
+        "name": "CRCHUM.SOINS.Fournier_Pierre", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CARDIO.Serri_Omar", 
+            "CRCHUM.INSU.Orlicka_Katarzyna", 
+            "CRCHUM.CARDIO.Mansour_Samer", 
+            "CRCHUM.SOINS.Lelorier_Jacques", 
+            "CRCHUM.SOINS.Matteau_Alexis", 
+            "CRCHUM.RISQUE.Le_Lorier_Jacques"
+        ], 
+        "name": "CRCHUM.SOINS.Potter_Brian_J", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Bilodeau_Marc", 
+            "CRCHUM.RISQUE.Bruneau_Julie"
+        ], 
+        "name": "CRCHUM.SOINS.Brissette_Suzanne", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.RISQUE.Gauvin_Lise"
+        ], 
+        "name": "CRCHUM.SOINS.Fournier_Louise", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.NEURO.Lanthier_Sylvain", 
+            "CRCHUM.NEURO.Deschaintre_Yan", 
+            "CRCHUM.NEURO.Rouleau_Isabelle"
+        ], 
+        "name": "CRCHUM.SOINS.Mina_Diana", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Lapointe_Real", 
+            "CRCHUM.IMA.Soulez_Gilles", 
+            "CRCHUM.CANCER.Letourneau_Richard", 
+            "CRCHUM.SOINS.Lehoux_Pascale", 
+            "CRCHUM.CARDIO.Beaudoin_Gilles", 
+            "CRCHUM.CARDIO.Kauffmann_Claude", 
+            "CRCHUM.INSU.Roy_Andre", 
+            "CRCHUM.CANCER.Turcotte_Simon", 
+            "CRCHUM.CANCER.Dagenais_Michel", 
+            "CRCHUM.IMA.Cloutier_Guy", 
+            "CRCHUM.CANCER.Olivie_Damien", 
+            "CRCHUM.IMA.Tang_An"
+        ], 
+        "name": "CRCHUM.SOINS.Lepanto_Luigi", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.SOINS.Lacroix_Jacques"
+        ], 
+        "name": "CRCHUM.SOINS.Hebert_Paul", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.SOINS.Boivin_Antoine", 
+            "CRCHUM.CANCER.Gauthier_Philippe", 
+            "CRCHUM.RISQUE.Johri_Mira", 
+            "CRCHUM.SOINS.Potvin_Louise", 
+            "CRCHUM.SOINS.Pineault_Raynald", 
+            "CRCHUM.SOINS.Lepanto_Luigi"
+        ], 
+        "name": "CRCHUM.SOINS.Lehoux_Pascale", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.IMA.Soulez_Gilles", 
+            "CRCHUM.SOINS.Stevens_Louis_Mathieu", 
+            "CRCHUM.CARDIO.Mansour_Samer", 
+            "CRCHUM.CARDIO.Noiseux_Nicolas", 
+            "CRCHUM.CARDIO.Reeves_Francois", 
+            "CRCHUM.IMA.Lerouge_Sophie"
+        ], 
+        "name": "CRCHUM.CARDIO.Rivard_Alain", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.RISQUE.Gauvin_Lise"
+        ], 
+        "name": "CRCHUM.CARDIO.Gaudreau_Pierrette", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CARDIO.Boudreault_Daniel", 
+            "CRCHUM.CARDIO.Ruel_Monique", 
+            "CRCHUM.NEURO.Girard_Francois"
+        ], 
+        "name": "CRCHUM.CARDIO.Massicotte_Nathalie", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CARDIO.Noiseux_Nicolas", 
+            "CRCHUM.CARDIO.Potvin_Jeannot", 
+            "CRCHUM.SOINS.Potter_Brian_J"
+        ], 
+        "name": "CRCHUM.CARDIO.Masson_Jean_Bernard", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.IMA.Soulez_Gilles", 
+            "CRCHUM.CANCER.Roberge_David", 
+            "CRCHUM.IMA.Trop_Isabelle", 
+            "CRCHUM.CARDIO.Guilbert_Francois", 
+            "CRCHUM.IMA.Lerouge_Sophie", 
+            "CRCHUM.NEURO.Rouleau_Isabelle", 
+            "CRCHUM.IMA.Yahia_L'Hocine", 
+            "CRCHUM.NEURO.Weill_Alain", 
+            "CRCHUM.NEURO.Poppe_Alexandre_Y", 
+            "CRCHUM.IMA.Cloutier_Guy", 
+            "CRCHUM.CARDIO.Roy_Daniel", 
+            "CRCHUM.NEURO.Lanthier_Sylvain"
+        ], 
+        "name": "CRCHUM.CARDIO.Raymond_Jean", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CARDIO.Fulton_Stephanie", 
+            "CRCHUM.CARDIO.Prentki_Marc", 
+            "CRCHUM.CARDIO.Poitout_Vincent"
+        ], 
+        "name": "CRCHUM.CARDIO.Alquier_Thierry", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CARDIO.Prentki_Marc"
+        ], 
+        "name": "CRCHUM.CARDIO.Madiraju_Murthy_S_R", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CARDIO.Mircescu_Hortensia"
+        ], 
+        "name": "CRCHUM.CARDIO.Ekoe_Jean_Marie", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CARDIO.Lacroix_Andre", 
+            "CRCHUM.CARDIO.Hamet_Pavel", 
+            "CRCHUM.CARDIO.Bourdeau_Isabelle"
+        ], 
+        "name": "CRCHUM.CARDIO.Godbout_Ariane", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Chen_Huifang", 
+            "CRCHUM.INSU.Daloze_Pierre"
+        ], 
+        "name": "CRCHUM.CARDIO.Zafarullah_Muhammad", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Ethier_Jean", 
+            "CRCHUM.CANCER.Liberman_Moishe"
+        ], 
+        "name": "CRCHUM.CARDIO.Poirier_Claude", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CARDIO.Turgeon_Jacques"
+        ], 
+        "name": "CRCHUM.CARDIO.Michaud_Veronique", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.IMA.Soulez_Gilles", 
+            "CRCHUM.CARDIO.Dubois_Marc_Jacques", 
+            "CRCHUM.SOINS.Choiniere_Manon", 
+            "CRCHUM.CARDIO.Kauffmann_Claude", 
+            "CRCHUM.SOINS.Lelorier_Jacques", 
+            "CRCHUM.SOINS.Beaulieu_Pierre", 
+            "CRCHUM.CARDIO.Therasse_Eric", 
+            "CRCHUM.IMA.Tang_An"
+        ], 
+        "name": "CRCHUM.CARDIO.Elkouri_Stephane", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CARDIO.Vallette_Sophie", 
+            "CRCHUM.SOINS.Potter_Brian_J"
+        ], 
+        "name": "CRCHUM.CARDIO.Serri_Omar", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.NEURO.Denault_Andre"
+        ], 
+        "name": "CRCHUM.CARDIO.Girard_Martin", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CARDIO.Potvin_Jeannot"
+        ], 
+        "name": "CRCHUM.CARDIO.Raymond_Jean_Marc", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.IMA.Soulez_Gilles", 
+            "CRCHUM.IMA.Yahia_L'Hocine", 
+            "CRCHUM.IMA.Trop_Isabelle", 
+            "CRCHUM.CARDIO.Guilbert_Francois", 
+            "CRCHUM.NEURO.Nguyen_Dang_Khoa", 
+            "CRCHUM.IMA.Tang_An", 
+            "CRCHUM.CARDIO.Kauffmann_Claude", 
+            "CRCHUM.IMA.De_Guise_Jacques_A", 
+            "CRCHUM.IMA.Cloutier_Guy", 
+            "CRCHUM.NEURO.Stip_Emmanuel", 
+            "CRCHUM.CANCER.Lacroix_Frederic", 
+            "CRCHUM.CARDIO.Therasse_Eric", 
+            "CRCHUM.SOINS.Lepanto_Luigi", 
+            "CRCHUM.NEURO.Bouthillier_Alain", 
+            "CRCHUM.NEURO.Cossette_Patrick"
+        ], 
+        "name": "CRCHUM.CARDIO.Beaudoin_Gilles", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.IMA.Soulez_Gilles", 
+            "CRCHUM.CARDIO.Therasse_Eric"
+        ], 
+        "name": "CRCHUM.CARDIO.Faughnan_Marie", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.NEURO.Bojanowski_Michel", 
+            "CRCHUM.CARDIO.Massicotte_Nathalie", 
+            "CRCHUM.IMA.Harris_Patrick", 
+            "CRCHUM.NEURO.Girard_Francois", 
+            "CRCHUM.SOINS.Choiniere_Manon", 
+            "CRCHUM.CANCER.Provencher_Diane", 
+            "CRCHUM.INSU.Poirier_Charles", 
+            "CRCHUM.CARDIO.Boudreault_Daniel", 
+            "CRCHUM.CANCER.Blais_Normand", 
+            "CRCHUM.CANCER.Moumdjian_Robert", 
+            "CRCHUM.CARDIO.Ferraro_Pasquale"
+        ], 
+        "name": "CRCHUM.CARDIO.Ruel_Monique", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CARDIO.Hamet_Pavel", 
+            "CRCHUM.SOINS.Provost_Sylvie", 
+            "CRCHUM.SOINS.Lalonde_Lyne", 
+            "CRCHUM.CARDIO.Michaud_Veronique"
+        ], 
+        "name": "CRCHUM.CARDIO.Turgeon_Jacques", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Lapointe_Real", 
+            "CRCHUM.IMA.Soulez_Gilles", 
+            "CRCHUM.SOINS.Lepanto_Luigi", 
+            "CRCHUM.INSU.Lavoie_Annick", 
+            "CRCHUM.CARDIO.Mansour_Samer", 
+            "CRCHUM.CARDIO.Noiseux_Nicolas", 
+            "CRCHUM.SOINS.Durand_Madeleine", 
+            "CRCHUM.CARDIO.Roy_Louise", 
+            "CRCHUM.INSU.Poirier_Charles", 
+            "CRCHUM.CARDIO.Therasse_Eric", 
+            "CRCHUM.CARDIO.Kokis_Andre", 
+            "CRCHUM.INSU.Tremblay_Cecile", 
+            "CRCHUM.CARDIO.Ferraro_Pasquale"
+        ], 
+        "name": "CRCHUM.CARDIO.Chartrand_Lefebvre_Carl", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.IMA.Soulez_Gilles", 
+            "CRCHUM.CARDIO.Therasse_Eric"
+        ], 
+        "name": "CRCHUM.CARDIO.Leveille_Michel", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Grygorczyk_Ryszard", 
+            "CRCHUM.CARDIO.Hamet_Pavel", 
+            "CRCHUM.CARDIO.Tremblay_Johanne", 
+            "CRCHUM.INSU.Luo_Hongyu", 
+            "CRCHUM.CARDIO.Gutkowska_Jolanta", 
+            "CRCHUM.INSU.Qi_Shijie", 
+            "CRCHUM.INSU.Wu_Jiangping", 
+            "CRCHUM.IMA.Cloutier_Guy", 
+            "CRCHUM.CARDIO.Chan_John_S_D"
+        ], 
+        "name": "CRCHUM.CARDIO.Lavoie_Julie_L", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CARDIO.Bergeron_Raynald", 
+            "CRCHUM.CARDIO.Madiraju_Murthy_S_R", 
+            "CRCHUM.CARDIO.Poitout_Vincent", 
+            "CRCHUM.CARDIO.Alquier_Thierry", 
+            "CRCHUM.CARDIO.Berthiaume_Yves"
+        ], 
+        "name": "CRCHUM.CARDIO.Prentki_Marc", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CARDIO.Lacroix_Andre", 
+            "CRCHUM.IMA.Soulez_Gilles", 
+            "CRCHUM.CANCER.Donath_David", 
+            "CRCHUM.CARDIO.Leveille_Michel", 
+            "CRCHUM.CARDIO.Berthiaume_Yves", 
+            "CRCHUM.IMA.Trop_Isabelle", 
+            "CRCHUM.CARDIO.Beaudoin_Gilles", 
+            "CRCHUM.CARDIO.Bourdeau_Isabelle", 
+            "CRCHUM.IMA.Lerouge_Sophie", 
+            "CRCHUM.CARDIO.Kauffmann_Claude", 
+            "CRCHUM.SOINS.Lelorier_Jacques", 
+            "CRCHUM.CARDIO.Elkouri_Stephane", 
+            "CRCHUM.IMA.Heon_Helene", 
+            "CRCHUM.IMA.Cloutier_Guy", 
+            "CRCHUM.SOINS.Beaulieu_Pierre", 
+            "CRCHUM.INSU.Poirier_Charles", 
+            "CRCHUM.SOINS.Choiniere_Manon", 
+            "CRCHUM.CARDIO.Oliva_Vincent", 
+            "CRCHUM.IMA.Tang_An", 
+            "CRCHUM.CARDIO.Ferraro_Pasquale"
+        ], 
+        "name": "CRCHUM.CARDIO.Therasse_Eric", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Chen_Huifang", 
+            "CRCHUM.INSU.Grygorczyk_Ryszard", 
+            "CRCHUM.CARDIO.Lavoie_Julie_L", 
+            "CRCHUM.CARDIO.Gutkowska_Jolanta", 
+            "CRCHUM.RISQUE.O'Loughlin_Jennifer", 
+            "CRCHUM.INSU.Qi_Shijie", 
+            "CRCHUM.CARDIO.Lacroix_Andre", 
+            "CRCHUM.CARDIO.Hamet_Pavel", 
+            "CRCHUM.CARDIO.Bourdeau_Isabelle", 
+            "CRCHUM.CARDIO.Deng_Alan_Y", 
+            "CRCHUM.INSU.Wu_Jiangping", 
+            "CRCHUM.INSU.Luo_Hongyu", 
+            "CRCHUM.CARDIO.Chan_John_S_D", 
+            "CRCHUM.IMA.Cloutier_Guy", 
+            "CRCHUM.CARDIO.Maurice_Roch_Listz", 
+            "CRCHUM.RISQUE.Karp_Igor"
+        ], 
+        "name": "CRCHUM.CARDIO.Tremblay_Johanne", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CARDIO.Boudreault_Daniel", 
+            "CRCHUM.CANCER.Blais_Normand", 
+            "CRCHUM.CARDIO.Ruel_Monique", 
+            "CRCHUM.NEURO.Girard_Francois"
+        ], 
+        "name": "CRCHUM.CARDIO.Hardy_Jean_Francois", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Beaudry_Francis", 
+            "CRCHUM.CARDIO.Ruel_Monique", 
+            "CRCHUM.NEURO.Girard_Francois", 
+            "CRCHUM.SOINS.Choiniere_Manon", 
+            "CRCHUM.CANCER.Provencher_Diane", 
+            "CRCHUM.INSU.Poirier_Charles", 
+            "CRCHUM.CARDIO.Boudreault_Daniel", 
+            "CRCHUM.CANCER.Moumdjian_Robert", 
+            "CRCHUM.CARDIO.Ferraro_Pasquale"
+        ], 
+        "name": "CRCHUM.CARDIO.Girard_Dominique", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Cardinal_Heloise", 
+            "CRCHUM.CANCER.Boucher_Andree", 
+            "CRCHUM.CARDIO.Letendre_Elaine", 
+            "CRCHUM.CARDIO.Tremblay_Johanne", 
+            "CRCHUM.CARDIO.Vallette_Sophie", 
+            "CRCHUM.CARDIO.Lacroix_Andre", 
+            "CRCHUM.CARDIO.Hamet_Pavel", 
+            "CRCHUM.CARDIO.Bourdeau_Isabelle", 
+            "CRCHUM.CARDIO.Roy_Louise", 
+            "CRCHUM.RISQUE.Moride_Yola", 
+            "CRCHUM.INSU.Rakel_Agnes"
+        ], 
+        "name": "CRCHUM.CARDIO.Ste_Marie_Louis_Georges", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.SOINS.Lelorier_Jacques", 
+            "CRCHUM.IMA.Soulez_Gilles", 
+            "CRCHUM.SOINS.Stevens_Louis_Mathieu", 
+            "CRCHUM.CARDIO.Gutkowska_Jolanta", 
+            "CRCHUM.INSU.Orlicka_Katarzyna", 
+            "CRCHUM.SOINS.Potter_Brian_J", 
+            "CRCHUM.CARDIO.Noiseux_Nicolas", 
+            "CRCHUM.CARDIO.Reeves_Francois", 
+            "CRCHUM.CARDIO.Rivard_Alain", 
+            "CRCHUM.SOINS.Matteau_Alexis", 
+            "CRCHUM.RISQUE.O'Loughlin_Jennifer"
+        ], 
+        "name": "CRCHUM.CARDIO.Mansour_Samer", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CARDIO.Alquier_Thierry"
+        ], 
+        "name": "CRCHUM.CARDIO.Fulton_Stephanie", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.IMA.Soulez_Gilles", 
+            "CRCHUM.CARDIO.Tremblay_Johanne", 
+            "CRCHUM.CARDIO.Vallette_Sophie", 
+            "CRCHUM.CARDIO.Lacroix_Andre", 
+            "CRCHUM.CARDIO.Hamet_Pavel", 
+            "CRCHUM.CARDIO.Godbout_Ariane", 
+            "CRCHUM.CARDIO.Therasse_Eric"
+        ], 
+        "name": "CRCHUM.CARDIO.Bourdeau_Isabelle", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CARDIO.Tremblay_Johanne", 
+            "CRCHUM.CARDIO.Hamet_Pavel"
+        ], 
+        "name": "CRCHUM.CARDIO.Deng_Alan_Y", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Chen_Huifang", 
+            "CRCHUM.INSU.Grygorczyk_Ryszard", 
+            "CRCHUM.CARDIO.Lavoie_Julie_L", 
+            "CRCHUM.CARDIO.Tremblay_Johanne", 
+            "CRCHUM.CARDIO.Godbout_Ariane", 
+            "CRCHUM.SOINS.Kaczorowski_Janusz", 
+            "CRCHUM.CARDIO.Lacroix_Andre", 
+            "CRCHUM.CARDIO.Gutkowska_Jolanta", 
+            "CRCHUM.CARDIO.Bourdeau_Isabelle", 
+            "CRCHUM.RISQUE.Karp_Igor", 
+            "CRCHUM.CARDIO.Deng_Alan_Y", 
+            "CRCHUM.SOINS.Lalonde_Lyne", 
+            "CRCHUM.RISQUE.O'Loughlin_Jennifer", 
+            "CRCHUM.CARDIO.Chan_John_S_D", 
+            "CRCHUM.CARDIO.Turgeon_Jacques"
+        ], 
+        "name": "CRCHUM.CARDIO.Hamet_Pavel", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CARDIO.Massicotte_Nathalie", 
+            "CRCHUM.CANCER.McCormack_Michael", 
+            "CRCHUM.IMA.Harris_Patrick", 
+            "CRCHUM.CARDIO.Ruel_Monique", 
+            "CRCHUM.NEURO.Girard_Francois", 
+            "CRCHUM.SOINS.Choiniere_Manon", 
+            "CRCHUM.NEURO.Denault_Andre", 
+            "CRCHUM.CANCER.Provencher_Diane", 
+            "CRCHUM.CARDIO.Ferraro_Pasquale", 
+            "CRCHUM.CANCER.Blais_Normand", 
+            "CRCHUM.CANCER.Moumdjian_Robert", 
+            "CRCHUM.INSU.Poirier_Charles"
+        ], 
+        "name": "CRCHUM.CARDIO.Boudreault_Daniel", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.IMA.Soulez_Gilles", 
+            "CRCHUM.CANCER.Liberman_Moishe", 
+            "CRCHUM.INSU.Delespesse_Guy", 
+            "CRCHUM.INSU.Begin_Philippe", 
+            "CRCHUM.INSU.Brochiero_Emmanuelle", 
+            "CRCHUM.CANCER.Soucy_Genevieve", 
+            "CRCHUM.INSU.Lahaie_Raymond", 
+            "CRCHUM.INSU.Danino_Michel_Alain", 
+            "CRCHUM.NEURO.Denault_Andre", 
+            "CRCHUM.CARDIO.Boudreault_Daniel", 
+            "CRCHUM.CARDIO.Therasse_Eric", 
+            "CRCHUM.INSU.Sarfati_Marika", 
+            "CRCHUM.SOINS.Choiniere_Manon", 
+            "CRCHUM.CARDIO.Noiseux_Nicolas", 
+            "CRCHUM.CANCER.Bertrand_Richard", 
+            "CRCHUM.CANCER.Richard_Carole", 
+            "CRCHUM.IMA.Harris_Patrick", 
+            "CRCHUM.CARDIO.Ruel_Monique", 
+            "CRCHUM.CARDIO.Berthiaume_Yves", 
+            "CRCHUM.NEURO.Girard_Francois", 
+            "CRCHUM.CANCER.Turcotte_Simon", 
+            "CRCHUM.CANCER.Martin_Jocelyne", 
+            "CRCHUM.CARDIO.Guertin_Louis", 
+            "CRCHUM.INSU.Poirier_Charles"
+        ], 
+        "name": "CRCHUM.CARDIO.Ferraro_Pasquale", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.NEURO.Luneau_Katie", 
+            "CRCHUM.NEURO.Lahoud_Salim"
+        ], 
+        "name": "CRCHUM.CARDIO.Rouleau_Jacinthe", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CARDIO.Tremblay_Johanne", 
+            "CRCHUM.INSU.Ethier_Jean", 
+            "CRCHUM.CARDIO.Zhang_Shao_Ling", 
+            "CRCHUM.CARDIO.Lavoie_Julie_L", 
+            "CRCHUM.CARDIO.Hamet_Pavel"
+        ], 
+        "name": "CRCHUM.CARDIO.Chan_John_S_D", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Latour_Mathieu", 
+            "CRCHUM.SOINS.Karakiewicz_Pierre_I", 
+            "CRCHUM.CANCER.Valiquette_Luc", 
+            "CRCHUM.CANCER.Saad_Fred"
+        ], 
+        "name": "CRCHUM.CARDIO.Jolivet_Tremblay_Martine", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.IMA.Garcia_Damien", 
+            "CRCHUM.IMA.Cloutier_Guy"
+        ], 
+        "name": "CRCHUM.CARDIO.Tournoux_Francois", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.NEURO.Denault_Andre"
+        ], 
+        "name": "CRCHUM.CARDIO.Aslanian_Pierre", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CARDIO.Hamet_Pavel", 
+            "CRCHUM.SOINS.Kaczorowski_Janusz", 
+            "CRCHUM.SOINS.Laskine_Mikhael"
+        ], 
+        "name": "CRCHUM.CARDIO.Lamarre_Cliche_Maxime", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CARDIO.Roy_Louise", 
+            "CRCHUM.INSU.Rakel_Agnes"
+        ], 
+        "name": "CRCHUM.CARDIO.D'Amour_Pierre", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Ethier_Jean", 
+            "CRCHUM.CARDIO.Chan_John_S_D", 
+            "CRCHUM.CARDIO.Hamet_Pavel"
+        ], 
+        "name": "CRCHUM.CARDIO.Zhang_Shao_Ling", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.IMA.Soulez_Gilles", 
+            "CRCHUM.CANCER.Olivie_Damien", 
+            "CRCHUM.CARDIO.Beaudoin_Gilles", 
+            "CRCHUM.CARDIO.Poitout_Vincent", 
+            "CRCHUM.CARDIO.Elkouri_Stephane", 
+            "CRCHUM.IMA.Lerouge_Sophie", 
+            "CRCHUM.IMA.Cloutier_Guy", 
+            "CRCHUM.INSU.Bilodeau_Marc", 
+            "CRCHUM.CARDIO.Therasse_Eric", 
+            "CRCHUM.SOINS.Lepanto_Luigi", 
+            "CRCHUM.CARDIO.Oliva_Vincent", 
+            "CRCHUM.IMA.Tang_An"
+        ], 
+        "name": "CRCHUM.CARDIO.Kauffmann_Claude", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.IMA.Soulez_Gilles", 
+            "CRCHUM.SOINS.Stevens_Louis_Mathieu", 
+            "CRCHUM.CARDIO.Gutkowska_Jolanta", 
+            "CRCHUM.CANCER.Liberman_Moishe", 
+            "CRCHUM.IMA.Harris_Patrick", 
+            "CRCHUM.CARDIO.Berthiaume_Yves", 
+            "CRCHUM.NEURO.Girard_Francois", 
+            "CRCHUM.CARDIO.Mansour_Samer", 
+            "CRCHUM.CARDIO.Reeves_Francois", 
+            "CRCHUM.CARDIO.Rivard_Alain", 
+            "CRCHUM.INSU.Poirier_Charles", 
+            "CRCHUM.CANCER.Martin_Jocelyne", 
+            "CRCHUM.CARDIO.Ferraro_Pasquale"
+        ], 
+        "name": "CRCHUM.CARDIO.Noiseux_Nicolas", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.SOINS.Stevens_Louis_Mathieu", 
+            "CRCHUM.INSU.Grygorczyk_Ryszard", 
+            "CRCHUM.CARDIO.Lavoie_Julie_L", 
+            "CRCHUM.CARDIO.Tremblay_Johanne", 
+            "CRCHUM.CARDIO.Bhat_Pangala", 
+            "CRCHUM.NEURO.Blaise_Gilbert", 
+            "CRCHUM.CARDIO.Mansour_Samer", 
+            "CRCHUM.CARDIO.Noiseux_Nicolas", 
+            "CRCHUM.CARDIO.Hamet_Pavel", 
+            "CRCHUM.IMA.Cloutier_Guy", 
+            "CRCHUM.INSU.Troncy_Eric"
+        ], 
+        "name": "CRCHUM.CARDIO.Gutkowska_Jolanta", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.NEURO.Nguyen_Dang_Khoa", 
+            "CRCHUM.NEURO.Rouleau_Isabelle", 
+            "CRCHUM.NEURO.Weill_Alain", 
+            "CRCHUM.NEURO.Poppe_Alexandre_Y", 
+            "CRCHUM.CARDIO.Beaudoin_Gilles", 
+            "CRCHUM.CARDIO.Raymond_Jean", 
+            "CRCHUM.CARDIO.Roy_Daniel", 
+            "CRCHUM.NEURO.Cossette_Patrick", 
+            "CRCHUM.NEURO.Lanthier_Sylvain"
+        ], 
+        "name": "CRCHUM.CARDIO.Guilbert_Francois", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.IMA.Soulez_Gilles", 
+            "CRCHUM.INSU.Lavoie_Annick", 
+            "CRCHUM.CARDIO.Lavoie_Julie_L", 
+            "CRCHUM.CARDIO.Gutkowska_Jolanta", 
+            "CRCHUM.INSU.Bouin_Mickael", 
+            "CRCHUM.INSU.Toma_Emil", 
+            "CRCHUM.INSU.Castel_Helene", 
+            "CRCHUM.CARDIO.Berthiaume_Yves", 
+            "CRCHUM.INSU.Levesque_Renee", 
+            "CRCHUM.CARDIO.Poitout_Vincent", 
+            "CRCHUM.INSU.Brochiero_Emmanuelle", 
+            "CRCHUM.CARDIO.Prentki_Marc", 
+            "CRCHUM.CANCER.Olivie_Damien", 
+            "CRCHUM.IMA.Tang_An", 
+            "CRCHUM.CARDIO.Mircescu_Hortensia"
+        ], 
+        "name": "CRCHUM.CARDIO.Rabasa_Lhoret_Remi", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CARDIO.Prentki_Marc"
+        ], 
+        "name": "CRCHUM.CARDIO.Bergeron_Raynald", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CARDIO.Kauffmann_Claude", 
+            "CRCHUM.IMA.Soulez_Gilles", 
+            "CRCHUM.CANCER.Donath_David", 
+            "CRCHUM.CARDIO.Elkouri_Stephane", 
+            "CRCHUM.CARDIO.Beaudoin_Gilles", 
+            "CRCHUM.IMA.Lerouge_Sophie", 
+            "CRCHUM.CARDIO.Berthiaume_Yves", 
+            "CRCHUM.CARDIO.Lacroix_Andre", 
+            "CRCHUM.SOINS.Lelorier_Jacques", 
+            "CRCHUM.CARDIO.Bourdeau_Isabelle", 
+            "CRCHUM.CARDIO.Leveille_Michel", 
+            "CRCHUM.INSU.Poirier_Charles", 
+            "CRCHUM.IMA.Cloutier_Guy", 
+            "CRCHUM.CARDIO.Raymond_Jean", 
+            "CRCHUM.CARDIO.Therasse_Eric", 
+            "CRCHUM.SOINS.Choiniere_Manon", 
+            "CRCHUM.IMA.Tang_An", 
+            "CRCHUM.CARDIO.Ferraro_Pasquale", 
+            "CRCHUM.IMA.Heon_Helene"
+        ], 
+        "name": "CRCHUM.CARDIO.Oliva_Vincent", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.IMA.Soulez_Gilles", 
+            "CRCHUM.CARDIO.Tremblay_Johanne", 
+            "CRCHUM.CARDIO.Vallette_Sophie", 
+            "CRCHUM.CARDIO.Hamet_Pavel", 
+            "CRCHUM.CARDIO.Bourdeau_Isabelle", 
+            "CRCHUM.CARDIO.Godbout_Ariane", 
+            "CRCHUM.CARDIO.Therasse_Eric"
+        ], 
+        "name": "CRCHUM.CARDIO.Lacroix_Andre", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CARDIO.Lacroix_Andre", 
+            "CRCHUM.CARDIO.Bourdeau_Isabelle", 
+            "CRCHUM.CARDIO.Serri_Omar"
+        ], 
+        "name": "CRCHUM.CARDIO.Vallette_Sophie", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.IMA.Soulez_Gilles", 
+            "CRCHUM.CANCER.Roberge_David", 
+            "CRCHUM.CARDIO.Guilbert_Francois", 
+            "CRCHUM.NEURO.Rouleau_Isabelle", 
+            "CRCHUM.NEURO.Weill_Alain", 
+            "CRCHUM.NEURO.Poppe_Alexandre_Y", 
+            "CRCHUM.CANCER.Lambert_Carole", 
+            "CRCHUM.CARDIO.Raymond_Jean", 
+            "CRCHUM.CANCER.Moumdjian_Robert"
+        ], 
+        "name": "CRCHUM.CARDIO.Roy_Daniel", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CARDIO.Gutkowska_Jolanta", 
+            "CRCHUM.INSU.Toma_Emil", 
+            "CRCHUM.CANCER.Mader_Sylvie"
+        ], 
+        "name": "CRCHUM.CARDIO.Bhat_Pangala", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CARDIO.Noiseux_Nicolas", 
+            "CRCHUM.CARDIO.Elkouri_Stephane", 
+            "CRCHUM.NEURO.Bergeron_Nicolas", 
+            "CRCHUM.CARDIO.Mansour_Samer"
+        ], 
+        "name": "CRCHUM.CARDIO.Dubois_Marc_Jacques", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CANCER.Soulieres_Denis", 
+            "CRCHUM.CANCER.Charpentier_Danielle", 
+            "CRCHUM.CANCER.Donath_David", 
+            "CRCHUM.CANCER.Barkati_Maroie", 
+            "CRCHUM.CANCER.Del_Vecchio_Pierre", 
+            "CRCHUM.INSU.Danino_Michel_Alain", 
+            "CRCHUM.CANCER.Coulombe_Genevieve", 
+            "CRCHUM.CANCER.Delouya_Guila", 
+            "CRCHUM.CANCER.Christopoulos_Apostolos", 
+            "CRCHUM.CANCER.Lambert_Carole", 
+            "CRCHUM.CARDIO.Ferraro_Pasquale", 
+            "CRCHUM.CANCER.Lambert_Louise", 
+            "CRCHUM.CANCER.Ayad_Tareck", 
+            "CRCHUM.IMA.Harris_Patrick", 
+            "CRCHUM.CANCER.Filion_Edith"
+        ], 
+        "name": "CRCHUM.CARDIO.Guertin_Louis", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.IMA.Soulez_Gilles", 
+            "CRCHUM.INSU.Lavoie_Annick", 
+            "CRCHUM.INSU.Grygorczyk_Ryszard", 
+            "CRCHUM.CANCER.Trudel_Dominique", 
+            "CRCHUM.CARDIO.Poitout_Vincent", 
+            "CRCHUM.INSU.Levesque_Renee", 
+            "CRCHUM.CARDIO.Noiseux_Nicolas", 
+            "CRCHUM.INSU.Brochiero_Emmanuelle", 
+            "CRCHUM.CARDIO.Prentki_Marc", 
+            "CRCHUM.INSU.Poirier_Charles", 
+            "CRCHUM.CANCER.Martin_Jocelyne", 
+            "CRCHUM.INSU.Grandvaux_Nathalie", 
+            "CRCHUM.CARDIO.Therasse_Eric", 
+            "CRCHUM.CARDIO.Ferraro_Pasquale"
+        ], 
+        "name": "CRCHUM.CARDIO.Berthiaume_Yves", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.SOINS.Stevens_Louis_Mathieu", 
+            "CRCHUM.CARDIO.Mansour_Samer", 
+            "CRCHUM.CARDIO.Noiseux_Nicolas", 
+            "CRCHUM.SOINS.Lelorier_Jacques", 
+            "CRCHUM.CARDIO.Rivard_Alain", 
+            "CRCHUM.SOINS.Matteau_Alexis"
+        ], 
+        "name": "CRCHUM.CARDIO.Reeves_Francois", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.NEURO.Denault_Andre"
+        ], 
+        "name": "CRCHUM.CARDIO.Guimond_Jean_Gilles", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.INSU.Cardinal_Heloise", 
+            "CRCHUM.CARDIO.D'Amour_Pierre", 
+            "CRCHUM.INSU.Levesque_Renee", 
+            "CRCHUM.SOINS.Lalonde_Lyne", 
+            "CRCHUM.RISQUE.Le_Lorier_Jacques", 
+            "CRCHUM.INSU.Rakel_Agnes", 
+            "CRCHUM.INSU.Brachemi_Soumeya"
+        ], 
+        "name": "CRCHUM.CARDIO.Roy_Louise", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.IMA.Soulez_Gilles", 
+            "CRCHUM.CARDIO.Alquier_Thierry", 
+            "CRCHUM.CANCER.Trudel_Dominique", 
+            "CRCHUM.CARDIO.Berthiaume_Yves", 
+            "CRCHUM.CARDIO.Kauffmann_Claude", 
+            "CRCHUM.CARDIO.Prentki_Marc", 
+            "CRCHUM.IMA.Tang_An"
+        ], 
+        "name": "CRCHUM.CARDIO.Poitout_Vincent", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.IMA.Soulez_Gilles", 
+            "CRCHUM.INSU.Lavoie_Annick", 
+            "CRCHUM.CARDIO.Godbout_Ariane", 
+            "CRCHUM.INSU.Castel_Helene", 
+            "CRCHUM.CARDIO.Srivastava_Ashok_K", 
+            "CRCHUM.INSU.Levesque_Renee", 
+            "CRCHUM.CARDIO.Berthiaume_Yves", 
+            "CRCHUM.CARDIO.Gutkowska_Jolanta", 
+            "CRCHUM.IMA.Cloutier_Guy", 
+            "CRCHUM.CANCER.Olivie_Damien", 
+            "CRCHUM.RISQUE.Le_Lorier_Jacques", 
+            "CRCHUM.IMA.Tang_An"
+        ], 
+        "name": "CRCHUM.CARDIO.Chiasson_Jean_Louis", 
+        "size": 200
+    }, 
+    {
+        "imports": [
+            "CRCHUM.CARDIO.Tremblay_Johanne", 
+            "CRCHUM.IMA.Lerouge_Sophie", 
+            "CRCHUM.IMA.Soulez_Gilles", 
+            "CRCHUM.IMA.Cloutier_Guy"
+        ], 
+        "name": "CRCHUM.CARDIO.Maurice_Roch_Listz", 
+        "size": 200
+    }
+]

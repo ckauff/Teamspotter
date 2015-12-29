@@ -15,7 +15,7 @@ def myPubMedQuery(authorName):
     Entrez.email = "claude.kauffmann@gmail.com"
     handle = Entrez.esearch(db="pubmed", term=authorName, retmax=99999999)
     record = Entrez.read(handle)
-    print record
+    # print record
     print "=============="
     idlist = record["IdList"]
     print idlist
@@ -24,19 +24,20 @@ def myPubMedQuery(authorName):
     teamLeader = exp.match(record["QueryTranslation"]).groups()[0]
     print "Team Leader: " + teamLeader
 
-    handle = Entrez.efetch(
-        db="pubmed", id=idlist, rettype="medline", retmode="text")
-    print handle
-    records = Medline.parse(handle)
-    records = list(records)
+    # Query the record from idlist
+    # handle = Entrez.efetch(
+    #     db="pubmed", id=idlist, rettype="medline", retmode="text")
+    # print handle
+    # records = Medline.parse(handle)
+    # records = list(records)
     # print records[0]
-    print "++++++++++++++++++++++++++++++++++++"
-    print "len Records: ", len(records)
-    print "++++++++++++++++++++++++++++++++++++"
-    return records
+    # print "++++++++++++++++++++++++++++++++++++"
+    # print "len Records: ", len(records)
+    # print "++++++++++++++++++++++++++++++++++++"
+    # return {'records': records, 'idlist': idlist}
+    return {'idlist': idlist}
 #    jsonAU = computeTeamLeaderGraph(records)
 #    return jsonAU;
-
 
 def parseFromMedlineFile():
     input = open("gilles soulez MEDLINE.txt")
@@ -127,9 +128,9 @@ def computeTeamLeaderGraph(records):
 
     rIter = 0
     for record in records:
-        #        print record.get("DA", "?")
-        #        print record.get("AD", "?")
-        #print (record.get("AD", "?")[-1]).title()
+        #       print record.get("DA", "?")
+        #       print record.get("AD", "?")
+        #       print (record.get("AD", "?")[-1]).title()
         AUinRecords[rIter] = record.get("AU", "?")
         PMID = record.get("PMID", "?")
         datePub = record.get("DA", "?")[:4]
@@ -188,7 +189,7 @@ def computeTeamLeaderGraph(records):
             yearLeader[datePub] = yearLeader.get(datePub, 0) + 1
         elif FAU[0] in teamLeaderAU:
             yearFirst[datePub] = yearFirst.get(datePub, 0) + 1
- #           print "yearFirst : ", yearFirst[datePub]
+#           print "yearFirst : ", yearFirst[datePub]
             mentorAU[FAU[-1]] = mentorAU.get(FAU[-1], 0) + 1
         else:
             yearOther[datePub] = yearOther.get(datePub, 0) + 1
@@ -198,9 +199,14 @@ def computeTeamLeaderGraph(records):
             # nameWithDate[FAU[i]].append(int(datePub))
             fooother[FAU[i]] = fooother.get(FAU[i], 0) + 1
             if FAU[i] in fooLast:
-                bb = FAU[-1] + ',' + FAU[i]
+                if teamLeaderAU in fooLast:
+                    bb = FAU[-1] + ',' + FAU[i]
+                else:
+                    bb = FAU[i] + ',' + teamLeaderAU
+                    print "-=-=-=-=-=-=-=-=", bb
                 fooLink[bb] = fooLink.get(bb, 0) + 1
                 nameWithDate[FAU[i]].append(int(datePub))
+ 
 
 #    print '*****nameWithDate full******'
 #    print nameWithDate
@@ -436,6 +442,9 @@ def computeTeamLeaderGraph(records):
 
     print '*****doubleLink******'
     print doubleLink
+    print '--------------------'
+    print '*****simpleLink******'
+    print simpleLink
     print '--------------------'
 
     wsl = []

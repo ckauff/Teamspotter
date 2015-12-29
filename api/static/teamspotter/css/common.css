@@ -1,3 +1,6 @@
+header > .navbar-fixed-top + * {
+	margin-top: 51px;
+}
 header .jumbotron img {
 	width: auto;
 	height: 140px;
