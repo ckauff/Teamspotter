@@ -29,6 +29,7 @@ var esearch = function(term, callback) {
 		});
 
 		$.get(urlBase + params, callback);
+		//$.POST(urlBase + params, callback);
 	};
 
 	var result = [];
@@ -60,6 +61,7 @@ var efetch = function(uid_list, callback) {
 		});
 
 		$.get(urlBase + params, callback);
+		//$.POST(urlBase + params, callback);
 	};
 
 	var result = "";

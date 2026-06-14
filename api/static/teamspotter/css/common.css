@@ -1,15 +1,32 @@
 header > .navbar-fixed-top + * {
 	margin-top: 51px;
+	border: 0;
 }
 header .jumbotron img {
 	width: auto;
 	height: 140px;
 	margin-right: 2em;
 }
+article #publi_panel {
+	margin-top: 50px;
+}
+.top {
+height: 50px;
+}
+.navbar {
+	color: #fff !important;
+}
+.jumbotron {
+	color: #73AD21;
+}
 
 #resultSpinner {
 	position: relative;
 	height: 100px;
+}
+
+#starGraphDiv {
+	padding-top: 50px;
 }
 
 .star-graph {

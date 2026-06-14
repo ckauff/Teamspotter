@@ -23,6 +23,7 @@ var starGraph = function(userOptions) {
 	graph.maxTxtWidth = 0;
 	graph.stroleLine = 3;
 	graph.colorRoot = "steelblue";
+    //graph.colorRoot = "magenta";
 	graph.colorColla = "#E44424";
 	graph.listOpacity = [];
 	graph.nameAU = [];
@@ -82,7 +83,7 @@ var displayStarGraph = function(graph, jsonData, userClickCallback) {
 		.on("mouseover", function(d) { d3.select(this).attr("fill", "cyan") })
 // 		.attr("r", 15); })
 		.on("mouseout", function(d) { d3.select(this).attr("fill",graph.colorRoot) })
-		.on("click", function(d) {  console.log("root clicked...." )  
+		.on("click", function(d) {  console.log("root clicked.... :" + rRoot)  
 				graph.circleOpacity = d3.range(graph.dataset.length).map(function() {return 1.0})
 				resetOpacity(graph)
 				if (graph.listPubPerAU != '') {
@@ -105,7 +106,8 @@ var displayStarGraph = function(graph, jsonData, userClickCallback) {
 //    	.attr("dy", "0.35em")
     	.attr("dy", function(d,i) { return -0.2 + i + "em"})
     	.attr("text-anchor", "middle")
-    	.style("font", "12 8px Helvetica Neue")
+    	.style("font", "12 16px Helvetica Neue")
+        .attr("font-size", "14px")
     	.style("pointer-events","none")
     	.text(function(d) { return d})
     	.each(function(d,i) {

@@ -1,0 +1,768 @@
+PMID- 29318354
+OWN - NLM
+STAT- In-Data-Review
+LR  - 20180117
+IS  - 2366-0058 (Electronic)
+VI  - 43
+IP  - 1
+DP  - 2018 Jan
+TI  - LI-RADS: a glimpse into the future.
+PG  - 231-236
+LID - 10.1007/s00261-017-1448-1 [doi]
+AB  - This article provides a glimpse into the future of the Liver Imaging Reporting
+      and Data System (LI-RADS), discussing the immediate and long-term plans for its
+      continuing improvement and expansion. To complement the Core and Essentials
+      components of the latest version of LI-RADS, a comprehensive manual will be
+      released soon, and it will include technical recommendations, management
+      guidance, as well as reporting instructions and templates. In this article, we
+      briefly review the process by which LI-RADS has been developed until now, a
+      process guided by a variable combination of data, expert opinion, and desire for 
+      congruency with other diagnostic systems in North America. We then look forward, 
+      envisioning that forthcoming updates to LI-RADS will occur regularly every 3 to 5
+      years, driven by emerging high-quality scientific evidence. We highlight some of 
+      the key knowledge and technology gaps that will need to be addressed to enable
+      the needed refinements. We also anticipate future expansions in scope to meet
+      currently unaddressed clinical needs. Finally, we articulate a vision for
+      eventual unification of imaging system for HCC screening and surveillance,
+      diagnosis and staging, and treatment response assessment.
+FAU - Sirlin, Claude B
+AU  - Sirlin CB
+AD  - Liver Imaging Group, Department of Radiology, University of California - San
+      Diego, San Diego, CA, USA. csirlin@ucsd.edu.
+FAU - Kielar, Ania Z
+AU  - Kielar AZ
+AD  - University of Ottawa, Ottawa, ON, Canada.
+AD  - University of Toronto, Toronto, ON, Canada.
+FAU - Tang, An
+AU  - Tang A
+AD  - Department of Radiology, Radio-oncology and Nuclear Medicine, Centre hospitalier 
+      de l'Universite de Montreal (CHUM), Montreal, QC, Canada.
+AD  - Centre de recherche du Centre hospitalier de l'Universite de Montreal (CRCHUM),
+      Montreal, QC, Canada.
+FAU - Bashir, Mustafa R
+AU  - Bashir MR
+AD  - Department of Radiology, Duke University Medical Center, Durham, NC, 27710, USA.
+AD  - Center for Advanced Magnetic Resonance Development, Duke University Medical
+      Center, Durham, NC, 27710, USA.
+LA  - eng
+PT  - Journal Article
+PT  - Review
+PL  - United States
+TA  - Abdom Radiol (NY)
+JT  - Abdominal radiology (New York)
+JID - 101674571
+OTO - NOTNLM
+OT  - Diagnosis
+OT  - Diagnostic imaging
+OT  - Hepatocellular carcinoma
+OT  - Practice guidelines
+OT  - Screening and surveillance
+EDAT- 2018/01/11 06:00
+MHDA- 2018/01/11 06:00
+CRDT- 2018/01/11 06:00
+PHST- 2018/01/11 06:00 [pubmed]
+PHST- 2018/01/11 06:00 [medline]
+PHST- 2018/01/11 06:00 [entrez]
+AID - 10.1007/s00261-017-1448-1 [doi]
+AID - 10.1007/s00261-017-1448-1 [pii]
+PST - ppublish
+SO  - Abdom Radiol (NY). 2018 Jan;43(1):231-236. doi: 10.1007/s00261-017-1448-1.
+
+PMID- 29169029
+OWN - NLM
+STAT- In-Data-Review
+LR  - 20180116
+IS  - 1361-8423 (Electronic)
+IS  - 1361-8415 (Linking)
+VI  - 44
+DP  - 2018 Feb
+TI  - Learning normalized inputs for iterative estimation in medical image
+      segmentation.
+PG  - 1-13
+LID - S1361-8415(17)30163-9 [pii]
+LID - 10.1016/j.media.2017.11.005 [doi]
+AB  - In this paper, we introduce a simple, yet powerful pipeline for medical image
+      segmentation that combines Fully Convolutional Networks (FCNs) with Fully
+      Convolutional Residual Networks (FC-ResNets). We propose and examine a design
+      that takes particular advantage of recent advances in the understanding of both
+      Convolutional Neural Networks as well as ResNets. Our approach focuses upon the
+      importance of a trainable pre-processing when using FC-ResNets and we show that a
+      low-capacity FCN model can serve as a pre-processor to normalize medical input
+      data. In our image segmentation pipeline, we use FCNs to obtain normalized
+      images, which are then iteratively refined by means of a FC-ResNet to generate a 
+      segmentation prediction. As in other fully convolutional approaches, our pipeline
+      can be used off-the-shelf on different image modalities. We show that using this 
+      pipeline, we exhibit state-of-the-art performance on the challenging Electron
+      Microscopy benchmark, when compared to other 2D methods. We improve segmentation 
+      results on CT images of liver lesions, when contrasting with standard FCN
+      methods. Moreover, when applying our 2D pipeline on a challenging 3D MRI prostate
+      segmentation challenge we reach results that are competitive even when compared
+      to 3D methods. The obtained results illustrate the strong potential and
+      versatility of the pipeline by achieving accurate segmentations on a variety of
+      image modalities and different anatomical regions.
+CI  - Copyright (c) 2017 Elsevier B.V. All rights reserved.
+FAU - Drozdzal, Michal
+AU  - Drozdzal M
+AD  - Montreal Institute for Learning Algorithms, Montreal, Canada; Ecole Polytechnique
+      de Montreal, Montreal, Canada; Imagia Inc., Montreal, Canada. Electronic address:
+      michal.drozdzal@umontreal.ca.
+FAU - Chartrand, Gabriel
+AU  - Chartrand G
+AD  - Imagia Inc., Montreal, Canada.
+FAU - Vorontsov, Eugene
+AU  - Vorontsov E
+AD  - Montreal Institute for Learning Algorithms, Montreal, Canada; Ecole Polytechnique
+      de Montreal, Montreal, Canada; Imagia Inc., Montreal, Canada.
+FAU - Shakeri, Mahsa
+AU  - Shakeri M
+AD  - Ecole Polytechnique de Montreal, Montreal, Canada.
+FAU - Di Jorio, Lisa
+AU  - Di Jorio L
+AD  - Imagia Inc., Montreal, Canada.
+FAU - Tang, An
+AU  - Tang A
+AD  - CHUM Research Center, Montreal, Canada.
+FAU - Romero, Adriana
+AU  - Romero A
+AD  - Montreal Institute for Learning Algorithms, Montreal, Canada.
+FAU - Bengio, Yoshua
+AU  - Bengio Y
+AD  - Montreal Institute for Learning Algorithms, Montreal, Canada.
+FAU - Pal, Chris
+AU  - Pal C
+AD  - Montreal Institute for Learning Algorithms, Montreal, Canada; Ecole Polytechnique
+      de Montreal, Montreal, Canada.
+FAU - Kadoury, Samuel
+AU  - Kadoury S
+AD  - Ecole Polytechnique de Montreal, Montreal, Canada; CHUM Research Center,
+      Montreal, Canada.
+LA  - eng
+PT  - Journal Article
+DEP - 20171114
+PL  - Netherlands
+TA  - Med Image Anal
+JT  - Medical image analysis
+JID - 9713490
+OTO - NOTNLM
+OT  - Computed Tomography
+OT  - Electron microscopy
+OT  - Fully convolutionl networks
+OT  - Image segmentation
+OT  - Magnetic Resonance Imaging
+OT  - ResNets
+EDAT- 2017/11/24 06:00
+MHDA- 2017/11/24 06:00
+CRDT- 2017/11/24 06:00
+PHST- 2017/05/04 00:00 [received]
+PHST- 2017/09/26 00:00 [revised]
+PHST- 2017/11/08 00:00 [accepted]
+PHST- 2017/11/24 06:00 [pubmed]
+PHST- 2017/11/24 06:00 [medline]
+PHST- 2017/11/24 06:00 [entrez]
+AID - S1361-8415(17)30163-9 [pii]
+AID - 10.1016/j.media.2017.11.005 [doi]
+PST - ppublish
+SO  - Med Image Anal. 2018 Feb;44:1-13. doi: 10.1016/j.media.2017.11.005. Epub 2017 Nov
+      14.
+
+PMID- 29167945
+OWN - NLM
+STAT- In-Data-Review
+LR  - 20180117
+IS  - 2366-0058 (Electronic)
+VI  - 43
+IP  - 1
+DP  - 2018 Jan
+TI  - Letter to the editor response.
+PG  - 239
+LID - 10.1007/s00261-017-1396-9 [doi]
+FAU - Fowler, Kathryn J
+AU  - Fowler KJ
+AD  - Department of Radiology, Washington University, 510 S. Kingshighway Blvd, St.
+      Louis, MO, 63110, USA. fowlerk@mir.wustl.edu.
+FAU - Potretzke, Theodora A
+AU  - Potretzke TA
+AD  - Department of Radiology, Washington University, 510 S. Kingshighway Blvd, St.
+      Louis, MO, 63110, USA.
+FAU - Hope, Thomas A
+AU  - Hope TA
+AD  - Department of Radiology, Washington University, 510 S. Kingshighway Blvd, St.
+      Louis, MO, 63110, USA.
+FAU - Costa, Eduardo A
+AU  - Costa EA
+AD  - Department of Radiology, Washington University, 510 S. Kingshighway Blvd, St.
+      Louis, MO, 63110, USA.
+FAU - Wilson, Stephanie R
+AU  - Wilson SR
+AD  - Department of Radiology, Washington University, 510 S. Kingshighway Blvd, St.
+      Louis, MO, 63110, USA.
+FAU - Sirlin, Claude B
+AU  - Sirlin CB
+AD  - Department of Radiology, Washington University, 510 S. Kingshighway Blvd, St.
+      Louis, MO, 63110, USA.
+FAU - Tang, An
+AU  - Tang A
+AD  - Department of Radiology, Washington University, 510 S. Kingshighway Blvd, St.
+      Louis, MO, 63110, USA.
+FAU - Kielar, Ania
+AU  - Kielar A
+AD  - Department of Radiology, Washington University, 510 S. Kingshighway Blvd, St.
+      Louis, MO, 63110, USA.
+LA  - eng
+PT  - Journal Article
+PL  - United States
+TA  - Abdom Radiol (NY)
+JT  - Abdominal radiology (New York)
+JID - 101674571
+EDAT- 2017/11/24 06:00
+MHDA- 2017/11/24 06:00
+CRDT- 2017/11/24 06:00
+PHST- 2017/11/24 06:00 [pubmed]
+PHST- 2017/11/24 06:00 [medline]
+PHST- 2017/11/24 06:00 [entrez]
+AID - 10.1007/s00261-017-1396-9 [doi]
+AID - 10.1007/s00261-017-1396-9 [pii]
+PST - ppublish
+SO  - Abdom Radiol (NY). 2018 Jan;43(1):239. doi: 10.1007/s00261-017-1396-9.
+
+PMID- 29166245
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20180108
+LR  - 20180108
+IS  - 1527-1315 (Electronic)
+IS  - 0033-8419 (Linking)
+VI  - 286
+IP  - 1
+DP  - 2018 Jan
+TI  - Evidence Supporting LI-RADS Major Features for CT- and MR Imaging-based Diagnosis
+      of Hepatocellular Carcinoma: A Systematic Review.
+PG  - 29-48
+LID - 10.1148/radiol.2017170554 [doi]
+AB  - The Liver Imaging Reporting and Data System (LI-RADS) standardizes the
+      interpretation, reporting, and data collection for imaging examinations in
+      patients at risk for hepatocellular carcinoma (HCC). It assigns category codes
+      reflecting relative probability of HCC to imaging-detected liver observations
+      based on major and ancillary imaging features. LI-RADS also includes imaging
+      features suggesting malignancy other than HCC. Supported and endorsed by the
+      American College of Radiology (ACR), the system has been developed by a committee
+      of radiologists, hepatologists, pathologists, surgeons, lexicon experts, and ACR 
+      staff, with input from the American Association for the Study of Liver Diseases
+      and the Organ Procurement Transplantation Network/United Network for Organ
+      Sharing. Development of LI-RADS has been based on literature review, expert
+      opinion, rounds of testing and iteration, and feedback from users. This article
+      summarizes and assesses the quality of evidence supporting each LI-RADS major
+      feature for diagnosis of HCC, as well as of the LI-RADS imaging features
+      suggesting malignancy other than HCC. Based on the evidence, recommendations are 
+      provided for or against their continued inclusion in LI-RADS. ((c)) RSNA, 2017
+      Online supplemental material is available for this article.
+FAU - Tang, An
+AU  - Tang A
+AD  - From the Department of Radiology, Universite de Montreal, 1000 rue Saint-Denis,
+      Montreal, QC, Canada H2X 0C2 (A.T., K.N.V.); Department of Radiology and Center
+      for Advanced Magnetic Resonance Development, Duke University Medical Center,
+      Durham, NC (M.R.B.); Department of Radiology, Davis Medical Center, University of
+      California, Sacramento, Calif (M.T.C.); Inland Imaging, Spokane, Wash (I.C.);
+      Caritas-Krankenhaus, Medizinische Klinik 2, Bad Mergentheim, Germany (C.F.D.);
+      Department of Radiology, Memorial Sloan-Kettering Cancer Center, New York, NY
+      (R.K.G.D.); Department of Radiology, Mayo Clinic, Rochester, Minn (E.C.E.);
+      Mallinckrodt Institute of Radiology, Washington University School of Medicine, St
+      Louis, Mo (K.J.F.); Department of Radiology, University of Michigan Health
+      System, Ann Arbor, Mich (H.K.H.); Department of Radiology, American University of
+      Beirut, Beirut, Lebanon (H.K.H.); Department of Radiology, MedStar Georgetown
+      University Hospital, Washington, DC (R.C.J.); Department of Radiology, University
+      of Massachusetts Medical School, Worcester, Mass (A.R.K.); Department of
+      Radiology, Liver Imaging Group, University of California San Diego, Calif (A.M., 
+      C.B.S.); Department of Radiology, Naval Medical Center San Diego, San Diego,
+      Calif (R.M.M.); Department of Radiology, Thomas Jefferson University,
+      Philadelphia, Pa (D.G.M.); Department of Radiology and Biomedical Imaging,
+      University of California San Francisco, San Francisco, Calif (T.A.M., M.A.O.);
+      Zuckerberg San Francisco General Hospital, San Francisco, Calif (M.A.O.); and
+      Department of Radiology, Hospital of the University of Pennsylvania,
+      Philadelphia, Pa (A.S.).
+FAU - Bashir, Mustafa R
+AU  - Bashir MR
+AD  - From the Department of Radiology, Universite de Montreal, 1000 rue Saint-Denis,
+      Montreal, QC, Canada H2X 0C2 (A.T., K.N.V.); Department of Radiology and Center
+      for Advanced Magnetic Resonance Development, Duke University Medical Center,
+      Durham, NC (M.R.B.); Department of Radiology, Davis Medical Center, University of
+      California, Sacramento, Calif (M.T.C.); Inland Imaging, Spokane, Wash (I.C.);
+      Caritas-Krankenhaus, Medizinische Klinik 2, Bad Mergentheim, Germany (C.F.D.);
+      Department of Radiology, Memorial Sloan-Kettering Cancer Center, New York, NY
+      (R.K.G.D.); Department of Radiology, Mayo Clinic, Rochester, Minn (E.C.E.);
+      Mallinckrodt Institute of Radiology, Washington University School of Medicine, St
+      Louis, Mo (K.J.F.); Department of Radiology, University of Michigan Health
+      System, Ann Arbor, Mich (H.K.H.); Department of Radiology, American University of
+      Beirut, Beirut, Lebanon (H.K.H.); Department of Radiology, MedStar Georgetown
+      University Hospital, Washington, DC (R.C.J.); Department of Radiology, University
+      of Massachusetts Medical School, Worcester, Mass (A.R.K.); Department of
+      Radiology, Liver Imaging Group, University of California San Diego, Calif (A.M., 
+      C.B.S.); Department of Radiology, Naval Medical Center San Diego, San Diego,
+      Calif (R.M.M.); Department of Radiology, Thomas Jefferson University,
+      Philadelphia, Pa (D.G.M.); Department of Radiology and Biomedical Imaging,
+      University of California San Francisco, San Francisco, Calif (T.A.M., M.A.O.);
+      Zuckerberg San Francisco General Hospital, San Francisco, Calif (M.A.O.); and
+      Department of Radiology, Hospital of the University of Pennsylvania,
+      Philadelphia, Pa (A.S.).
+FAU - Corwin, Michael T
+AU  - Corwin MT
+AD  - From the Department of Radiology, Universite de Montreal, 1000 rue Saint-Denis,
+      Montreal, QC, Canada H2X 0C2 (A.T., K.N.V.); Department of Radiology and Center
+      for Advanced Magnetic Resonance Development, Duke University Medical Center,
+      Durham, NC (M.R.B.); Department of Radiology, Davis Medical Center, University of
+      California, Sacramento, Calif (M.T.C.); Inland Imaging, Spokane, Wash (I.C.);
+      Caritas-Krankenhaus, Medizinische Klinik 2, Bad Mergentheim, Germany (C.F.D.);
+      Department of Radiology, Memorial Sloan-Kettering Cancer Center, New York, NY
+      (R.K.G.D.); Department of Radiology, Mayo Clinic, Rochester, Minn (E.C.E.);
+      Mallinckrodt Institute of Radiology, Washington University School of Medicine, St
+      Louis, Mo (K.J.F.); Department of Radiology, University of Michigan Health
+      System, Ann Arbor, Mich (H.K.H.); Department of Radiology, American University of
+      Beirut, Beirut, Lebanon (H.K.H.); Department of Radiology, MedStar Georgetown
+      University Hospital, Washington, DC (R.C.J.); Department of Radiology, University
+      of Massachusetts Medical School, Worcester, Mass (A.R.K.); Department of
+      Radiology, Liver Imaging Group, University of California San Diego, Calif (A.M., 
+      C.B.S.); Department of Radiology, Naval Medical Center San Diego, San Diego,
+      Calif (R.M.M.); Department of Radiology, Thomas Jefferson University,
+      Philadelphia, Pa (D.G.M.); Department of Radiology and Biomedical Imaging,
+      University of California San Francisco, San Francisco, Calif (T.A.M., M.A.O.);
+      Zuckerberg San Francisco General Hospital, San Francisco, Calif (M.A.O.); and
+      Department of Radiology, Hospital of the University of Pennsylvania,
+      Philadelphia, Pa (A.S.).
+FAU - Cruite, Irene
+AU  - Cruite I
+AD  - From the Department of Radiology, Universite de Montreal, 1000 rue Saint-Denis,
+      Montreal, QC, Canada H2X 0C2 (A.T., K.N.V.); Department of Radiology and Center
+      for Advanced Magnetic Resonance Development, Duke University Medical Center,
+      Durham, NC (M.R.B.); Department of Radiology, Davis Medical Center, University of
+      California, Sacramento, Calif (M.T.C.); Inland Imaging, Spokane, Wash (I.C.);
+      Caritas-Krankenhaus, Medizinische Klinik 2, Bad Mergentheim, Germany (C.F.D.);
+      Department of Radiology, Memorial Sloan-Kettering Cancer Center, New York, NY
+      (R.K.G.D.); Department of Radiology, Mayo Clinic, Rochester, Minn (E.C.E.);
+      Mallinckrodt Institute of Radiology, Washington University School of Medicine, St
+      Louis, Mo (K.J.F.); Department of Radiology, University of Michigan Health
+      System, Ann Arbor, Mich (H.K.H.); Department of Radiology, American University of
+      Beirut, Beirut, Lebanon (H.K.H.); Department of Radiology, MedStar Georgetown
+      University Hospital, Washington, DC (R.C.J.); Department of Radiology, University
+      of Massachusetts Medical School, Worcester, Mass (A.R.K.); Department of
+      Radiology, Liver Imaging Group, University of California San Diego, Calif (A.M., 
+      C.B.S.); Department of Radiology, Naval Medical Center San Diego, San Diego,
+      Calif (R.M.M.); Department of Radiology, Thomas Jefferson University,
+      Philadelphia, Pa (D.G.M.); Department of Radiology and Biomedical Imaging,
+      University of California San Francisco, San Francisco, Calif (T.A.M., M.A.O.);
+      Zuckerberg San Francisco General Hospital, San Francisco, Calif (M.A.O.); and
+      Department of Radiology, Hospital of the University of Pennsylvania,
+      Philadelphia, Pa (A.S.).
+FAU - Dietrich, Christoph F
+AU  - Dietrich CF
+AD  - From the Department of Radiology, Universite de Montreal, 1000 rue Saint-Denis,
+      Montreal, QC, Canada H2X 0C2 (A.T., K.N.V.); Department of Radiology and Center
+      for Advanced Magnetic Resonance Development, Duke University Medical Center,
+      Durham, NC (M.R.B.); Department of Radiology, Davis Medical Center, University of
+      California, Sacramento, Calif (M.T.C.); Inland Imaging, Spokane, Wash (I.C.);
+      Caritas-Krankenhaus, Medizinische Klinik 2, Bad Mergentheim, Germany (C.F.D.);
+      Department of Radiology, Memorial Sloan-Kettering Cancer Center, New York, NY
+      (R.K.G.D.); Department of Radiology, Mayo Clinic, Rochester, Minn (E.C.E.);
+      Mallinckrodt Institute of Radiology, Washington University School of Medicine, St
+      Louis, Mo (K.J.F.); Department of Radiology, University of Michigan Health
+      System, Ann Arbor, Mich (H.K.H.); Department of Radiology, American University of
+      Beirut, Beirut, Lebanon (H.K.H.); Department of Radiology, MedStar Georgetown
+      University Hospital, Washington, DC (R.C.J.); Department of Radiology, University
+      of Massachusetts Medical School, Worcester, Mass (A.R.K.); Department of
+      Radiology, Liver Imaging Group, University of California San Diego, Calif (A.M., 
+      C.B.S.); Department of Radiology, Naval Medical Center San Diego, San Diego,
+      Calif (R.M.M.); Department of Radiology, Thomas Jefferson University,
+      Philadelphia, Pa (D.G.M.); Department of Radiology and Biomedical Imaging,
+      University of California San Francisco, San Francisco, Calif (T.A.M., M.A.O.);
+      Zuckerberg San Francisco General Hospital, San Francisco, Calif (M.A.O.); and
+      Department of Radiology, Hospital of the University of Pennsylvania,
+      Philadelphia, Pa (A.S.).
+FAU - Do, Richard K G
+AU  - Do RKG
+AD  - From the Department of Radiology, Universite de Montreal, 1000 rue Saint-Denis,
+      Montreal, QC, Canada H2X 0C2 (A.T., K.N.V.); Department of Radiology and Center
+      for Advanced Magnetic Resonance Development, Duke University Medical Center,
+      Durham, NC (M.R.B.); Department of Radiology, Davis Medical Center, University of
+      California, Sacramento, Calif (M.T.C.); Inland Imaging, Spokane, Wash (I.C.);
+      Caritas-Krankenhaus, Medizinische Klinik 2, Bad Mergentheim, Germany (C.F.D.);
+      Department of Radiology, Memorial Sloan-Kettering Cancer Center, New York, NY
+      (R.K.G.D.); Department of Radiology, Mayo Clinic, Rochester, Minn (E.C.E.);
+      Mallinckrodt Institute of Radiology, Washington University School of Medicine, St
+      Louis, Mo (K.J.F.); Department of Radiology, University of Michigan Health
+      System, Ann Arbor, Mich (H.K.H.); Department of Radiology, American University of
+      Beirut, Beirut, Lebanon (H.K.H.); Department of Radiology, MedStar Georgetown
+      University Hospital, Washington, DC (R.C.J.); Department of Radiology, University
+      of Massachusetts Medical School, Worcester, Mass (A.R.K.); Department of
+      Radiology, Liver Imaging Group, University of California San Diego, Calif (A.M., 
+      C.B.S.); Department of Radiology, Naval Medical Center San Diego, San Diego,
+      Calif (R.M.M.); Department of Radiology, Thomas Jefferson University,
+      Philadelphia, Pa (D.G.M.); Department of Radiology and Biomedical Imaging,
+      University of California San Francisco, San Francisco, Calif (T.A.M., M.A.O.);
+      Zuckerberg San Francisco General Hospital, San Francisco, Calif (M.A.O.); and
+      Department of Radiology, Hospital of the University of Pennsylvania,
+      Philadelphia, Pa (A.S.).
+FAU - Ehman, Eric C
+AU  - Ehman EC
+AD  - From the Department of Radiology, Universite de Montreal, 1000 rue Saint-Denis,
+      Montreal, QC, Canada H2X 0C2 (A.T., K.N.V.); Department of Radiology and Center
+      for Advanced Magnetic Resonance Development, Duke University Medical Center,
+      Durham, NC (M.R.B.); Department of Radiology, Davis Medical Center, University of
+      California, Sacramento, Calif (M.T.C.); Inland Imaging, Spokane, Wash (I.C.);
+      Caritas-Krankenhaus, Medizinische Klinik 2, Bad Mergentheim, Germany (C.F.D.);
+      Department of Radiology, Memorial Sloan-Kettering Cancer Center, New York, NY
+      (R.K.G.D.); Department of Radiology, Mayo Clinic, Rochester, Minn (E.C.E.);
+      Mallinckrodt Institute of Radiology, Washington University School of Medicine, St
+      Louis, Mo (K.J.F.); Department of Radiology, University of Michigan Health
+      System, Ann Arbor, Mich (H.K.H.); Department of Radiology, American University of
+      Beirut, Beirut, Lebanon (H.K.H.); Department of Radiology, MedStar Georgetown
+      University Hospital, Washington, DC (R.C.J.); Department of Radiology, University
+      of Massachusetts Medical School, Worcester, Mass (A.R.K.); Department of
+      Radiology, Liver Imaging Group, University of California San Diego, Calif (A.M., 
+      C.B.S.); Department of Radiology, Naval Medical Center San Diego, San Diego,
+      Calif (R.M.M.); Department of Radiology, Thomas Jefferson University,
+      Philadelphia, Pa (D.G.M.); Department of Radiology and Biomedical Imaging,
+      University of California San Francisco, San Francisco, Calif (T.A.M., M.A.O.);
+      Zuckerberg San Francisco General Hospital, San Francisco, Calif (M.A.O.); and
+      Department of Radiology, Hospital of the University of Pennsylvania,
+      Philadelphia, Pa (A.S.).
+FAU - Fowler, Kathryn J
+AU  - Fowler KJ
+AD  - From the Department of Radiology, Universite de Montreal, 1000 rue Saint-Denis,
+      Montreal, QC, Canada H2X 0C2 (A.T., K.N.V.); Department of Radiology and Center
+      for Advanced Magnetic Resonance Development, Duke University Medical Center,
+      Durham, NC (M.R.B.); Department of Radiology, Davis Medical Center, University of
+      California, Sacramento, Calif (M.T.C.); Inland Imaging, Spokane, Wash (I.C.);
+      Caritas-Krankenhaus, Medizinische Klinik 2, Bad Mergentheim, Germany (C.F.D.);
+      Department of Radiology, Memorial Sloan-Kettering Cancer Center, New York, NY
+      (R.K.G.D.); Department of Radiology, Mayo Clinic, Rochester, Minn (E.C.E.);
+      Mallinckrodt Institute of Radiology, Washington University School of Medicine, St
+      Louis, Mo (K.J.F.); Department of Radiology, University of Michigan Health
+      System, Ann Arbor, Mich (H.K.H.); Department of Radiology, American University of
+      Beirut, Beirut, Lebanon (H.K.H.); Department of Radiology, MedStar Georgetown
+      University Hospital, Washington, DC (R.C.J.); Department of Radiology, University
+      of Massachusetts Medical School, Worcester, Mass (A.R.K.); Department of
+      Radiology, Liver Imaging Group, University of California San Diego, Calif (A.M., 
+      C.B.S.); Department of Radiology, Naval Medical Center San Diego, San Diego,
+      Calif (R.M.M.); Department of Radiology, Thomas Jefferson University,
+      Philadelphia, Pa (D.G.M.); Department of Radiology and Biomedical Imaging,
+      University of California San Francisco, San Francisco, Calif (T.A.M., M.A.O.);
+      Zuckerberg San Francisco General Hospital, San Francisco, Calif (M.A.O.); and
+      Department of Radiology, Hospital of the University of Pennsylvania,
+      Philadelphia, Pa (A.S.).
+FAU - Hussain, Hero K
+AU  - Hussain HK
+AD  - From the Department of Radiology, Universite de Montreal, 1000 rue Saint-Denis,
+      Montreal, QC, Canada H2X 0C2 (A.T., K.N.V.); Department of Radiology and Center
+      for Advanced Magnetic Resonance Development, Duke University Medical Center,
+      Durham, NC (M.R.B.); Department of Radiology, Davis Medical Center, University of
+      California, Sacramento, Calif (M.T.C.); Inland Imaging, Spokane, Wash (I.C.);
+      Caritas-Krankenhaus, Medizinische Klinik 2, Bad Mergentheim, Germany (C.F.D.);
+      Department of Radiology, Memorial Sloan-Kettering Cancer Center, New York, NY
+      (R.K.G.D.); Department of Radiology, Mayo Clinic, Rochester, Minn (E.C.E.);
+      Mallinckrodt Institute of Radiology, Washington University School of Medicine, St
+      Louis, Mo (K.J.F.); Department of Radiology, University of Michigan Health
+      System, Ann Arbor, Mich (H.K.H.); Department of Radiology, American University of
+      Beirut, Beirut, Lebanon (H.K.H.); Department of Radiology, MedStar Georgetown
+      University Hospital, Washington, DC (R.C.J.); Department of Radiology, University
+      of Massachusetts Medical School, Worcester, Mass (A.R.K.); Department of
+      Radiology, Liver Imaging Group, University of California San Diego, Calif (A.M., 
+      C.B.S.); Department of Radiology, Naval Medical Center San Diego, San Diego,
+      Calif (R.M.M.); Department of Radiology, Thomas Jefferson University,
+      Philadelphia, Pa (D.G.M.); Department of Radiology and Biomedical Imaging,
+      University of California San Francisco, San Francisco, Calif (T.A.M., M.A.O.);
+      Zuckerberg San Francisco General Hospital, San Francisco, Calif (M.A.O.); and
+      Department of Radiology, Hospital of the University of Pennsylvania,
+      Philadelphia, Pa (A.S.).
+FAU - Jha, Reena C
+AU  - Jha RC
+AD  - From the Department of Radiology, Universite de Montreal, 1000 rue Saint-Denis,
+      Montreal, QC, Canada H2X 0C2 (A.T., K.N.V.); Department of Radiology and Center
+      for Advanced Magnetic Resonance Development, Duke University Medical Center,
+      Durham, NC (M.R.B.); Department of Radiology, Davis Medical Center, University of
+      California, Sacramento, Calif (M.T.C.); Inland Imaging, Spokane, Wash (I.C.);
+      Caritas-Krankenhaus, Medizinische Klinik 2, Bad Mergentheim, Germany (C.F.D.);
+      Department of Radiology, Memorial Sloan-Kettering Cancer Center, New York, NY
+      (R.K.G.D.); Department of Radiology, Mayo Clinic, Rochester, Minn (E.C.E.);
+      Mallinckrodt Institute of Radiology, Washington University School of Medicine, St
+      Louis, Mo (K.J.F.); Department of Radiology, University of Michigan Health
+      System, Ann Arbor, Mich (H.K.H.); Department of Radiology, American University of
+      Beirut, Beirut, Lebanon (H.K.H.); Department of Radiology, MedStar Georgetown
+      University Hospital, Washington, DC (R.C.J.); Department of Radiology, University
+      of Massachusetts Medical School, Worcester, Mass (A.R.K.); Department of
+      Radiology, Liver Imaging Group, University of California San Diego, Calif (A.M., 
+      C.B.S.); Department of Radiology, Naval Medical Center San Diego, San Diego,
+      Calif (R.M.M.); Department of Radiology, Thomas Jefferson University,
+      Philadelphia, Pa (D.G.M.); Department of Radiology and Biomedical Imaging,
+      University of California San Francisco, San Francisco, Calif (T.A.M., M.A.O.);
+      Zuckerberg San Francisco General Hospital, San Francisco, Calif (M.A.O.); and
+      Department of Radiology, Hospital of the University of Pennsylvania,
+      Philadelphia, Pa (A.S.).
+FAU - Karam, Adib R
+AU  - Karam AR
+AD  - From the Department of Radiology, Universite de Montreal, 1000 rue Saint-Denis,
+      Montreal, QC, Canada H2X 0C2 (A.T., K.N.V.); Department of Radiology and Center
+      for Advanced Magnetic Resonance Development, Duke University Medical Center,
+      Durham, NC (M.R.B.); Department of Radiology, Davis Medical Center, University of
+      California, Sacramento, Calif (M.T.C.); Inland Imaging, Spokane, Wash (I.C.);
+      Caritas-Krankenhaus, Medizinische Klinik 2, Bad Mergentheim, Germany (C.F.D.);
+      Department of Radiology, Memorial Sloan-Kettering Cancer Center, New York, NY
+      (R.K.G.D.); Department of Radiology, Mayo Clinic, Rochester, Minn (E.C.E.);
+      Mallinckrodt Institute of Radiology, Washington University School of Medicine, St
+      Louis, Mo (K.J.F.); Department of Radiology, University of Michigan Health
+      System, Ann Arbor, Mich (H.K.H.); Department of Radiology, American University of
+      Beirut, Beirut, Lebanon (H.K.H.); Department of Radiology, MedStar Georgetown
+      University Hospital, Washington, DC (R.C.J.); Department of Radiology, University
+      of Massachusetts Medical School, Worcester, Mass (A.R.K.); Department of
+      Radiology, Liver Imaging Group, University of California San Diego, Calif (A.M., 
+      C.B.S.); Department of Radiology, Naval Medical Center San Diego, San Diego,
+      Calif (R.M.M.); Department of Radiology, Thomas Jefferson University,
+      Philadelphia, Pa (D.G.M.); Department of Radiology and Biomedical Imaging,
+      University of California San Francisco, San Francisco, Calif (T.A.M., M.A.O.);
+      Zuckerberg San Francisco General Hospital, San Francisco, Calif (M.A.O.); and
+      Department of Radiology, Hospital of the University of Pennsylvania,
+      Philadelphia, Pa (A.S.).
+FAU - Mamidipalli, Adrija
+AU  - Mamidipalli A
+AD  - From the Department of Radiology, Universite de Montreal, 1000 rue Saint-Denis,
+      Montreal, QC, Canada H2X 0C2 (A.T., K.N.V.); Department of Radiology and Center
+      for Advanced Magnetic Resonance Development, Duke University Medical Center,
+      Durham, NC (M.R.B.); Department of Radiology, Davis Medical Center, University of
+      California, Sacramento, Calif (M.T.C.); Inland Imaging, Spokane, Wash (I.C.);
+      Caritas-Krankenhaus, Medizinische Klinik 2, Bad Mergentheim, Germany (C.F.D.);
+      Department of Radiology, Memorial Sloan-Kettering Cancer Center, New York, NY
+      (R.K.G.D.); Department of Radiology, Mayo Clinic, Rochester, Minn (E.C.E.);
+      Mallinckrodt Institute of Radiology, Washington University School of Medicine, St
+      Louis, Mo (K.J.F.); Department of Radiology, University of Michigan Health
+      System, Ann Arbor, Mich (H.K.H.); Department of Radiology, American University of
+      Beirut, Beirut, Lebanon (H.K.H.); Department of Radiology, MedStar Georgetown
+      University Hospital, Washington, DC (R.C.J.); Department of Radiology, University
+      of Massachusetts Medical School, Worcester, Mass (A.R.K.); Department of
+      Radiology, Liver Imaging Group, University of California San Diego, Calif (A.M., 
+      C.B.S.); Department of Radiology, Naval Medical Center San Diego, San Diego,
+      Calif (R.M.M.); Department of Radiology, Thomas Jefferson University,
+      Philadelphia, Pa (D.G.M.); Department of Radiology and Biomedical Imaging,
+      University of California San Francisco, San Francisco, Calif (T.A.M., M.A.O.);
+      Zuckerberg San Francisco General Hospital, San Francisco, Calif (M.A.O.); and
+      Department of Radiology, Hospital of the University of Pennsylvania,
+      Philadelphia, Pa (A.S.).
+FAU - Marks, Robert M
+AU  - Marks RM
+AD  - From the Department of Radiology, Universite de Montreal, 1000 rue Saint-Denis,
+      Montreal, QC, Canada H2X 0C2 (A.T., K.N.V.); Department of Radiology and Center
+      for Advanced Magnetic Resonance Development, Duke University Medical Center,
+      Durham, NC (M.R.B.); Department of Radiology, Davis Medical Center, University of
+      California, Sacramento, Calif (M.T.C.); Inland Imaging, Spokane, Wash (I.C.);
+      Caritas-Krankenhaus, Medizinische Klinik 2, Bad Mergentheim, Germany (C.F.D.);
+      Department of Radiology, Memorial Sloan-Kettering Cancer Center, New York, NY
+      (R.K.G.D.); Department of Radiology, Mayo Clinic, Rochester, Minn (E.C.E.);
+      Mallinckrodt Institute of Radiology, Washington University School of Medicine, St
+      Louis, Mo (K.J.F.); Department of Radiology, University of Michigan Health
+      System, Ann Arbor, Mich (H.K.H.); Department of Radiology, American University of
+      Beirut, Beirut, Lebanon (H.K.H.); Department of Radiology, MedStar Georgetown
+      University Hospital, Washington, DC (R.C.J.); Department of Radiology, University
+      of Massachusetts Medical School, Worcester, Mass (A.R.K.); Department of
+      Radiology, Liver Imaging Group, University of California San Diego, Calif (A.M., 
+      C.B.S.); Department of Radiology, Naval Medical Center San Diego, San Diego,
+      Calif (R.M.M.); Department of Radiology, Thomas Jefferson University,
+      Philadelphia, Pa (D.G.M.); Department of Radiology and Biomedical Imaging,
+      University of California San Francisco, San Francisco, Calif (T.A.M., M.A.O.);
+      Zuckerberg San Francisco General Hospital, San Francisco, Calif (M.A.O.); and
+      Department of Radiology, Hospital of the University of Pennsylvania,
+      Philadelphia, Pa (A.S.).
+FAU - Mitchell, Donald G
+AU  - Mitchell DG
+AD  - From the Department of Radiology, Universite de Montreal, 1000 rue Saint-Denis,
+      Montreal, QC, Canada H2X 0C2 (A.T., K.N.V.); Department of Radiology and Center
+      for Advanced Magnetic Resonance Development, Duke University Medical Center,
+      Durham, NC (M.R.B.); Department of Radiology, Davis Medical Center, University of
+      California, Sacramento, Calif (M.T.C.); Inland Imaging, Spokane, Wash (I.C.);
+      Caritas-Krankenhaus, Medizinische Klinik 2, Bad Mergentheim, Germany (C.F.D.);
+      Department of Radiology, Memorial Sloan-Kettering Cancer Center, New York, NY
+      (R.K.G.D.); Department of Radiology, Mayo Clinic, Rochester, Minn (E.C.E.);
+      Mallinckrodt Institute of Radiology, Washington University School of Medicine, St
+      Louis, Mo (K.J.F.); Department of Radiology, University of Michigan Health
+      System, Ann Arbor, Mich (H.K.H.); Department of Radiology, American University of
+      Beirut, Beirut, Lebanon (H.K.H.); Department of Radiology, MedStar Georgetown
+      University Hospital, Washington, DC (R.C.J.); Department of Radiology, University
+      of Massachusetts Medical School, Worcester, Mass (A.R.K.); Department of
+      Radiology, Liver Imaging Group, University of California San Diego, Calif (A.M., 
+      C.B.S.); Department of Radiology, Naval Medical Center San Diego, San Diego,
+      Calif (R.M.M.); Department of Radiology, Thomas Jefferson University,
+      Philadelphia, Pa (D.G.M.); Department of Radiology and Biomedical Imaging,
+      University of California San Francisco, San Francisco, Calif (T.A.M., M.A.O.);
+      Zuckerberg San Francisco General Hospital, San Francisco, Calif (M.A.O.); and
+      Department of Radiology, Hospital of the University of Pennsylvania,
+      Philadelphia, Pa (A.S.).
+FAU - Morgan, Tara A
+AU  - Morgan TA
+AD  - From the Department of Radiology, Universite de Montreal, 1000 rue Saint-Denis,
+      Montreal, QC, Canada H2X 0C2 (A.T., K.N.V.); Department of Radiology and Center
+      for Advanced Magnetic Resonance Development, Duke University Medical Center,
+      Durham, NC (M.R.B.); Department of Radiology, Davis Medical Center, University of
+      California, Sacramento, Calif (M.T.C.); Inland Imaging, Spokane, Wash (I.C.);
+      Caritas-Krankenhaus, Medizinische Klinik 2, Bad Mergentheim, Germany (C.F.D.);
+      Department of Radiology, Memorial Sloan-Kettering Cancer Center, New York, NY
+      (R.K.G.D.); Department of Radiology, Mayo Clinic, Rochester, Minn (E.C.E.);
+      Mallinckrodt Institute of Radiology, Washington University School of Medicine, St
+      Louis, Mo (K.J.F.); Department of Radiology, University of Michigan Health
+      System, Ann Arbor, Mich (H.K.H.); Department of Radiology, American University of
+      Beirut, Beirut, Lebanon (H.K.H.); Department of Radiology, MedStar Georgetown
+      University Hospital, Washington, DC (R.C.J.); Department of Radiology, University
+      of Massachusetts Medical School, Worcester, Mass (A.R.K.); Department of
+      Radiology, Liver Imaging Group, University of California San Diego, Calif (A.M., 
+      C.B.S.); Department of Radiology, Naval Medical Center San Diego, San Diego,
+      Calif (R.M.M.); Department of Radiology, Thomas Jefferson University,
+      Philadelphia, Pa (D.G.M.); Department of Radiology and Biomedical Imaging,
+      University of California San Francisco, San Francisco, Calif (T.A.M., M.A.O.);
+      Zuckerberg San Francisco General Hospital, San Francisco, Calif (M.A.O.); and
+      Department of Radiology, Hospital of the University of Pennsylvania,
+      Philadelphia, Pa (A.S.).
+FAU - Ohliger, Michael A
+AU  - Ohliger MA
+AD  - From the Department of Radiology, Universite de Montreal, 1000 rue Saint-Denis,
+      Montreal, QC, Canada H2X 0C2 (A.T., K.N.V.); Department of Radiology and Center
+      for Advanced Magnetic Resonance Development, Duke University Medical Center,
+      Durham, NC (M.R.B.); Department of Radiology, Davis Medical Center, University of
+      California, Sacramento, Calif (M.T.C.); Inland Imaging, Spokane, Wash (I.C.);
+      Caritas-Krankenhaus, Medizinische Klinik 2, Bad Mergentheim, Germany (C.F.D.);
+      Department of Radiology, Memorial Sloan-Kettering Cancer Center, New York, NY
+      (R.K.G.D.); Department of Radiology, Mayo Clinic, Rochester, Minn (E.C.E.);
+      Mallinckrodt Institute of Radiology, Washington University School of Medicine, St
+      Louis, Mo (K.J.F.); Department of Radiology, University of Michigan Health
+      System, Ann Arbor, Mich (H.K.H.); Department of Radiology, American University of
+      Beirut, Beirut, Lebanon (H.K.H.); Department of Radiology, MedStar Georgetown
+      University Hospital, Washington, DC (R.C.J.); Department of Radiology, University
+      of Massachusetts Medical School, Worcester, Mass (A.R.K.); Department of
+      Radiology, Liver Imaging Group, University of California San Diego, Calif (A.M., 
+      C.B.S.); Department of Radiology, Naval Medical Center San Diego, San Diego,
+      Calif (R.M.M.); Department of Radiology, Thomas Jefferson University,
+      Philadelphia, Pa (D.G.M.); Department of Radiology and Biomedical Imaging,
+      University of California San Francisco, San Francisco, Calif (T.A.M., M.A.O.);
+      Zuckerberg San Francisco General Hospital, San Francisco, Calif (M.A.O.); and
+      Department of Radiology, Hospital of the University of Pennsylvania,
+      Philadelphia, Pa (A.S.).
+FAU - Shah, Amol
+AU  - Shah A
+AD  - From the Department of Radiology, Universite de Montreal, 1000 rue Saint-Denis,
+      Montreal, QC, Canada H2X 0C2 (A.T., K.N.V.); Department of Radiology and Center
+      for Advanced Magnetic Resonance Development, Duke University Medical Center,
+      Durham, NC (M.R.B.); Department of Radiology, Davis Medical Center, University of
+      California, Sacramento, Calif (M.T.C.); Inland Imaging, Spokane, Wash (I.C.);
+      Caritas-Krankenhaus, Medizinische Klinik 2, Bad Mergentheim, Germany (C.F.D.);
+      Department of Radiology, Memorial Sloan-Kettering Cancer Center, New York, NY
+      (R.K.G.D.); Department of Radiology, Mayo Clinic, Rochester, Minn (E.C.E.);
+      Mallinckrodt Institute of Radiology, Washington University School of Medicine, St
+      Louis, Mo (K.J.F.); Department of Radiology, University of Michigan Health
+      System, Ann Arbor, Mich (H.K.H.); Department of Radiology, American University of
+      Beirut, Beirut, Lebanon (H.K.H.); Department of Radiology, MedStar Georgetown
+      University Hospital, Washington, DC (R.C.J.); Department of Radiology, University
+      of Massachusetts Medical School, Worcester, Mass (A.R.K.); Department of
+      Radiology, Liver Imaging Group, University of California San Diego, Calif (A.M., 
+      C.B.S.); Department of Radiology, Naval Medical Center San Diego, San Diego,
+      Calif (R.M.M.); Department of Radiology, Thomas Jefferson University,
+      Philadelphia, Pa (D.G.M.); Department of Radiology and Biomedical Imaging,
+      University of California San Francisco, San Francisco, Calif (T.A.M., M.A.O.);
+      Zuckerberg San Francisco General Hospital, San Francisco, Calif (M.A.O.); and
+      Department of Radiology, Hospital of the University of Pennsylvania,
+      Philadelphia, Pa (A.S.).
+FAU - Vu, Kim-Nhien
+AU  - Vu KN
+AD  - From the Department of Radiology, Universite de Montreal, 1000 rue Saint-Denis,
+      Montreal, QC, Canada H2X 0C2 (A.T., K.N.V.); Department of Radiology and Center
+      for Advanced Magnetic Resonance Development, Duke University Medical Center,
+      Durham, NC (M.R.B.); Department of Radiology, Davis Medical Center, University of
+      California, Sacramento, Calif (M.T.C.); Inland Imaging, Spokane, Wash (I.C.);
+      Caritas-Krankenhaus, Medizinische Klinik 2, Bad Mergentheim, Germany (C.F.D.);
+      Department of Radiology, Memorial Sloan-Kettering Cancer Center, New York, NY
+      (R.K.G.D.); Department of Radiology, Mayo Clinic, Rochester, Minn (E.C.E.);
+      Mallinckrodt Institute of Radiology, Washington University School of Medicine, St
+      Louis, Mo (K.J.F.); Department of Radiology, University of Michigan Health
+      System, Ann Arbor, Mich (H.K.H.); Department of Radiology, American University of
+      Beirut, Beirut, Lebanon (H.K.H.); Department of Radiology, MedStar Georgetown
+      University Hospital, Washington, DC (R.C.J.); Department of Radiology, University
+      of Massachusetts Medical School, Worcester, Mass (A.R.K.); Department of
+      Radiology, Liver Imaging Group, University of California San Diego, Calif (A.M., 
+      C.B.S.); Department of Radiology, Naval Medical Center San Diego, San Diego,
+      Calif (R.M.M.); Department of Radiology, Thomas Jefferson University,
+      Philadelphia, Pa (D.G.M.); Department of Radiology and Biomedical Imaging,
+      University of California San Francisco, San Francisco, Calif (T.A.M., M.A.O.);
+      Zuckerberg San Francisco General Hospital, San Francisco, Calif (M.A.O.); and
+      Department of Radiology, Hospital of the University of Pennsylvania,
+      Philadelphia, Pa (A.S.).
+FAU - Sirlin, Claude B
+AU  - Sirlin CB
+AD  - From the Department of Radiology, Universite de Montreal, 1000 rue Saint-Denis,
+      Montreal, QC, Canada H2X 0C2 (A.T., K.N.V.); Department of Radiology and Center
+      for Advanced Magnetic Resonance Development, Duke University Medical Center,
+      Durham, NC (M.R.B.); Department of Radiology, Davis Medical Center, University of
+      California, Sacramento, Calif (M.T.C.); Inland Imaging, Spokane, Wash (I.C.);
+      Caritas-Krankenhaus, Medizinische Klinik 2, Bad Mergentheim, Germany (C.F.D.);
+      Department of Radiology, Memorial Sloan-Kettering Cancer Center, New York, NY
+      (R.K.G.D.); Department of Radiology, Mayo Clinic, Rochester, Minn (E.C.E.);
+      Mallinckrodt Institute of Radiology, Washington University School of Medicine, St
+      Louis, Mo (K.J.F.); Department of Radiology, University of Michigan Health
+      System, Ann Arbor, Mich (H.K.H.); Department of Radiology, American University of
+      Beirut, Beirut, Lebanon (H.K.H.); Department of Radiology, MedStar Georgetown
+      University Hospital, Washington, DC (R.C.J.); Department of Radiology, University
+      of Massachusetts Medical School, Worcester, Mass (A.R.K.); Department of
+      Radiology, Liver Imaging Group, University of California San Diego, Calif (A.M., 
+      C.B.S.); Department of Radiology, Naval Medical Center San Diego, San Diego,
+      Calif (R.M.M.); Department of Radiology, Thomas Jefferson University,
+      Philadelphia, Pa (D.G.M.); Department of Radiology and Biomedical Imaging,
+      University of California San Francisco, San Francisco, Calif (T.A.M., M.A.O.);
+      Zuckerberg San Francisco General Hospital, San Francisco, Calif (M.A.O.); and
+      Department of Radiology, Hospital of the University of Pennsylvania,
+      Philadelphia, Pa (A.S.).
+CN  - LI-RADS Evidence Working Group
+AD  - From the Department of Radiology, Universite de Montreal, 1000 rue Saint-Denis,
+      Montreal, QC, Canada H2X 0C2 (A.T., K.N.V.); Department of Radiology and Center
+      for Advanced Magnetic Resonance Development, Duke University Medical Center,
+      Durham, NC (M.R.B.); Department of Radiology, Davis Medical Center, University of
+      California, Sacramento, Calif (M.T.C.); Inland Imaging, Spokane, Wash (I.C.);
+      Caritas-Krankenhaus, Medizinische Klinik 2, Bad Mergentheim, Germany (C.F.D.);
+      Department of Radiology, Memorial Sloan-Kettering Cancer Center, New York, NY
+      (R.K.G.D.); Department of Radiology, Mayo Clinic, Rochester, Minn (E.C.E.);
+      Mallinckrodt Institute of Radiology, Washington University School of Medicine, St
+      Louis, Mo (K.J.F.); Department of Radiology, University of Michigan Health
+      System, Ann Arbor, Mich (H.K.H.); Department of Radiology, American University of
+      Beirut, Beirut, Lebanon (H.K.H.); Department of Radiology, MedStar Georgetown
+      University Hospital, Washington, DC (R.C.J.); Department of Radiology, University
+      of Massachusetts Medical School, Worcester, Mass (A.R.K.); Department of
+      Radiology, Liver Imaging Group, University of California San Diego, Calif (A.M., 
+      C.B.S.); Department of Radiology, Naval Medical Center San Diego, San Diego,
+      Calif (R.M.M.); Department of Radiology, Thomas Jefferson University,
+      Philadelphia, Pa (D.G.M.); Department of Radiology and Biomedical Imaging,
+      University of California San Francisco, San Francisco, Calif (T.A.M., M.A.O.);
+      Zuckerberg San Francisco General Hospital, San Francisco, Calif (M.A.O.); and
+      Department of Radiology, Hospital of the University of Pennsylvania,
+      Philadelphia, Pa (A.S.).
+LA  - eng
+PT  - Journal Article
+PT  - Review
+DEP - 20171121
+PL  - United States
+TA  - Radiology
+JT  - Radiology
+JID - 0401260
+SB  - AIM
+SB  - IM
+MH  - Carcinoma, Hepatocellular/*diagnostic imaging
+MH  - Databases, Factual
+MH  - Humans
+MH  - Image Interpretation, Computer-Assisted/*standards
+MH  - Liver/diagnostic imaging
+MH  - Liver Neoplasms/*diagnostic imaging
+MH  - Magnetic Resonance Imaging/*standards
+MH  - Male
+MH  - Middle Aged
+MH  - Tomography, X-Ray Computed/*standards
+EDAT- 2017/11/23 06:00
+MHDA- 2018/01/09 06:00
+CRDT- 2017/11/23 06:00
+PHST- 2017/11/23 06:00 [pubmed]
+PHST- 2018/01/09 06:00 [medline]
+PHST- 2017/11/23 06:00 [entrez]
+AID - 10.1148/radiol.2017170554 [doi]
+PST - ppublish
+SO  - Radiology. 2018 Jan;286(1):29-48. doi: 10.1148/radiol.2017170554. Epub 2017 Nov
+      21.
+

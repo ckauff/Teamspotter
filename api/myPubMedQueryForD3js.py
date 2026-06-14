@@ -39,8 +39,8 @@ def myPubMedQuery(authorName):
 #    jsonAU = computeTeamLeaderGraph(records)
 #    return jsonAU;
 
-def parseFromMedlineFile():
-    input = open("gilles soulez MEDLINE.txt")
+def parseFromMedlineFile(filename):
+    input = open(filename)
     records = Medline.parse(input)
     records = list(records)
     print records[0]
@@ -54,6 +54,8 @@ def teamSpotter(records):
     foo = {}    # All authors dictionary and count occurrence in article
 # linkAllAU = defaultdict(set) # dictionary of all authors, Key = AU,
 # value = FAU
+# import myPubMedQueryForD3js as pm
+# rec = pm.parseFromMedlineFile("/Users/ckc/Downloads/AAA_2017.txt")
     linkAllAU = {}
 
     for record in records:
@@ -83,7 +85,7 @@ def teamSpotter(records):
     G = nx.Graph()
     G.add_weighted_edges_from(wlinkAllAU)
 #    G.add_edges_from(linkAllAU.keys())
-    connG = nx.connected_components(G)
+    connG = sorted(nx.connected_components(G), key = len, reverse=True)
     subG = nx.connected_component_subgraphs(G)
     print "***Nb CC: ", nx.number_connected_components(G)
 
@@ -98,8 +100,7 @@ def teamSpotter(records):
     firstTeam = sorted(firstTeam.items(), key=lambda x: x[1], reverse=True)
     print "nb Teams: ", len(connG)
     print max(linkAllAU.values())
-
-    return firstTeam, subG
+    return {"firstTeam":firstTeam, "subG":subG}
 
 
 def computeTeamLeaderGraph(records):
@@ -128,12 +129,12 @@ def computeTeamLeaderGraph(records):
 
     rIter = 0
     for record in records:
-        #       print record.get("DA", "?")
+        #       print record.get("DP", "?")
         #       print record.get("AD", "?")
         #       print (record.get("AD", "?")[-1]).title()
         AUinRecords[rIter] = record.get("AU", "?")
         PMID = record.get("PMID", "?")
-        datePub = record.get("DA", "?")[:4]
+        datePub = record.get("DP", "?")[:4]
         titleList[rIter] = datePub + " : " + record.get("TI", "?")
         FAU = record.get("FAU", "?")
         FAU = [k.title().translate(None, ",") for k in FAU]
@@ -180,7 +181,7 @@ def computeTeamLeaderGraph(records):
     print '=============================================='
 
     for record in records:
-        datePub = record.get("DA", "?")[:4]
+        datePub = record.get("DP", "0")[:4]
         print datePub
         FAU = record.get("FAU", "?")
         FAU = [k.title().translate(None, ",") for k in FAU]

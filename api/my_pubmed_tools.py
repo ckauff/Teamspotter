@@ -46,28 +46,34 @@ def my_pubmed_efetch(puid_list):
     print "++++++++++++++++++++++++++++++++++++"
     print "len Records: ", len(records)
     print "++++++++++++++++++++++++++++++++++++"
-    rep_dict={}
+    rep_dict = {}
     for i in range(len(puid_list)):
         rep_dict[puid_list[i]] = records[i]
     return rep_dict
 
 
 def write_json_file(var_to_write, filename):
-    with open(filename , 'w') as outfile:
-        json.dump(var_to_write, outfile, sort_keys = True, indent = 4,
-            ensure_ascii=False)
+    with open(filename, 'w') as outfile:
+        json.dump(var_to_write, outfile, sort_keys=True, indent=4,
+                ensure_ascii=False)
+
+
+def read_json_file(filename):
+    with open(filename, 'w') as infile:
+        json.read(infile, "r")
+
 
 def read_excel_crchum():
     filename = '/Users/ckc/Documents/liste_chercheurs_CRCHUM.xls'
     data = pd.read_excel(filename)
     return data
 
+
 def check_author_list(crchum_reseach_axe):
     for Author in crchum_reseach_axe:
         if type(Author) is not float:
-            Author = unicodedata.normalize('NFKD', Author).encode('ascii','ignore')  
+            Author = unicodedata.normalize('NFKD', Author).encode('ascii', 'ignore')
             print Author
-
 
 
 def esearch_pubmed_chercheurs_crchum(crchum_reseach_axe):
@@ -76,7 +82,7 @@ def esearch_pubmed_chercheurs_crchum(crchum_reseach_axe):
     # data = pd.read_excel(filename)
     for Author in crchum_reseach_axe:
         if type(Author) is not float:
-            Author = unicodedata.normalize('NFKD', Author).encode('ascii','ignore')
+            Author = unicodedata.normalize('NFKD', Author).encode('ascii', 'ignore')
             rep = my_pubmed_esearch(Author)
             if len(rep['idlist']):
                 crchum_dict[rep["author"]] = rep['idlist']
@@ -108,7 +114,7 @@ def merge_all_uid_list():
     full_author_dict = {}
     all_research_axes = {}
     for file_json in json_list:
-        with open(file_json) as data_file:    
+        with open(file_json) as data_file:
             data = json.load(data_file)
             filename, file_extension = os.path.splitext(file_json)
             name_axe = os.path.basename(filename)
@@ -124,8 +130,8 @@ def merge_all_uid_list():
     # eliminate doublon in the list
     full_pid_list = list(set(full_pid_list))
     full_author_list = list(set(full_author_list))
-    out_dict = {"full_pid_list": full_pid_list, "full_author_list": full_author_list, 
-        "full_author_dict":full_author_dict}
+    out_dict = {"full_pid_list": full_pid_list, "full_author_list": full_author_list,
+        "full_author_dict": full_author_dict}
     out_dict.update(all_research_axes)
     return out_dict
 
@@ -136,14 +142,14 @@ def test_author_connection(all_records):
     full_author_dict = full_list["full_author_dict"]
     classes = []
     file_json = "/Users/ckc/Documents/Projets/pubMed_toos/crchum_research_axe/backup/name_axe_crchum.json"
-    with open(file_json) as data_file: 
+    with open(file_json) as data_file:
         list_axe_crchum = json.load(data_file)
     # example with CANCER axe list
     for axes_name in list_axe_crchum:
         axe = full_list[axes_name]
         axe_researchers = axe.keys()
         # file_json = "/Users/ckc/Documents/Projets/pubMed_toos/crchum_research_axe/backup/all_records.json"
-        # with open(file_json) as data_file:    
+        # with open(file_json) as data_file:
         #     all_records = json.load(data_file)
         for researcher in axe_researchers:
             pmid_list = axe[researcher]
@@ -154,30 +160,89 @@ def test_author_connection(all_records):
                 for author in authors_FAU:
                     if author not in researcher and author in full_author_list:
                         foo[author] = foo.get(author, 0) + 1
-            
+
             print researcher, " IS CRCHUM: ", foo.keys()
             print "--------------------"
-            import_list=[]
+            import_list = []
             for name in foo.keys():
                 name_conc = '_'.join(name.replace(',', '').split())
                 import_list.append('CRCHUM.' + full_author_dict[name] + '.'+name_conc)
 
-            if import_list:
-                classes.append({'name':'CRCHUM.' + full_author_dict[researcher] + '.'+researcher_conc, 
-                    'size':200,"imports":import_list})          
+            # if import_list:
+            classes.append({'name': 'CRCHUM.' + full_author_dict[researcher] + '.'+researcher_conc,
+                    'size':200,"imports":import_list}) 
     return classes
+
+
+def analyze_crchum_axe_results(classes_conn):
+    all_names = []
+    links_axes = {}
+    for author in classes_conn:
+        author_info = (author["name"]).split('.')
+        all_names.append(author_info[2])
+        link_source = author_info[1]
+        for linked_aut in author["imports"]:
+            link_info = linked_aut.split('.')
+            link_target = link_info[1]
+            link_name = link_source+'-'+link_target
+            links_axes[link_name] = links_axes.get(link_name, 0) + 1
+            all_names.append(link_info[2])
+    return links_axes
+
+
+def format_data_for_sankey_diagram(links_axes):
+    sankey = []
+    for key, value in links_axes.iteritems():
+        line = key.split('-')
+        # Test to remove cycle
+        if line[0] != line[1]:
+            line.append(value)
+            sankey.append(line)
+    return sankey
+
+
+def format_data_for_histogram(links_axes):
+    histo = {}
+    axes_names = list(set([(ink.split('-')[0]) for ink in links_axes]))
+    [histo.update({name: []}) for name in axes_names]
+    for key, value in links_axes.iteritems():
+        line = key.split('-')
+        # Test to remove cycle
+        if line[0] != line[1]:
+            temp = []
+            temp.append(line[1])
+            temp.append(value)
+            histo[line[0]].append(temp)
+    return histo
+
+
+def format_data_for_multi_histogram(links_axes):
+    axes_names = list(set([(ink.split('-')[0]) for ink in links_axes]))
+    array_histo = []
+    header = ['Axe Name']
+    for name in axes_names:
+        header.append(name)
+    array_histo.append(header)
+    for name in axes_names:
+        line = []
+        line.append(name)
+        for other in axes_names:
+            conc = name+'-'+other
+            line.append(links_axes[conc])
+        array_histo.append(line)
+    return array_histo
+
+
+def format_data_for_tree_layout(links_axes):
+    # dendogram with D3
+    "TODO"
 
 
 def load_all_records_file():
     file_json = "/Users/ckc/Documents/Projets/pubMed_toos/crchum_research_axe/backup/all_records.json"
-    with open(file_json) as data_file:    
+    with open(file_json) as data_file:
         all_records = json.load(data_file)
     return all_records
-
-
-
-
-
 
 
 def parseFromMedlineFile():

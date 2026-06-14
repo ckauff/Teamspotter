@@ -60,13 +60,6 @@ WSGI_APPLICATION = 'teamspotter.wsgi.application'
 # Database
 # https://docs.djangoproject.com/en/1.7/ref/settings/#databases
 
-DATABASES = {
-    'default': {
-        'ENGINE': 'django.db.backends.sqlite3',
-        'NAME': os.path.join(BASE_DIR, 'db.sqlite3'),
-    }
-}
-
 REST_FRAMEWORK = {
     'DEFAULT_PARSER_CLASSES': (
         'rest_framework.parsers.JSONParser',
@@ -100,7 +93,10 @@ LOGOUT_URL = 'logout'
 # Auto-configuration for Heroku
 import dj_database_url
 
-DATABASES['default'] = dj_database_url.config()
+DEFAULT_DATABASE = 'sqlite:///' + os.path.join(BASE_DIR, 'db.sqlite3')
+DATABASES = {
+	'default': dj_database_url.config(default=DEFAULT_DATABASE),
+}
 
 SECURE_PROXY_SSL_HEADER = ('HTTP_X_FORWARDED_PROTO', 'https')
 

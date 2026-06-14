@@ -14,9 +14,15 @@
 
 {% block body %}
 <header>
+<!--     <div class="container top">
+        <h1> TeamSpotter</h1>
+        <div class="toptext wide"> Find out collaborations between Researchers</div>
+    </div> -->
 	<nav class="navbar navbar-inverse navbar-fixed-top">
-      <div class="container">
-        <div class="navbar-header">
+      <div class="container-fluid">
+        
+        
+<!--         <div class="navbar-header">
           <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar" aria-expanded="false" aria-controls="navbar">
             <span class="sr-only">Toggle navigation</span>
             <span class="icon-bar"></span>
@@ -25,8 +31,8 @@
           </button>
           <a class="navbar-brand" href="#">TeamSpotter</a>
         </div>
-        <div id="navbar" class="navbar-collapse collapse">
-          <form class="navbar-form navbar-right">
+        <div id="navbar" class="navbar-collapse collapse"> -->
+<!--           <form class="navbar-form navbar-right">
             <div class="form-group">
               <input type="text" placeholder="Email" class="form-control">
             </div>
@@ -34,13 +40,39 @@
               <input type="password" placeholder="Password" class="form-control">
             </div>
             <button type="submit" class="btn btn-success">Sign in</button>
-          </form>
+          </form> -->
+          <div class="row">
+            <section class="col-sm-4">
+            <form role="form" id="searchAuthorForm" class="navbar-form navbar-left">
+                <!-- <a class="navbar-brand" href="#">TeamSpotter </a> -->
+                <div class="form-group">                
+                    <!-- <label for="authorNameInput"><font color="white">Full Author Name </font></label> -->
+                    <input type="text" class="form-control" id="authorNameInput" placeholder="Enter Full Auhor Name" required="">
+                </div>
+                <button type="submit" class="btn btn-primary">Search</button>
+                <!-- <a> <class="text-right">All rights reserved:  Claude Kauffmann &ndash; &copy;2014</a> -->
+                <div id="resultSpinner"></div>
+                <div class="alert alert-warning" role="alert" id="noResults">
+                <strong>Warning!</strong> No reference found for this author name! 
+                </div>
+            </form>
+            </section>
+            <section class="col-sm-8">
+            <!-- <h3><span class="label label-info">TeamSpotter</span></h3> -->
+            <div class="navbar-header">
+                <a class="navbar-brand" href="#publi_panel">Publications</a>
+            </div>
+            <ul class="nav navbar-nav navbar-right">
+                <li><a href="#"><span class="glyphicon glyphicon-log-out"></span> Logout</a></li>
+             </ul>
+        </section>
+
         </div><!--/.navbar-collapse -->
       </div>
     </nav>
 	<div class="jumbotron">
 		<div class="container">
-			<img class="img-responsive img-circle pull-left" src="{% static 'teamspotter/img/spider.jpg' %}" alt="logo" />
+			<img class="img-responsive img-circle pull-left" src="{% static 'teamspotter/img/atome.jpg' %}" alt="logo" />
 			<h1>TeamSpotter</h1>
 			<p>Find out collaborations between Researchers</p>
 		</div>
@@ -54,9 +86,42 @@
 			<p>Logged in as <strong>{{ user.email }}</strong> &ndash; <a href="{% url 'logout' %}">Logout</a></p>
 		</div>
 
+    <div id="wrapper">
+        <!-- Sidebar -->
+        <div id="sidebar-wrapper">
+            <ul class="sidebar-nav">
+                <li class="sidebar-brand">
+                    <a href="#">
+                        Start Bootstrap
+                    </a>
+                </li>
+                <li>
+                    <a href="#starGraphDiv">Dashboard</a>
+                </li>
+                <li>
+                    <a href="#publi_panel">Publications</a>
+                </li>
+                <li>
+                    <a href="#">Overview</a>
+                </li>
+                <li>
+                    <a href="#">Events</a>
+                </li>
+                <li>
+                    <a href="#">About</a>
+                </li>
+                <li>
+                    <a href="#">Services</a>
+                </li>
+                <li>
+                    <a href="#">Contact</a>
+                </li>
+            </ul>
+        </div>
+        <!-- /#sidebar-wrapper -->
 		<div class="row">
 <!-- 			<form role="form" id="searchAuthorForm" class="col-md-3 well">
- -->		<form role="form" id="searchAuthorForm" class="navbar-form navbar-left">
+ -->		<!-- <form role="form" id="searchAuthorForm" class="navbar-form navbar-left">
 				<div class="form-group">
 					<label for="authorNameInput">Full Author Name</label>
 					<input type="text" class="form-control" id="authorNameInput" placeholder="Enter author name" required="">
@@ -66,11 +131,12 @@
 				<div class="alert alert-warning" role="alert" id="noResults">
 				<strong>Warning!</strong> No reference found for this author name! 
 				</div>
-			</form>
+			</form> -->
 
-			<div id="starGraphDiv" class="col-md-9"></div>
-		</div>
-		<div class="panel panel-info">
+		      <div id="starGraphDiv" class="col-md-8"></div>
+		  </div>
+
+		  <div id="publi_panel" class="panel panel-info">
   			<div class="panel-heading">
    				 <h3 id="pub_list_title" class="panel-title">Publication List</h3>
   			</div>
@@ -83,6 +149,8 @@
 			<ul></ul>
 		</div> -->
 	</div>
+
+    </div>
 </article>
 
 <footer>
@@ -90,8 +158,8 @@
 		<hr>
 
 		<div class="row text-muted">
-			<span class="col-md-6">&copy; Claude Kauffmann &ndash; 2014</span>
-			<span class="col-md-6 text-right">All rights reserved</span>
+			<span class="col-md-6">Copyright &copy; Claude Kauffmann &ndash; 2014</span>
+			<span class="col-md-6 text-right"> All rights reserved.</span>
 		</div>
 	</div>
 </footer>

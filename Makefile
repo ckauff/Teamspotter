@@ -8,3 +8,5 @@ develop:
 install:
 	python setup.py develop
 
+test:
+	pytest tests
